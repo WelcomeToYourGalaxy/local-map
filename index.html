@@ -23534,7 +23534,28 @@ try{ document.querySelectorAll('#helpPanel .help-body, #wirePanel .wire-body, #i
       t=setTimeout(function(){ pjQ=v; pjRender(); }, 220);
     });
   })();
-  function pjLoad(){ fetch('projects.json?_='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():Promise.reject();}).then(function(d){pjData=d;pjRender();}).catch(function(){pjData=PJ_SEED;pjRender();}); }
+  function pjLoad(){
+    var bust='?_='+Date.now();
+    // The harvest is committed gzipped (projects.json.gz) because the raw JSON is
+    // over GitHub's 100 MB file limit. Fetch the .gz and inflate it in-browser via
+    // DecompressionStream (native in all current browsers). Fall back to a plain
+    // projects.json for older browsers or if the .gz isn't present.
+    function fromGz(){
+      return fetch('projects.json.gz'+bust,{cache:'no-store'}).then(function(r){
+        if(!r.ok) return Promise.reject();
+        if(typeof DecompressionStream==='undefined'||!r.body) return Promise.reject('no-ds');
+        var ds=new DecompressionStream('gzip');
+        return new Response(r.body.pipeThrough(ds)).json();
+      });
+    }
+    function fromPlain(){
+      return fetch('projects.json'+bust,{cache:'no-store'}).then(function(r){return r.ok?r.json():Promise.reject();});
+    }
+    fromGz()
+      .catch(function(){ return fromPlain(); })
+      .then(function(d){ pjData=d; pjRender(); })
+      .catch(function(){ pjData=PJ_SEED; pjRender(); });
+  }
   function pjShow(){ pjOn=true; if(!pjData){pjLoad();} else { if(!_projLayer){_projLayer=new ProjectLayer();} if(!map.hasLayer(_projLayer))_projLayer.addTo(map); _projLayer.redraw(); } var b=document.getElementById('projChk'); if(b)b.checked=true; }
   function pjHide(){ pjOn=false; if(_projLayer)map.removeLayer(_projLayer); if(_pjPopup)map.closePopup(_pjPopup); var b=document.getElementById('projChk'); if(b)b.checked=false; }
   var pjPhases=new Set(['pre','post']);

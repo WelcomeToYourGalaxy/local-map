@@ -23536,25 +23536,42 @@ try{ document.querySelectorAll('#helpPanel .help-body, #wirePanel .wire-body, #i
   })();
   function pjLoad(){
     var bust='?_='+Date.now();
-    // The harvest is committed gzipped (projects.json.gz) because the raw JSON is
-    // over GitHub's 100 MB file limit. Fetch the .gz and inflate it in-browser via
-    // DecompressionStream (native in all current browsers). Fall back to a plain
-    // projects.json for older browsers or if the .gz isn't present.
-    function fromGz(){
-      return fetch('projects.json.gz'+bust,{cache:'no-store'}).then(function(r){
-        if(!r.ok) return Promise.reject();
-        if(typeof DecompressionStream==='undefined'||!r.body) return Promise.reject('no-ds');
+    // Data is committed gzipped (projects.json.gz) because the raw JSON exceeds
+    // GitHub's file-size limit. IMPORTANT: GitHub Pages serves files whose name
+    // ends in .gz with "Content-Encoding: gzip", so fetch() transparently inflates
+    // the body BEFORE our JS sees it. Older/naive code then tried to inflate a
+    // second time with DecompressionStream and threw, silently falling back to the
+    // tiny PJ_SEED set (this is why only ~9 dots showed). The loader below is
+    // resilient to BOTH hosting behaviours: it reads the bytes once, then tries
+    // (1) parse as plain JSON (Pages already inflated it), and only if that fails
+    // (2) manually gunzip (server sent raw gzip bytes). It never silently drops to
+    // the seed when real data is present.
+    function parseGzResponse(r){
+      if(!r.ok) return Promise.reject('http '+r.status);
+      return r.arrayBuffer().then(function(buf){
+        var bytes=new Uint8Array(buf);
+        // Try 1: the body is already-inflated JSON text (Pages auto-decompressed).
+        try{
+          var txt=new TextDecoder('utf-8').decode(bytes);
+          return JSON.parse(txt);
+        }catch(e1){ /* not plain JSON -> fall through to manual gunzip */ }
+        // Try 2: the body is raw gzip bytes; inflate via DecompressionStream.
+        if(typeof DecompressionStream==='undefined') return Promise.reject('no-ds');
         var ds=new DecompressionStream('gzip');
-        return new Response(r.body.pipeThrough(ds)).json();
+        var stream=new Response(new Blob([bytes]).stream().pipeThrough(ds));
+        return stream.json();
       });
     }
+    function fromGz(){
+      return fetch('projects.json.gz'+bust,{cache:'no-store'}).then(parseGzResponse);
+    }
     function fromPlain(){
-      return fetch('projects.json'+bust,{cache:'no-store'}).then(function(r){return r.ok?r.json():Promise.reject();});
+      return fetch('projects.json'+bust,{cache:'no-store'}).then(function(r){return r.ok?r.json():Promise.reject('http '+r.status);});
     }
     fromGz()
-      .catch(function(){ return fromPlain(); })
+      .catch(function(err){ if(window&&window.console)console.warn('projects.json.gz load failed, trying plain:',err); return fromPlain(); })
       .then(function(d){ pjData=d; pjRender(); })
-      .catch(function(){ pjData=PJ_SEED; pjRender(); });
+      .catch(function(err){ if(window&&window.console)console.error('projects data load failed; using seed set:',err); pjData=PJ_SEED; pjRender(); });
   }
   function pjShow(){ pjOn=true; if(!pjData){pjLoad();} else { if(!_projLayer){_projLayer=new ProjectLayer();} if(!map.hasLayer(_projLayer))_projLayer.addTo(map); _projLayer.redraw(); } var b=document.getElementById('projChk'); if(b)b.checked=true; }
   function pjHide(){ pjOn=false; if(_projLayer)map.removeLayer(_projLayer); if(_pjPopup)map.closePopup(_pjPopup); var b=document.getElementById('projChk'); if(b)b.checked=false; }

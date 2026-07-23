@@ -48238,7 +48238,7 @@ try{ document.querySelectorAll('#helpPanel .help-body, #wirePanel .wire-body, #i
                 :'<div class="pj-dl shut">Comment window closed '+q.deadline+'</div>'; }
     return '<div class="pjm-pop">'
       +(q.precise===false?'<div class="approx-badge">\u2248 Approximate \u2014 area/region level; open source for exact site</div>':'')
-      +dl+'<b>'+(q.name||'Project')+'</b><br><span class="t">'+(q.type||'project')+'</span>'+(q.state||'')
+      +dl+'<b>'+pjLabel(q)+'</b>'+(pjIsGeneric(pjNameClean(q.name),q.type)?'<div class="d" style="opacity:.72">Source feed gave no usable title \u2014 open the source for the official description.</div>':'')+'<br><span class="t">'+(q.type||'project')+'</span>'+(q.state||'')
       +(q.date?'<div class="d pj-date">Filed / dated '+q.date+pjAge(q.date)+'</div>':'')
       +(q.company?' \u00b7 '+q.company:'')
       +'<div class="d">'+(q.desc||'')+'</div>'
@@ -48292,6 +48292,21 @@ try{ document.querySelectorAll('#helpPanel .help-body, #wirePanel .wire-body, #i
     var toks=t.toLowerCase().replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(function(w){return w&&PJ_GEN_W[w]!==1;});
     if(toks.length<2) return '';
     return t.slice(0,60);
+  }
+  function pjLabel(q){
+    // Display title. Some feeds publish flag values ("Yes."/"No.") or dataset
+    // prefixes as the project name; build something readable instead.
+    var n=pjNameClean(q.name);
+    if(n && !pjIsGeneric(n,q.type)) return n;
+    var dp=pjPhrase(q.desc); if(dp) return dp;
+    var ty=(q.type==null?'':String(q.type)).trim();
+    var place='';
+    var cands=[q.city,q.state,q.country];
+    for(var i=0;i<cands.length;i++){ var c=(cands[i]==null?'':String(cands[i])).trim(); if(c){place=c;break;} }
+    if(ty&&place) return ty+' \u2014 '+place;
+    if(ty) return ty;
+    if(place) return 'Project \u2014 '+place;
+    return 'Untitled project';
   }
   var PJ_GEN_W={project:1,projects:1,site:1,sites:1,development:1,developments:1,construction:1,
     constructions:1,building:1,buildings:1,build:1,works:1,work:1,permit:1,permits:1,permitting:1,

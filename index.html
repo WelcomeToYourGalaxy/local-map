@@ -124,11 +124,12 @@
   .idx-lens{font-size:8.5px;background:var(--accent-soft);color:var(--accent-hi);padding:1px 5px;border-radius:3px;}
   @media (max-width:640px){ #indexPanel{width:188px;max-height:calc(100vh - 240px);} }
   /* move zoom +/- and reset to bottom-left so they never overlap the title */
-  .leaflet-top.leaflet-left{ top:auto; bottom:20px; left:50%; transform:translateX(-50%); z-index:1200; }
-.leaflet-top.leaflet-left .leaflet-control-zoom{ display:flex; flex-direction:row; gap:6px; border:none !important; box-shadow:none !important; margin:0 !important; }
-.leaflet-control-zoom a{ width:40px !important; height:40px !important; line-height:38px !important; font-size:22px !important; font-weight:600; border-radius:9px !important; background:rgba(10,25,17,0.95) !important; color:#d8e6dc !important; border:1px solid var(--accent-soft) !important; box-shadow:0 3px 14px rgba(0,0,0,0.5); backdrop-filter:blur(10px); }
-.leaflet-control-zoom a:hover{ background:rgba(24,52,36,0.98) !important; color:#8fe0ab !important; }
-@media (max-width:640px){ .leaflet-top.leaflet-left{ bottom:14px; } .leaflet-control-zoom a{ width:44px !important; height:44px !important; line-height:42px !important; } }
+  .leaflet-top.leaflet-left{ top:16px; bottom:auto; left:auto; right:16px; transform:none; z-index:1200; display:flex; flex-direction:row; align-items:flex-start; gap:6px; }
+.leaflet-top.leaflet-left .leaflet-bar{ display:flex; flex-direction:row; gap:6px; border:none !important; box-shadow:none !important; margin:0 !important; background:transparent !important; }
+.leaflet-top.leaflet-left .leaflet-bar a{ width:36px !important; height:36px !important; line-height:34px !important; font-size:19px !important; font-weight:600; border-radius:9px !important; background:rgba(10,25,17,0.95) !important; color:#d8e6dc !important; border:1px solid var(--accent-soft) !important; box-shadow:0 3px 14px rgba(0,0,0,0.5); backdrop-filter:blur(10px); }
+.leaflet-top.leaflet-left .leaflet-bar a:hover{ background:rgba(24,52,36,0.98) !important; color:#8fe0ab !important; }
+@media (max-width:900px){ .leaflet-top.leaflet-left{ top:14px; right:12px; } }
+@media (max-width:640px){ .leaflet-top.leaflet-left{ top:12px; right:10px; gap:5px; } .leaflet-top.leaflet-left .leaflet-bar a{ width:40px !important; height:40px !important; line-height:38px !important; } } }
   /* Coverage box: condensed, in the right column directly above the counts box, right edges aligned */
   #legend{ left:20px !important; right:auto !important; bottom:20px !important; transform:none !important; padding:9px 12px !important; font-size:10px !important; max-width:230px; z-index:1000; }
   #legend .leg-title{ margin-bottom:5px; }
@@ -48036,7 +48037,8 @@ try{ document.querySelectorAll('#helpPanel .help-body, #wirePanel .wire-body, #i
   ]};
   var PC={5:"#d3d84a",4:"#9fce4f",3:"#6fbf5f",2:"#56a86b",1:"#4a8f7d"}, PR={5:15,4:12,3:9,2:7,1:5};
   try{ if(typeof map!=='undefined' && map.createPane && !map.getPane('projPane')){ map.createPane('projPane'); map.getPane('projPane').style.zIndex=620; } }catch(_e){}
-  try{ if(typeof map!=='undefined' && map.on){ map.on('zoomend', function(){ var _pn=map.getPane&&map.getPane('projPane'); if(_pn) _pn.style.pointerEvents=(map.getZoom()>=8?'auto':'none'); }); } }catch(_e){}
+  var PJ_CLICK_MINZ=8;
+  try{ if(typeof map!=='undefined' && map.on){ map.on('zoomend', function(){ var _pn=map.getPane&&map.getPane('projPane'); if(_pn) _pn.style.pointerEvents=(map.getZoom()>=PJ_CLICK_MINZ?'auto':'none'); }); } }catch(_e){}
   var _projRenderer=(typeof map!=='undefined' && L && L.svg)?L.svg({pane:'projPane'}):null;
   function stars(n){return Array(n+1).join("\u2605")+Array(6-n).join("\u2606");}
   var pjLayer=null, pjData=null, pjOn=true;
@@ -48047,7 +48049,7 @@ try{ document.querySelectorAll('#helpPanel .help-body, #wirePanel .wire-body, #i
     // ABOVE the region-highlight polygons and stay clickable.
     try{
       if(!map.getPane("projPane")){ map.createPane("projPane"); map.getPane("projPane").style.zIndex=620; }
-      var pn=map.getPane("projPane"); pn.style.pointerEvents=(map.getZoom()>=8?"auto":"none");
+      var pn=map.getPane("projPane"); pn.style.pointerEvents=(map.getZoom()>=PJ_CLICK_MINZ?"auto":"none");
       pjCanvas=L.canvas({padding:0.5, pane:"projPane"});
     }catch(e){ pjCanvas=L.canvas({padding:0.5}); }
     return pjCanvas;
@@ -48258,8 +48260,38 @@ try{ document.querySelectorAll('#helpPanel .help-body, #wirePanel .wire-body, #i
     // strip harvester/dataset prefixes e.g. "Construction projects: X", "Building permits - X"
     n=n.replace(/^\s*[A-Za-z][A-Za-z \/&]{2,45}?(projects?|permits?|permitting|applications?|approvals?|dataset|datasets|layer|records?|licen[cs]es?)\s*[:\u2013\u2014-]\s*/i,'');
     n=n.replace(/^\s*(re:|fwd:|project\s*[:\-]\s*)/i,'');
-    n=n.replace(/\s{2,}/g,' ').trim();
+    n=pjStripBoiler(n);
+    // sentence-like blobs: keep the first clause only, and cap length
+    if(n.length>110 || n.split(/\s+/).length>14){
+      n=n.split(/(?<=[a-z0-9])[.;:|\u2013\u2014]\s*/)[0];
+      n=n.split(/\s+/).slice(0,12).join(' ');
+    }
+    n=n.replace(/\s{2,}/g,' ').trim().slice(0,110);
     return n;
+  }
+  function pjStripBoiler(x){
+    var t=(x==null?'':String(x)).trim(), prev=null;
+    var R=[
+      /^(the\s+)?(proposed\s+)?development\s+(will\s+)?(consists?|comprises?|consisting|comprising)\s*(of\s+)?(the\s+following\s+)?(works?)?\s*[:,]?\s*/i,
+      /^permission\s+is\s+(hereby\s+)?sought\s+(for\s+)?/i,
+      /^(planning\s+)?permission\s+(for|to)\s+/i,
+      /^application\s+(is\s+made\s+)?(for|to)\s+/i,
+      /^retention\s+(of\s+)?/i,
+      /^(the\s+)?(erection|construction|provision|installation|demolition|alteration|extension|redevelopment)\s+of\s+/i,
+      /^to\s+(construct|erect|build|develop|provide|install|demolish)\s+/i,
+      /^proposed\s+/i, /^the\s+/i
+    ];
+    while(t!==prev){ prev=t; for(var i=0;i<R.length;i++) t=t.replace(R[i],''); t=t.trim(); }
+    return t;
+  }
+  function pjPhrase(d){
+    var t=pjStripBoiler((d==null?'':String(d)).replace(/\s+/g,' ').trim());
+    t=t.split(/(?<=[a-z0-9])[.;|\u2013\u2014]\s*/)[0].trim();
+    if(t.length<10) return '';
+    if(pjIsGeneric(t,'')) return '';
+    var toks=t.toLowerCase().replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(function(w){return w&&PJ_GEN_W[w]!==1;});
+    if(toks.length<2) return '';
+    return t.slice(0,60);
   }
   var PJ_GEN_W={project:1,projects:1,site:1,sites:1,development:1,developments:1,construction:1,
     constructions:1,building:1,buildings:1,build:1,works:1,work:1,permit:1,permits:1,permitting:1,
@@ -48270,7 +48302,11 @@ try{ document.querySelectorAll('#helpPanel .help-body, #wirePanel .wire-body, #i
     warehouse:1,shed:1,extension:1,alteration:1,alterations:1,addition:1,additions:1,renovation:1,
     demolition:1,unit:1,units:1,facility:1,plant:1,scheme:1,phase:1,general:1,misc:1,miscellaneous:1,
     various:1,other:1,unknown:1,none:1,unnamed:1,untitled:1,tbd:1,na:1,'n/a':1,yes:1,no:1,not:1,
-    specified:1,type:1,land:1,area:1};
+    specified:1,type:1,land:1,area:1,consists:1,consist:1,consisting:1,comprises:1,comprise:1,
+    comprising:1,comprised:1,following:1,sought:1,permission:1,retention:1,erection:1,provision:1,
+    installation:1,associated:1,ancillary:1,related:1,including:1,include:1,includes:1,
+    together:1,with:1,all:1,any:1,this:1,that:1,it:1,is:1,are:1,be:1,will:1,shall:1,from:1,by:1,
+    detail:1,details:1,description:1,record:1,records:1,entry:1,item:1,number:1,ref:1,reference:1};
   function pjIsGeneric(nm,ty){
     var raw=(nm==null?'':String(nm)).trim();
     if(!raw||raw.length<4) return true;
@@ -48301,8 +48337,7 @@ try{ document.querySelectorAll('#helpPanel .help-body, #wirePanel .wire-body, #i
       // generic name: build from the distinctive fields instead
       if(co) parts.push(relaxed?co.slice(0,50):('"'+co.slice(0,60)+'"'));
       // pull a distinctive phrase out of the description if present
-      var d=clean(q.desc).replace(/\s+/g,' ');
-      if(!co && d && d.length>12 && !pjIsGeneric(d,ty)) parts.push(d.split(/[.;\u2013\u2014|]/)[0].slice(0,60));
+      if(!co){ var dp=pjPhrase(q.desc); if(dp) parts.push(dp); }
       if(ty) parts.push(ty.slice(0,40));
       if(place) parts.push(place);
       // never fall back to echoing the generic name alone
@@ -48354,7 +48389,7 @@ try{ document.querySelectorAll('#helpPanel .help-body, #wirePanel .wire-body, #i
       map.getPane("projPane").appendChild(cv);
       map.on("moveend zoomend viewreset resize",this._draw,this);
       var self=this;
-      this._onClick=function(ev){ if(!pjOn)return; var cp=map.mouseEventToContainerPoint(ev); var hit=self._nearest(cp);
+      this._onClick=function(ev){ if(!pjOn||map.getZoom()<PJ_CLICK_MINZ)return; var cp=map.mouseEventToContainerPoint(ev); var hit=self._nearest(cp);
         if(hit){ ev.stopPropagation(); gbClickTime=Date.now();
           if(!_pjPopup)_pjPopup=L.popup({maxWidth:320,autoPan:true});
           _pjPopup.setLatLng([hit.la,hit.lo]).setContent(pjPopupHtml(hit.p)).openOn(map); pjEnrich(hit.p); } };

@@ -49145,7 +49145,14 @@ fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json').then(r=>r
     return {fillColor:'#d8b24a',weight:L?1.0:0.4,opacity:L?0.5:0.16,color:L?'#b8912f':'rgba(205,190,150,0.22)',fillOpacity:0}; }
   function baseClick(f,latlng){ const a3=NUM2A3[f.id]||''; gbClickTime=Date.now();
     if(gbNav&&gbNav.iso&&a3&&a3!==gbNav.iso){ gbToWorld(); return; }   /* drilled into another country: step out first, then it's selectable */
-    if(gbNav&&gbNav.iso===a3&&map.getZoom()>=6) return;   /* already inside it and zoomed in: a stray click must not refit the view */
+    if(gbNav&&gbNav.iso===a3&&map.getZoom()>=6){
+      /* already inside this country and zoomed in: missing a project marker should
+         open the country's box where you are, not throw the view back to national. */
+      try{ var _nv=natVis(a3), _nm=(trackerData[a3]&&trackerData[a3].name)||(f.properties&&f.properties.name)||a3;
+        var _b=_nv.length?popHTML(_nm,_nv,'country',''):(trackerData[a3]?countryNoDataHTML(a3,_nm,''):('<div class="popup-country">'+_nm+'</div>'));
+        _b=_b.replace('</div>','</div>'+_usGuide(a3),1); showInfoPanel(_b);
+      }catch(e){}
+      return; }
     if(!a3){
       const nm=(f.properties&&f.properties.name)||'This territory';
       showInfoPanel('<div class="popup-country">'+nm+'</div><div class="no-data">This area isn\'t identified as a country here, so it can\'t be opened.</div>'); return; }
@@ -49215,7 +49222,7 @@ const FacilityLayer=L.Layer.extend({
     map.getPane('facPane').appendChild(cv);
     map.on('moveend zoomend viewreset resize',this._draw,this);
     var self=this;
-    this._onClick=function(ev){ if(!courtVisible||map.getZoom()<PJ_CLICK_MINZ)return; var cp=map.mouseEventToContainerPoint(ev); var near=self._allNear(cp);
+    this._onClick=function(ev){ if(ev&&ev.target&&ev.target.closest&&ev.target.closest('.leaflet-control'))return;   /* zoom / home buttons sit inside the map container */ if(!courtVisible||map.getZoom()<PJ_CLICK_MINZ)return; var cp=map.mouseEventToContainerPoint(ev); var near=self._allNear(cp);
       if(near.length){ ev.stopPropagation(); ev.preventDefault(); gbClickTime=Date.now(); showInfoPanel(near.length===1?_facPop(near[0]):_facPopList(near)); } };
     map.getContainer().addEventListener('click',this._onClick,true);
     this._draw(); },
@@ -49456,7 +49463,7 @@ function _wireBuildRegionOptions(items){
 }
 
 var _wireDays=30;
-function setWireDays(v){ _wireDays=parseInt(v,10)||0; try{ loadWire(false); }catch(e){} }
+function setWireDays(v){ _wireDays=parseInt(v,10)||0; try{ loadWire(true); }catch(e){} }
 function _wireAgeMatch(it){ if(!_wireDays)return true;
   var t=+new Date(it&&it.date); if(isNaN(t))return true;
   return (Date.now()-t) <= _wireDays*86400000; }
@@ -49560,7 +49567,9 @@ async function loadWire(force){
   items = items.filter(_wireAgeMatch);          // time window first, so counts match what is shown
   var _allN=items.length;
   if(_wireRegion){ items = items.filter(_wireRegionMatch); }
-  items.sort(function(a,b){ return (b._sig2-a._sig2) || (+new Date(b.date) - +new Date(a.date)); });
+  items.sort(function(a,b){ var byDate=(+new Date(b.date) - +new Date(a.date));
+    if(!_wireRegion || !_wireDays) return byDate || (b._sig2-a._sig2);   /* whole world, or no window: chronological */
+    return (b._sig2-a._sig2) || byDate; });
   if(src){ var _mx=Math.max.apply(null,items.map(function(z){return +new Date(z.date);}));
     var _rl=_wireRegion?(' \u00b7 '+_wireRegLabel(_wireRegion)):'';
     src.textContent = items.length+' project fight'+(items.length===1?'':'s')+' on the wire'+_rl+' \u00b7 biggest first'+(isFinite(_mx)?(' \u00b7 latest '+new Date(_mx).toLocaleDateString()):''); }
@@ -50041,7 +50050,7 @@ try{ document.querySelectorAll('#helpPanel .help-body, #wirePanel .wire-body, #i
       map.getPane("projPane").appendChild(cv);
       map.on("moveend zoomend viewreset resize",this._draw,this);
       var self=this;
-      this._onClick=function(ev){ if(!pjOn||map.getZoom()<PJ_CLICK_MINZ)return; var cp=map.mouseEventToContainerPoint(ev); var hit=self._nearest(cp);
+      this._onClick=function(ev){ if(ev&&ev.target&&ev.target.closest&&ev.target.closest('.leaflet-control'))return;   /* zoom / home buttons sit inside the map container */ if(!pjOn||map.getZoom()<PJ_CLICK_MINZ)return; var cp=map.mouseEventToContainerPoint(ev); var hit=self._nearest(cp);
         if(hit){ ev.stopPropagation(); gbClickTime=Date.now();
           if(!_pjPopup)_pjPopup=L.popup({maxWidth:320,autoPan:true});
           _pjPopup.setLatLng([hit.la,hit.lo]).setContent(pjPopupHtml(hit.p)).openOn(map); pjEnrich(hit.p); } };

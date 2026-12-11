@@ -2,11 +2,11 @@
  "wire_items": 9000,
  "mapped": 137,
  "reasons": {
-  "weak_match": 8262,
-  "no_project_match": 673,
-  "mapped": 15,
+  "weak_match": 8273,
+  "outside_country": 23,
+  "no_project_match": 663,
+  "mapped": 13,
   "sector_or_market": 6,
-  "outside_country": 22,
   "metaphor": 19,
   "region_mismatch": 3
  }

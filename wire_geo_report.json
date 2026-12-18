@@ -2,9 +2,9 @@
  "wire_items": 9000,
  "mapped": 139,
  "reasons": {
-  "weak_match": 8359,
-  "no_project_match": 579,
-  "outside_country": 20,
+  "weak_match": 8373,
+  "no_project_match": 566,
+  "outside_country": 19,
   "mapped": 12,
   "metaphor": 21,
   "region_mismatch": 2,

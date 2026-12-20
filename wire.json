@@ -3,7 +3,7 @@
   "name": "Mongabay Latam",
   "title": "Fotos plagiadas y hechas con IA afectan la ciencia ciudadana: el caso de INaturalist en Ecuador",
   "link": "https://es.mongabay.com/2026/12/fotos-plagiadas-inteligencia-artificial-afectan-ciencia-ciudadana-inaturalist-ecuador/",
-  "date": 1797736452351,
+  "date": 1797766179407,
   "sig": 2,
   "snippet": "iNaturalist es una herramienta de ciencia ciudadana que permite a cualquier persona con un celular registrar especies de plantas, animales u hongos y guardar la ubicación y la fecha. Los registros ayudan a mapear la biodiversidad global y hacer seguimiento de especies, incluidas ",
   "iso": "GL",
@@ -13,7 +13,7 @@
   "name": "Mongabay Latam",
   "title": "La violencia del oro: minería ilegal desplaza de sus territorios a comunidades indígenas de Latinoamérica",
   "link": "https://es.mongabay.com/specials/2026/12/la-violencia-del-oro-mineria-ilegal-desplaza-de-sus-territorios-a-comunidades-indigenas-de-latinoamerica/",
-  "date": 1797736452350,
+  "date": 1797766179406,
   "sig": 2,
   "snippet": "Entre 2015 y 2024, la minería creció en 132 335 hectáreas en Colombia, Perú y Ecuador, el equivalente a 388 veces el Central Park de Nueva York. En torno a las cifras, Mongabay Latam buscó las historias sobre desplazamientos asociados a esta actividad ilegal y analizó la situació",
   "iso": "GL",
@@ -21,19 +21,9 @@
  },
  {
   "name": "Mongabay Latam",
-  "title": "Perú: Ley MAPE amplía plazo de sistema permisivo con la minería ilegal y plantea eliminar el mercurio hasta 2030",
-  "link": "https://es.mongabay.com/short-article/2026/12/peru-ley-mape-mineria-ilegal-eliminacion-mercurio-2030/",
-  "date": 1797736452349,
-  "sig": 2,
-  "snippet": "La Cámara de Senadores de Perú aprobó el sábado 12 de diciembre la Ley de Minería Artesanal y Pequeña Minería (MAPE), una norma que busca formalizar a los mineros de pequeña escala. La versión final del texto ha generado críticas por la ampliación del plazo por un año para que si",
-  "iso": "BRA",
-  "region": "Pará"
- },
- {
-  "name": "Mongabay Latam",
   "title": "Los mejores reportajes ambientales de Perú en 2026: del crimen organizado que avanza en la Amazonía a mujeres indígenas que protegen sus tierras con ciencia",
   "link": "https://es.mongabay.com/2026/12/mejores-reportajes-2026-peru-crimen-organizado-mujeres-indigenas-ciencia/",
-  "date": 1797736452348,
+  "date": 1797766179405,
   "sig": 2,
   "snippet": "En Perú, los últimos 12 meses de noticias ambientales revelan que el crimen organizado no deja de crecer. Cada vez más, las áreas naturales protegidas y los pueblos indígenas de la Amazonía sufren los impactos de la minería ilegal de oro, de la extracción de madera y de otros neg",
   "iso": null,
@@ -41,9 +31,19 @@
  },
  {
   "name": "Mongabay Latam",
+  "title": "Perú: Ley MAPE amplía plazo de sistema permisivo con la minería ilegal y plantea eliminar el mercurio hasta 2030",
+  "link": "https://es.mongabay.com/short-article/2026/12/peru-ley-mape-mineria-ilegal-eliminacion-mercurio-2030/",
+  "date": 1797766179405,
+  "sig": 2,
+  "snippet": "La Cámara de Senadores de Perú aprobó el sábado 12 de diciembre la Ley de Minería Artesanal y Pequeña Minería (MAPE), una norma que busca formalizar a los mineros de pequeña escala. La versión final del texto ha generado críticas por la ampliación del plazo por un año para que si",
+  "iso": "BRA",
+  "region": "Pará"
+ },
+ {
+  "name": "Mongabay Latam",
   "title": "Argentina: la megaminería de cobre y oro divide a la provincia de Mendoza mientras Gobierno y Justicia avanzan contra ambientalistas",
   "link": "https://es.mongabay.com/2026/12/argentina-megamineria-cobre-oro-mendoza-criminalizacion-ambientalistas/",
-  "date": 1797736452347,
+  "date": 1797766179404,
   "sig": 2,
   "snippet": "“El agua vale más que el oro”. En Mendoza, la frase aparece en paredes, remeras, tazas y banderas. No es solo una consigna ambiental: resume una disputa por el modelo productivo de una provincia donde el agua de deshielo es clave para la vida cotidiana, la producción agrícola y l",
   "iso": "BRA",
@@ -53,7 +53,7 @@
   "name": "Mongabay Latam",
   "title": "Los mejores reportajes ambientales de Argentina en 2026: de industrias extractivas que avanzan sin control a especies que se recuperan gracias a la ciencia y el trabajo comunitario",
   "link": "https://es.mongabay.com/2026/12/mejores-reportajes-ambientales-argentina-2026-industrias-extractivas-especies-recuperan/",
-  "date": 1797736450449,
+  "date": 1797766179402,
   "sig": 2,
   "snippet": "Ya sea en tierra o en mar, las industrias extractivas fueron las protagonistas este año en Argentina. Los barcos chinos pescaron calamar sin control, mientras la industria del litio y del cobre ingresó en áreas protegidas y tierras comunitarias con probados impactos en el medio a",
   "iso": "ARG",
@@ -63,7 +63,7 @@
   "name": "Mongabay Latam",
   "title": "Paraguay: se expanden los data centers para la IA mientras el país se acerca al límite de su energía",
   "link": "https://es.mongabay.com/2026/12/paraguay-data-centers-inteligencia-artificial-energia/",
-  "date": 1797736450448,
+  "date": 1797766178157,
   "sig": 2,
   "snippet": "“Nosotros solo vimos cómo un día empezaban a levantar muros en aquel lugar”, comenta Felipa Centurión, lideresa mbya guaraní. Su comunidad, ubicada en Yguazú, Alto Paraná de Paraguay, ha visto y resistido sucesivas transformaciones del territorio: la deforestación que arrasó con ",
   "iso": "BRA",
@@ -73,7 +73,7 @@
   "name": "Mongabay Latam",
   "title": "Los mejores reportajes ambientales de Bolivia en 2026: de los pueblos indígenas al borde de la desaparición a la protección de especies nuevas y olvidadas",
   "link": "https://es.mongabay.com/2026/12/mejores-reportajes-ambientales-bolivia-2026-pueblos-indigenas-desaparicion-proteccion-especies/",
-  "date": 1797736450447,
+  "date": 1797766178156,
   "sig": 2,
   "snippet": "Las noticias ambientales de Bolivia durante los últimos 12 meses son un recordatorio de que el territorio es mucho más que los recursos naturales que se esconden en su interior. Decenas de pueblos indígenas se resisten a perder los saberes que les permiten subsistir de la tierra;",
   "iso": "GL",
@@ -83,7 +83,7 @@
   "name": "Mongabay Latam",
   "title": "La Amazonía sur de Perú registra en 2026 la mayor deforestación en 42 años por la minería de oro",
   "link": "https://es.mongabay.com/short-article/2026/12/amazonia-sur-peru-mayor-deforestacion-mineria-oro/",
-  "date": 1797736450446,
+  "date": 1797766178155,
   "sig": 2,
   "snippet": "Un estudio del Centro de Innovación Científica Amazónica (CINCIA) determinó que la deforestación asociada a la minería aurífera en la Amazonía sur de Perú alcanzó las 14 215 hectáreas en 2026. Se trata del registro anual más alto en los últimos 42 años. Los territorios analizados",
   "iso": "GL",
@@ -93,7 +93,7 @@
   "name": "Mongabay Latam",
   "title": "Los mejores reportajes ambientales de Latinoamérica en 2026: del avance del crimen organizado y las industrias extractivas a las especies que se recuperan gracias a la ciencia",
   "link": "https://es.mongabay.com/2026/12/mejores-reportajes-ambientales-latinoamerica-2026/",
-  "date": 1797736450445,
+  "date": 1797766178154,
   "sig": 2,
   "snippet": "Desde pueblos indígenas amenazados por su posible desaparición en Bolivia y áreas protegidas cercadas por grupos armados en Colombia hasta industrias extractivas que avanzan con escasa fiscalización en Argentina, Chile y México. En 2026, nuestra cobertura ambiental también docume",
   "iso": "GL",
@@ -103,11 +103,31 @@
   "name": "Mongabay Latam",
   "title": "Andrés McKinley, el estadounidense que ayudó a El Salvador a decir no al oro",
   "link": "https://es.mongabay.com/2026/12/andres-mckinley-el-estadounidense-que-ayudo-a-el-salvador-a-decir-no-al-oro/",
-  "date": 1797736450444,
+  "date": 1797766178153,
   "sig": 2,
   "snippet": "Los festejos estaban planeados antes de que se aprobara la ley. En marzo de 2017, Andrés McKinley y sus colegas de la Universidad Centroamericana, a cargo de los jesuitas en San Salvador, organizaron una semana de campaña contra la minería metálica. Hubo conferencias de prensa, r",
   "iso": "USA",
   "region": ""
+ },
+ {
+  "name": "Mongabay Latam",
+  "title": "Argentina: Senado aprueba proyecto del Super RIGI y ambientalistas alertan riesgos para el agua y la energía",
+  "link": "https://es.mongabay.com/short-article/2026/12/senado-argentino-aprueba-proyecto-super-rigi-alertan-riesgos-agua-territorios/",
+  "date": 1797766178152,
+  "sig": 2,
+  "snippet": "El Senado de Argentina aprobó la noche del jueves el proyecto conocido como Super RIGI (Régimen de Incentivos para Grandes Inversiones). Esta iniciativa impulsada por el gobierno de Javier Milei busca atraer más inversiones en nuevas industrias e infraestructura digital, como los",
+  "iso": "BRA",
+  "region": "Pará"
+ },
+ {
+  "name": "Inside Climate News",
+  "title": "Texas Companies Report ‘Significant Reductions’ in Unpermitted Air Pollution",
+  "link": "https://insideclimatenews.org/news/20122026/texas-unpermitted-air-pollution-decline/",
+  "date": 1797760500000,
+  "sig": 2,
+  "snippet": "Oil and gas companies and other industrial plant operators in Texas reported far fewer instances of unpermitted pollution emissions caused by equipment malfunctions or system failures from fiscal year 2023 to 2025, according to a report released this month by the nonprofit Enviro",
+  "iso": "USA",
+  "region": "Texas"
  },
  {
   "name": "United States",
@@ -3056,18 +3076,6 @@
   "region": "",
   "widened": 30,
   "lang": "English"
- },
- {
-  "name": "North Korea",
-  "title": "Russlands Erdölförderung : Die Tankstelle der Welt trocknet aus",
-  "link": "https://taz.de/Russlands-Erdoelfoerderung/!6239049/",
-  "date": 1797455700000,
-  "sig": 2,
-  "snippet": "taz.de",
-  "iso": "PRK",
-  "region": "",
-  "widened": 180,
-  "lang": "German"
  },
  {
   "name": "Azerbaijan",
@@ -6400,7 +6408,7 @@
   "snippet": "africanenergychamber.africa-newsroom.com",
   "iso": "SLE",
   "region": "",
-  "widened": 30,
+  "widened": 365,
   "lang": "English"
  },
  {
@@ -12300,6 +12308,18 @@
   "lang": "English"
  },
  {
+  "name": "Kazakhstan",
+  "title": "Il sito Eni da riconvertire Bonifica e poi il polo green",
+  "link": "https://www.zazoom.it/2026-12-09/il-sito-eni-da-riconvertire-bonifica-e-poi-il-polo-green-a-marzo-addio-serbatoi/20032009/",
+  "date": 1796797800000,
+  "sig": 2,
+  "snippet": "zazoom.it",
+  "iso": "KAZ",
+  "region": "",
+  "widened": 30,
+  "lang": "Italian"
+ },
+ {
   "name": "Mauritius",
   "title": "Environnement | Plages L  îlot Bernache face à une pollution intensive",
   "link": "https://www.lemauricien.com/actualites/societe/environnement-plages-lilot-bernache-face-a-une-pollution-intensive/725164/",
@@ -12322,18 +12342,6 @@
   "region": "",
   "widened": 365,
   "lang": "English"
- },
- {
-  "name": "Kazakhstan",
-  "title": "Il sito Eni da riconvertire Bonifica e poi il polo green",
-  "link": "https://www.zazoom.it/2026-12-09/il-sito-eni-da-riconvertire-bonifica-e-poi-il-polo-green-a-marzo-addio-serbatoi/20032009/",
-  "date": 1796797800000,
-  "sig": 2,
-  "snippet": "zazoom.it",
-  "iso": "KAZ",
-  "region": "",
-  "widened": 30,
-  "lang": "Italian"
  },
  {
   "name": "Argentina",
@@ -14988,6 +14996,18 @@
   "lang": "English"
  },
  {
+  "name": "Belarus",
+  "title": "Belarus joins UN climate summit COP Bureau",
+  "link": "https://www.sb.by/en/belarus-joins-un-climate-summit-s-cop-bureau-.html",
+  "date": 1796643900000,
+  "sig": 2,
+  "snippet": "sb.by",
+  "iso": "BLR",
+  "region": "",
+  "widened": 365,
+  "lang": "English"
+ },
+ {
   "name": "Algeria",
   "title": "Algérie : le mega - projet de phosphate de Tebessa prend forme",
   "link": "https://www.tsa-algerie.com/mega-projet-de-phosphate-lalgerie-vise-55-millions-de-tonnes-commercialisables-par-an/",
@@ -14996,7 +15016,7 @@
   "snippet": "tsa-algerie.com",
   "iso": "DZA",
   "region": "",
-  "widened": 30,
+  "widened": 365,
   "lang": "French"
  },
  {
@@ -15009,18 +15029,6 @@
   "iso": "NER",
   "region": "",
   "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Belarus",
-  "title": "Belarus joins UN climate summit COP Bureau",
-  "link": "https://www.sb.by/en/belarus-joins-un-climate-summit-s-cop-bureau-.html",
-  "date": 1796643900000,
-  "sig": 2,
-  "snippet": "sb.by",
-  "iso": "BLR",
-  "region": "",
-  "widened": 180,
   "lang": "English"
  },
  {
@@ -19182,7 +19190,7 @@
   "snippet": "panamaamerica.com.pa",
   "iso": "DZA",
   "region": "",
-  "widened": 30,
+  "widened": 365,
   "lang": "Spanish"
  },
  {
@@ -19312,7 +19320,7 @@
   "snippet": "lapatilla.com",
   "iso": "DZA",
   "region": "",
-  "widened": 30,
+  "widened": 365,
   "lang": "Spanish"
  },
  {
@@ -19398,6 +19406,18 @@
   "lang": "Unknown"
  },
  {
+  "name": "Palestine",
+  "title": "Tribunali për Palestinën : Kanadaja vazhdon të jetë bashkëfajtore në shkeljet e Izraelit në Gaza",
+  "link": "https://www.aa.com.tr/sq/politik%c3%ab/tribunali-p%c3%abr-palestin%c3%abn-kanadaja-vazhdon-t%c3%ab-jet%c3%ab-bashk%c3%abfajtore-n%c3%ab-shkeljet-e-izraelit-n%c3%ab-gaza/4147260",
+  "date": 1796333400000,
+  "sig": 2,
+  "snippet": "aa.com.tr",
+  "iso": "PSE",
+  "region": "",
+  "widened": 30,
+  "lang": "Albanian"
+ },
+ {
   "name": "Mauritius",
   "title": "Ecotourisme et biodiversité : le Chef de lEtat mise sur (...) - Gabonews",
   "link": "https://www.gabonews.com/fr/actus/economie/article/ecotourisme-et-biodiversite-le-chef-de-l-etat",
@@ -19408,18 +19428,6 @@
   "region": "",
   "widened": 365,
   "lang": "French"
- },
- {
-  "name": "Palestine",
-  "title": "Tribunali për Palestinën : Kanadaja vazhdon të jetë bashkëfajtore në shkeljet e Izraelit në Gaza",
-  "link": "https://www.aa.com.tr/sq/politik%c3%ab/tribunali-p%c3%abr-palestin%c3%abn-kanadaja-vazhdon-t%c3%ab-jet%c3%ab-bashk%c3%abfajtore-n%c3%ab-shkeljet-e-izraelit-n%c3%ab-gaza/4147260",
-  "date": 1796333400000,
-  "sig": 2,
-  "snippet": "aa.com.tr",
-  "iso": "PSE",
-  "region": "",
-  "widened": 90,
-  "lang": "Albanian"
  },
  {
   "name": "Yemen",
@@ -22668,7 +22676,7 @@
   "snippet": "ansa.it",
   "iso": "MUS",
   "region": "",
-  "widened": 365,
+  "widened": 90,
   "lang": "Italian"
  },
  {
@@ -22816,13 +22824,13 @@
   "lang": "Unknown"
  },
  {
-  "name": "Sudan",
+  "name": "Libya",
   "title": "Τουρκικό σοκ : « Η Ελλάδα ενεπλάκη στην επίθεση κατά της ρωσικής κορβέτας Mercury στη Βεγγάζη »",
   "link": "https://www.bankingnews.gr/amyna-diplomatia/articles/914397/tourkiko-sok-i-ellada-eneplaki-stin-epithesi-kata-tis-rosikis-korvetas-mercury-sti-veggazi-ti-apokalyptei-o-cihat-yayci%20title=",
   "date": 1796171400000,
   "sig": 2,
   "snippet": "bankingnews.gr",
-  "iso": "SDN",
+  "iso": "LBY",
   "region": "",
   "widened": 180,
   "lang": "Greek"
@@ -22978,15 +22986,15 @@
   "lang": "Unknown"
  },
  {
-  "name": "Niger",
+  "name": "Angola",
   "title": "Niger : une coalition de journalistes africains exige la libération immédiate de Moussa Kaka , détenu depuis août 2026",
   "link": "https://www.mediacongo.net/article-actualite-170124_niger_une_coalition_de_journalistes_africains_exige_la_liberation_immediate_de_moussa_kaka_detenu_depuis_aout_2026.html",
   "date": 1796164200000,
   "sig": 2,
   "snippet": "mediacongo.net",
-  "iso": "NER",
+  "iso": "AGO",
   "region": "",
-  "widened": 30,
+  "widened": 90,
   "lang": "French"
  },
  {
@@ -23726,6 +23734,18 @@
   "lang": "Unknown"
  },
  {
+  "name": "Gambia",
+  "title": "El Hierro paga la inacción de Moncloa : colapso ambiental y sanitario mientras España sigue sin pedir ayuda a Frontex",
+  "link": "https://www.libertaddigital.com/canarias/2026-12-01/el-hierro-paga-la-inaccion-de-moncloa-colapso-ambiental-y-sanitario-mientras-espana-sigue-sin-pedir-ayuda-a-frontex-7500198/",
+  "date": 1796124600000,
+  "sig": 2,
+  "snippet": "libertaddigital.com",
+  "iso": "GMB",
+  "region": "",
+  "widened": 365,
+  "lang": "Spanish"
+ },
+ {
   "name": "Mauritius",
   "title": "CNC votará reforma estatutaria para permitir que sus presidentes puedan optar a un tercer mandato",
   "link": "https://www.df.cl/economia-y-politica/laboral-personas/cnc-votara-reforma-estatutaria-para-permitir-que-sus-presidentes-puedan",
@@ -23733,18 +23753,6 @@
   "sig": 2,
   "snippet": "df.cl",
   "iso": "MUS",
-  "region": "",
-  "widened": 365,
-  "lang": "Spanish"
- },
- {
-  "name": "Mauritania",
-  "title": "El Hierro paga la inacción de Moncloa : colapso ambiental y sanitario mientras España sigue sin pedir ayuda a Frontex",
-  "link": "https://www.libertaddigital.com/canarias/2026-12-01/el-hierro-paga-la-inaccion-de-moncloa-colapso-ambiental-y-sanitario-mientras-espana-sigue-sin-pedir-ayuda-a-frontex-7500198/",
-  "date": 1796124600000,
-  "sig": 2,
-  "snippet": "libertaddigital.com",
-  "iso": "MRT",
   "region": "",
   "widened": 365,
   "lang": "Spanish"
@@ -25100,7 +25108,7 @@
   "snippet": "noticiaslatam.lat",
   "iso": "MUS",
   "region": "",
-  "widened": 365,
+  "widened": 90,
   "lang": "Spanish"
  },
  {
@@ -26902,7 +26910,7 @@
   "snippet": "ilpost.it",
   "iso": "LBY",
   "region": "",
-  "widened": 365,
+  "widened": 180,
   "lang": "Italian"
  },
  {
@@ -26950,7 +26958,7 @@
   "snippet": "corriereadriatico.it",
   "iso": "MUS",
   "region": "",
-  "widened": 30,
+  "widened": 90,
   "lang": "Italian"
  },
  {
@@ -26966,6 +26974,18 @@
   "lang": "Unknown"
  },
  {
+  "name": "Azerbaijan",
+  "title": "New airports , fleet expansion and US routes : Kazakhstan builds aviation hub",
+  "link": "https://www.trend.az/casia/kazakhstan/4251765.html",
+  "date": 1796015700000,
+  "sig": 2,
+  "snippet": "trend.az",
+  "iso": "AZE",
+  "region": "",
+  "widened": 90,
+  "lang": "English"
+ },
+ {
   "name": "Bahrain",
   "title": "İranın mina yerləşdirməyə cəhd edən pilotsuz aparat məhv edilib - CENTCOM",
   "link": "https://az.trend.az/other/world/4252003.html",
@@ -26976,18 +26996,6 @@
   "region": "",
   "widened": 90,
   "lang": "Azerbaijani"
- },
- {
-  "name": "Kazakhstan",
-  "title": "New airports , fleet expansion and US routes : Kazakhstan builds aviation hub",
-  "link": "https://www.trend.az/casia/kazakhstan/4251765.html",
-  "date": 1796015700000,
-  "sig": 2,
-  "snippet": "trend.az",
-  "iso": "KAZ",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
  },
  {
   "name": "Indonesia",
@@ -27096,15 +27104,15 @@
   "lang": "Marathi"
  },
  {
-  "name": "Mauritius",
+  "name": "Maldives",
   "title": "Malvinas : las contradicciones del gobierno de Javier Milei y Reino Unido tras el fallo del Tribunal del Mar",
   "link": "https://www.rionegro.com.ar/politica/malvinas-las-contradicciones-del-gobierno-de-javier-milei-y-reino-unido-tras-el-fallo-del-tribunal-del-mar-4818918/",
   "date": 1796009400000,
   "sig": 2,
   "snippet": "rionegro.com.ar",
-  "iso": "MUS",
+  "iso": "MDV",
   "region": "",
-  "widened": 365,
+  "widened": 90,
   "lang": "Spanish"
  },
  {
@@ -27226,6 +27234,18 @@
   "lang": "English"
  },
  {
+  "name": "Mauritius",
+  "title": "Entrevista a Ricardo L . Gulminelli :  La literatura te permite volar , filosofar y buscar en el fondo de las personas  « Diario La Capital de Mar del Plata",
+  "link": "https://www.lacapitalmdp.com/entrevista-a-ricardo-l-gulminelli-la-literatura-te-permite-volar-filosofar-y-buscar-en-el-fondo-de-las-personas/",
+  "date": 1796001300000,
+  "sig": 2,
+  "snippet": "lacapitalmdp.com",
+  "iso": "MUS",
+  "region": "",
+  "widened": 90,
+  "lang": "Spanish"
+ },
+ {
   "name": "Bhutan",
   "title": "Wedding Joy Turns Into Tragedy In MP Datia As Man , Son & Brother - In - Law Drown At Bhutan Barrage ; One Body Recovered",
   "link": "https://www.freepressjournal.in/bhopal/wedding-joy-turns-into-tragedy-in-mps-datia-as-man-son-brother-in-law-drown-at-bhutan-barrage-one-body-recovered",
@@ -27248,18 +27268,6 @@
   "region": "",
   "widened": 30,
   "lang": "English"
- },
- {
-  "name": "Mauritius",
-  "title": "Entrevista a Ricardo L . Gulminelli :  La literatura te permite volar , filosofar y buscar en el fondo de las personas  « Diario La Capital de Mar del Plata",
-  "link": "https://www.lacapitalmdp.com/entrevista-a-ricardo-l-gulminelli-la-literatura-te-permite-volar-filosofar-y-buscar-en-el-fondo-de-las-personas/",
-  "date": 1796001300000,
-  "sig": 2,
-  "snippet": "lacapitalmdp.com",
-  "iso": "MUS",
-  "region": "",
-  "widened": 30,
-  "lang": "Spanish"
  },
  {
   "name": "Indonesia",
@@ -27334,15 +27342,15 @@
   "lang": "English"
  },
  {
-  "name": "Bermuda",
+  "name": "Malta",
   "title": "Nava - şcoală  Mircea  - un ambasador al marinei române",
   "link": "https://curierulnational.ro/nava-scoala-mircea-un-ambasador-al-marinei-romane/",
   "date": 1795987800000,
   "sig": 2,
   "snippet": "curierulnational.ro",
-  "iso": "BMU",
+  "iso": "MLT",
   "region": "",
-  "widened": 365,
+  "widened": 180,
   "lang": "Romanian"
  },
  {
@@ -27902,7 +27910,7 @@
   "snippet": "jurnalul.ro",
   "iso": "NPL",
   "region": "",
-  "widened": 90,
+  "widened": 30,
   "lang": "Romanian"
  },
  {
@@ -29514,13 +29522,13 @@
   "lang": "German"
  },
  {
-  "name": "Algeria",
+  "name": "Niger",
   "title": "Algeria and Niger Focus on Trans - Saharan Gas Pipeline",
   "link": "https://www.italpress.com/algeria-and-niger-focus-on-trans-saharan-gas-pipeline/",
   "date": 1795873500000,
   "sig": 2,
   "snippet": "italpress.com",
-  "iso": "DZA",
+  "iso": "NER",
   "region": "",
   "widened": 30,
   "lang": "English"
@@ -29706,15 +29714,15 @@
   "lang": "Unknown"
  },
  {
-  "name": "Cameroon",
+  "name": "Algeria",
   "title": "Le Sénégal récupère son titre de champion dAfrique , Paris confronté au boycott discret dAlger , la RDC bloque les exportations de cobalt … Les 5 infos quil ne fallait pas manquer",
   "link": "https://www.jeuneafrique.com/1866199/politique/le-senegal-recupere-son-titre-de-champion-dafrique-paris-confronte-au-boycott-discret-dalger-la-rdc-bloque-les-exportations-de-cobalt-les-5-infos-quil-ne-fallait-pas-manquer/",
   "date": 1795855500000,
   "sig": 2,
   "snippet": "jeuneafrique.com",
-  "iso": "CMR",
+  "iso": "DZA",
   "region": "",
-  "widened": 180,
+  "widened": 365,
   "lang": "French"
  },
  {
@@ -30278,6 +30286,18 @@
   "lang": "English"
  },
  {
+  "name": "Seychelles",
+  "title": "Seychelles urged to explore rare earth mining potential",
+  "link": "https://www.nation.sc/articles/33397/seychelles-urged-to-explore-rare-earth-mining-potential",
+  "date": 1795850100000,
+  "sig": 2,
+  "snippet": "nation.sc",
+  "iso": "SYC",
+  "region": "",
+  "widened": 180,
+  "lang": "English"
+ },
+ {
   "name": "Turkmenistan",
   "title": "Azerbaijan Environmental and Climate Policies Highlighted in Turkmenistan",
   "link": "https://www.newscentralasia.net/2026/11/28/azerbaijans-environmental-and-climate-policies-highlighted-in-turkmenistan/",
@@ -30287,18 +30307,6 @@
   "iso": "TKM",
   "region": "",
   "widened": 180,
-  "lang": "English"
- },
- {
-  "name": "Seychelles",
-  "title": "Seychelles urged to explore rare earth mining potential",
-  "link": "https://www.nation.sc/articles/33397/seychelles-urged-to-explore-rare-earth-mining-potential",
-  "date": 1795850100000,
-  "sig": 2,
-  "snippet": "nation.sc",
-  "iso": "SYC",
-  "region": "",
-  "widened": 365,
   "lang": "English"
  },
  {
@@ -30606,7 +30614,7 @@
   "snippet": "abc.com.py",
   "iso": "NIC",
   "region": "",
-  "widened": 30,
+  "widened": 365,
   "lang": "Spanish"
  },
  {
@@ -30634,15 +30642,15 @@
   "lang": "English"
  },
  {
-  "name": "Suriname",
+  "name": "Guyana",
   "title": "22ª Brigada de Infantaria de Selva comemora nove anos de criao – Diário do Amap",
   "link": "https://www.diariodoamapa.com.br/cadernos/cidades/22a-brigada-de-infantaria-de-selva-comemora-nove-anos-de-criacao/",
   "date": 1795819500000,
   "sig": 2,
   "snippet": "diariodoamapa.com.br",
-  "iso": "SUR",
+  "iso": "GUY",
   "region": "",
-  "widened": 90,
+  "widened": 365,
   "lang": "Portuguese"
  },
  {
@@ -30750,7 +30758,7 @@
   "snippet": "dnoticias.pt",
   "iso": "HTI",
   "region": "",
-  "widened": 180,
+  "widened": 365,
   "lang": "Portuguese"
  },
  {
@@ -32474,18 +32482,6 @@
   "lang": "Unknown"
  },
  {
-  "name": "Jamaica",
-  "title": "Project blue for Kingston Harbour - Jamaica Observer",
-  "link": "https://www.jamaicaobserver.com/2026/11/27/project-blue-kingston-harbour/",
-  "date": 1795757400000,
-  "sig": 2,
-  "snippet": "jamaicaobserver.com",
-  "iso": "JAM",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
   "name": "South Sudan",
   "title": "South Sudan plans five - block oil licensing round to raise crude production",
   "link": "https://www.azernews.az/region/268187.html",
@@ -32495,6 +32491,18 @@
   "iso": "SSD",
   "region": "",
   "widened": 365,
+  "lang": "English"
+ },
+ {
+  "name": "Jamaica",
+  "title": "Project blue for Kingston Harbour - Jamaica Observer",
+  "link": "https://www.jamaicaobserver.com/2026/11/27/project-blue-kingston-harbour/",
+  "date": 1795757400000,
+  "sig": 2,
+  "snippet": "jamaicaobserver.com",
+  "iso": "JAM",
+  "region": "",
+  "widened": 30,
   "lang": "English"
  },
  {
@@ -32834,7 +32842,7 @@
   "snippet": "newsinamerica.com",
   "iso": "NIC",
   "region": "",
-  "widened": 30,
+  "widened": 365,
   "lang": "Spanish"
  },
  {
@@ -32932,6 +32940,18 @@
   "lang": "French"
  },
  {
+  "name": "Guyana",
+  "title": "Court in Guyana orders forfeiture of illegal mining equipment",
+  "link": "https://www.cbc.bb/news/regional-news/court-in-guyana-orders-forfeiture-of-illegal-mining-equipment/",
+  "date": 1795722300000,
+  "sig": 2,
+  "snippet": "cbc.bb",
+  "iso": "GUY",
+  "region": "",
+  "widened": 365,
+  "lang": "English"
+ },
+ {
   "name": "Cambodia",
   "title": "China advierte con represalias ante nueva ofensiva arancelaria de Trump y pone en riesgo la tregua comercial",
   "link": "https://www.df.cl/internacional/ft/china-advierte-con-represalias-ante-nueva-ofensiva-arancelaria-de-trump-y",
@@ -32951,18 +32971,6 @@
   "sig": 2,
   "snippet": "centralasiatimes.com",
   "iso": "TJK",
-  "region": "",
-  "widened": 180,
-  "lang": "English"
- },
- {
-  "name": "Guyana",
-  "title": "Court in Guyana orders forfeiture of illegal mining equipment",
-  "link": "https://www.cbc.bb/news/regional-news/court-in-guyana-orders-forfeiture-of-illegal-mining-equipment/",
-  "date": 1795722300000,
-  "sig": 2,
-  "snippet": "cbc.bb",
-  "iso": "GUY",
   "region": "",
   "widened": 180,
   "lang": "English"
@@ -37088,6 +37096,18 @@
   "lang": "English"
  },
  {
+  "name": "Papua New Guinea",
+  "title": "Pacific Elder Voice accuse Australia of climate betrayal at COP31",
+  "link": "https://www.postcourier.com.pg/pacific-elders-voice-accuse-australia-of-climate-betrayal-at-cop31/",
+  "date": 1795558500000,
+  "sig": 2,
+  "snippet": "postcourier.com.pg",
+  "iso": "PNG",
+  "region": "",
+  "widened": 30,
+  "lang": "English"
+ },
+ {
   "name": "Botswana",
   "title": "La BAD presse les Etats africains à valoriser localement leurs minerais – Agence Afrique",
   "link": "https://www.agenceafrique.com/65826-la-bad-presse-les-etats-africains-a-valoriser-localement-leurs-minerais.html",
@@ -37098,18 +37118,6 @@
   "region": "",
   "widened": 365,
   "lang": "French"
- },
- {
-  "name": "Papua New Guinea",
-  "title": "Pacific Elder Voice accuse Australia of climate betrayal at COP31",
-  "link": "https://www.postcourier.com.pg/pacific-elders-voice-accuse-australia-of-climate-betrayal-at-cop31/",
-  "date": 1795558500000,
-  "sig": 2,
-  "snippet": "postcourier.com.pg",
-  "iso": "PNG",
-  "region": "",
-  "widened": 90,
-  "lang": "English"
  },
  {
   "name": "Bolivia",
@@ -37214,7 +37222,7 @@
   "snippet": "leral.net",
   "iso": "GAB",
   "region": "",
-  "widened": 90,
+  "widened": 30,
   "lang": "French"
  },
  {
@@ -37266,6 +37274,18 @@
   "lang": "Unknown"
  },
  {
+  "name": "South Sudan",
+  "title": "Energy Capital & Power / Press release | South Sudan Targets 400 , 000 Barrels per Day ( BPD ), Calls for Investment Across Energy Value Chain at South Sudan Oil & Power ( SSOP ) 2026",
+  "link": "https://energycapitalandpower.africa-newsroom.com/press/south-sudan-targets-400000-barrels-per-day-bpd-calls-for-investment-across-energy-value-chain-at-south-sudan-oil-and-power-ssop-2026",
+  "date": 1795551300000,
+  "sig": 2,
+  "snippet": "energycapitalandpower.africa-newsroom.com",
+  "iso": "SSD",
+  "region": "",
+  "widened": 365,
+  "lang": "English"
+ },
+ {
   "name": "Dominica",
   "title": "Infrastructure Improvements at the Indian River Eco - tourism Site - Government of Dominica Web Portal",
   "link": "https://dominica.gov.dm/notices/infrastructure-improvements-at-the-indian-river-eco-tourism-site",
@@ -37275,18 +37295,6 @@
   "iso": "DMA",
   "region": "",
   "widened": 180,
-  "lang": "English"
- },
- {
-  "name": "South Sudan",
-  "title": "Energy Capital & Power / Press release | South Sudan Targets 400 , 000 Barrels per Day ( BPD ), Calls for Investment Across Energy Value Chain at South Sudan Oil & Power ( SSOP ) 2026",
-  "link": "https://energycapitalandpower.africa-newsroom.com/press/south-sudan-targets-400000-barrels-per-day-bpd-calls-for-investment-across-energy-value-chain-at-south-sudan-oil-and-power-ssop-2026",
-  "date": 1795551300000,
-  "sig": 2,
-  "snippet": "energycapitalandpower.africa-newsroom.com",
-  "iso": "SSD",
-  "region": "",
-  "widened": 30,
   "lang": "English"
  },
  {
@@ -39358,7 +39366,7 @@
   "snippet": "themorningsun.com",
   "iso": "BHS",
   "region": "",
-  "widened": 30,
+  "widened": 90,
   "lang": "English"
  },
  {
@@ -42020,18 +42028,6 @@
   "lang": "English"
  },
  {
-  "name": "Jamaica",
-  "title": "Bauxite sector can contribute more to economy , says Scott Mottley",
-  "link": "https://www.jamaicaobserver.com/2026/11/22/bauxite-sector-can-contribute-economy-says-scott-mottley/",
-  "date": 1795332600000,
-  "sig": 2,
-  "snippet": "jamaicaobserver.com",
-  "iso": "JAM",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
   "name": "Gambia",
   "title": "El fallo del Tribunal Internacional de Justicia sobre el genocidio rohinyá influirá en el caso de Gaza",
   "link": "https://elpais.com/internacional/2026-11-22/el-fallo-del-tribunal-internacional-de-justicia-sobre-el-genocidio-rohinya-influira-en-el-caso-de-gaza.html",
@@ -42042,6 +42038,18 @@
   "region": "",
   "widened": 365,
   "lang": "Spanish"
+ },
+ {
+  "name": "Jamaica",
+  "title": "Bauxite sector can contribute more to economy , says Scott Mottley",
+  "link": "https://www.jamaicaobserver.com/2026/11/22/bauxite-sector-can-contribute-economy-says-scott-mottley/",
+  "date": 1795332600000,
+  "sig": 2,
+  "snippet": "jamaicaobserver.com",
+  "iso": "JAM",
+  "region": "",
+  "widened": 30,
+  "lang": "English"
  },
  {
   "name": "Malaysia",
@@ -44124,42 +44132,6 @@
   "region": ""
  },
  {
-  "name": "Croatia",
-  "title": "Croatia’s JANAF repairs pipeline, resumes oil supply to NIS refinery in Serbia - Balkan Green Energy News",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTDVOazhOWUJJZkNCaXI0YnVmR1U0MkROemZiMVNITEJLNVo2b3pvTkY2Nm0tTTY5aVB5SE90NXp3ZXBPRll2eXhqYU9EN2dWUTBod3B3a0w4UU5aVnZ6c2dPTEF0a3FEN0FhVGtBVjJ1enJBMnlMN2JVazFKYnVmNF9EVFp0LWd0N0tqZl94Vk95N0U4cElQT3NJVktYNy04VVVmVXNKdU5ZSkRhaDZwSQ?oc=5",
-  "date": 1795184920000,
-  "sig": 2,
-  "snippet": "Croatia’s JANAF repairs pipeline, resumes oil supply to NIS refinery in Serbia  Balkan Green Energy News",
-  "iso": "HRV",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Turkey",
-  "title": "Turkey targets drilling in Pakistan's Indus C block by 2027 - ssbulten.com.tr",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSFBrU2I5OWRJWi1hODBuLXBGWkd1NG1XRkJLM05PdS02a21XSmV2TXN6eGw1bU5RdGJ3RnlTdE5vWFdJcEEwa0lIdjIyeUVRUlJ2WHcxNjgtQkVMazRlUElxSXF2ZnRoR1pscjJpRE9WOU1JWFR0RUxVbVhOUl95QTZTTk5CRmJ4b29TcWEwbUtVSFJvVEo5MDA0OVdKZGtuYVhZeXVmdW0?oc=5",
-  "date": 1795183306000,
-  "sig": 2,
-  "snippet": "Turkey targets drilling in Pakistan's Indus C block by 2027  ssbulten.com.tr",
-  "iso": "TUR",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Benin",
-  "title": "Burkina Faso : 37 milliards FCFA prévus pour relancer la mine de zinc de Perkoa - BENIN WEB TV",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRE1vUU9vNmU0RDBfWkpBdGVFN1ZtNURWdkdFaGJ2Q0szS1JPR1ZNU0xLN2t2cU42RmhmNEpabHhsYURIUU9qV1hxMFpTTkVyYnhudFdVeW55NGRTZXE0eEwtcl9GT3JVUGlpYjQtRzJxUWp2TThQb2h5b01BeC02QzJvSGxVdw?oc=5",
-  "date": 1795182870000,
-  "sig": 2,
-  "snippet": "Burkina Faso : 37 milliards FCFA prévus pour relancer la mine de zinc de Perkoa  BENIN WEB TV",
-  "iso": "BEN",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
   "name": "Mongabay India",
   "title": "Forest villagers protest tourism curbs after tiger translocation",
   "link": "https://india.mongabay.com/2026/11/forest-villagers-protest-tourism-curbs-after-tiger-translocation/",
@@ -44168,18 +44140,6 @@
   "snippet": "A three year old tigress, T138 was released in Buxa Tiger Reserve in West Bengal on October 2. While the translocation has been lauded as an important step in wildlife conservation, people living in forest villages have protested restrictions on tourism activities imposed to mini",
   "iso": null,
   "region": ""
- },
- {
-  "name": "Gabon",
-  "title": "Gabon : les causes du naufrage de la plateforme Prospector 5 restent un mystère selon Borr Drilling - Gabon Media Time",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUzdnR1NCNHB5aElXLTcyb1RZVXlzZXRYMDBmY2NIUW1mZWk2LUJ1MzlxZ3ZtNU9ySjFtWGdKVE44a1BZdWNaamxnVVFSU1ZESlo3LXhHUnM5Rl9IZVRBQWg1SldMcVFBdHVfOFZBNXNkdFpGVmY4Ql9WanlMcFZYM1Vfbkk3M1JGRGVUSnRqVnRqbFIyT1pyYmtiTExoRFZCcTU4VzlEbV9FN3RfeXRLTFFCSWJLZkNXQ0VjQkI5cDZRQzQ?oc=5",
-  "date": 1795181580000,
-  "sig": 2,
-  "snippet": "Gabon : les causes du naufrage de la plateforme Prospector 5 restent un mystère selon Borr Drilling  Gabon Media Time",
-  "iso": "GAB",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
  },
  {
   "name": "Argentina",
@@ -44192,18 +44152,6 @@
   "region": "Chubut",
   "widened": 0,
   "lang": "Unknown"
- },
- {
-  "name": "Zambia",
-  "title": "Zambia needs stronger pipeline of bankable climate projects, Siame says - Zambia Monitor",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWGhBZVhwWFEtNTU2Um83ZF9tMUVBbjBVWkV0bW9GNTI4eGNZTkt1UkswMi1HSlRYLURjTG5kMk1BbzR3aFpaQ3oycW9FTHpkRHZWQ21iVVNXcGJlTXFxQ0lPVGRYa3NHZDdzUnBvdUNiQ29ZTDlOSDJEemxSUlprQ01OTjNGYzBTOWxvdDlmNGNvNlAtN0gwckNZV292RzJWMEFCbzJPWlVKaXdF?oc=5",
-  "date": 1795180000000,
-  "sig": 2,
-  "snippet": "Zambia needs stronger pipeline of bankable climate projects, Siame says  Zambia Monitor",
-  "iso": "ZMB",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
  },
  {
   "name": "Ireland",
@@ -44390,18 +44338,6 @@
   "lang": "Unknown"
  },
  {
-  "name": "China",
-  "title": "Is China’s 195km pure hydrogen pipeline a clean energy breakthrough? - South China Morning Post",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSENNV2E4eV9QLWxDSFB5SUNHUTNFOUh2a0tHSHAteHpIS0tMZUhZeWFzUTg3Wms5dU9ySVpoLVJhQ3BnMC1oYUVZbnI0SE8xTS15eGR3SGlIRmVPYUtWOG9nZkx1RTBlOHhQVUFEZlJhYzNILVBvalN5RkZETnYwdHd4Vk5qTUtPazdTbXNQc2hQRExiRzhiUWd0QWp0Yl9oTnNlcVhqQWp1dGpQeGM1dC1OYTJncExWbGMwRtIBvAFBVV95cUxNWUI3Mnptb0NDWHR1VklQRVYxYlVjRkkzTWNiUVVyQ2E3MXVwOWRlQ2VfVEN2akF0c1ByQkRUWVhURVpYSGpIRnVRWmU5OF9LYkp3aVNzQ1M4V3BpeGtKM3huVzJIRE1lbk5LMEttTG45M0VlN3NFRXVnMXRiR2trRHlSV3d4dnF5YWNfUkkta3ZocGpJeUhSbl9zNU9HLUhYZTNLSldwSml6d1BDVDRvWDJWX1MyLU9laGZ3VA?oc=5",
-  "date": 1795165209000,
-  "sig": 2,
-  "snippet": "Is China’s 195km pure hydrogen pipeline a clean energy breakthrough?  South China Morning Post",
-  "iso": "CHN",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
   "name": "United States",
   "title": "U.S. Senate permitting bill puts New Jersey’s clean water protections at risk - The Jersey Vindicator",
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeWo4Y2dtcEI5NnVPdERER3REa1NsZlVkRTZLS3QzZWRKcHRsQ3JmYm9HQjlXNEVSVTNFQ29xRWZLSWh2WGtBaHVnSU1iMXpqUWVlU1VMVHVyR3J0VUgxTHhBVEV4b3BpTnIybnM4VXFMU3Z4VHZGUHMzeHpLSWxLUC1hU3hmRW43N2xxVjhQSWN4MGNxZUlTQUxsQlA5eS00dW5NRTJBcnpOY1V5RmgtSmxuSXlZZWs?oc=5",
@@ -44496,150 +44432,6 @@
   "snippet": "Could an Amazonian Highway Open a Pandora’s Box of Pathogens?  Gavi, the Vaccine Alliance",
   "iso": null,
   "region": ""
- },
- {
-  "name": "Russia",
-  "title": "Ukraine strikes key Druzhba oil pipeline station in Russia's Tatarstan, General Staff confirms - The Kyiv Independent",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUGNDM1JRSUp0WEtGYmRIX1FiNDBqakNyU0Q3OW9idG9kaWk4Um9DaXdMVUdLaVdINEtTbnVTU0hZTWdqUUZuNllqeXIwMjVyUFRMcjZsTUNXcW1qelFYYkliTTVsY0xPeFl0Qm5mdlhQWHNfbDktX3BVVVE3NTFBSzRPVWlGTkRpeUpGbjVLVUhWMG1CbWppMHAyVV9RZlEyNk0xU2ZRd3ZGMVZlckFjZnNIZl9nb3ZwbDJSWWl3?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "Ukraine strikes key Druzhba oil pipeline station in Russia's Tatarstan, General Staff confirms  The Kyiv Independent",
-  "iso": "RUS",
-  "region": "Tatarstan",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Iraq",
-  "title": "Iraq Restarts Kirkuk-Ceyhan Pipeline After 12 Years - www.mees.com",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa2Rqamt3Z2Q0MUoxcEI5TU5WeHZtbTVqMGFkWHBSV2NqT1JfYXpKdVJMOWpTeDFfWFgwdFVlMFRfajNLU1lTZGlGTy0wQ2RaQ3NjTlJkSWMyWjJWa1hBNFZoX25OdktXUmE2UTUybmZmeU9tNE94WU9jLTAwUkxXVWw0ME50cDlPajc0LTBJZC1pd29EVUt2RjVUN09zTDF5Rm5OWV9mLWVLRU9ZLWRRQkVpSF9sc045VTJIYlVnOVdlNTJWbGhz?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "Iraq Restarts Kirkuk-Ceyhan Pipeline After 12 Years  www.mees.com",
-  "iso": "IRQ",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Iraq",
-  "title": "Iraq resumes oil exports via Turkey after 12 years - Ocean Energy Resources",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYXBBQ3ZzaUlkbFhTOTJGamtUdlZxbkN3Z2stTkRBSHloUjlNSGNFUXl6VU5kWVpCYnlhdnFtaktwbmszZDViMVZpcVAyaHlMdnRSejk0LUVxSEZSSUN6Tm5uRVFielZVdExfWUhyRjV0bkc0Z1d6RkdUa2tfd24yVDF3eUc3ODhabzdmVWlxZDZLQ0NFc0RCNmpqWUc?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "Iraq resumes oil exports via Turkey after 12 years  Ocean Energy Resources",
-  "iso": "IRQ",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Guyana",
-  "title": "3 Oil Stocks to Watch as Exxon Guyana Reshapes Deepwater Drilling - Simply Wall St",
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNnBsUXllS1JJSE9rTFhsanEwRzY3eTJ5X3Azb1J3NXdxVW40ZDYyS0ZRMUUzQ0tlNTQ5WElmYlhSa3M3bFd4cFF6eUV3MkNXaUo1bk5uNG5ELUlSUGRwc09lUUxscDI4TThGbGthYVhScF9GbDJUWUc4SktUOHd1dmVkaWhHUjQ2ejVIY1g1S2d4YjVyQWZ6ay1OUnpXMUp2TWhSLTM4OHFRX1RSV2ZKLXBGRmhlQllGb1RPNVgzUVNlcjhPRGfSAcsBQVVfeXFMT0VtVlI2dVlYdDAwLU42UkphMFlEeG1vUy1vTTlWUThGT3Z2Q2VPWGpkbEd4U2JqLWdUeTg1YkRiSUptQ2ZqOTJCaUJvaVlxeVE1dVpvbmxfeFZxUzE0UW9xT3gtb1BRQzdrUDJoRXFYRGVmLUFHSDF2bXJxMnlMenVzRjdsbzdhUjlJaFBEYmhQdFpyMUVsWDEyX0xzcGNrWF91UUVKNC0tOFhhSnFYVnNOZEdOanlQVU50RE5UV0ViRUp0eUdvM3hZaVU?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "3 Oil Stocks to Watch as Exxon Guyana Reshapes Deepwater Drilling  Simply Wall St",
-  "iso": "GUY",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Benin",
-  "title": "Burkina Faso grants new permit for Perkoa mine, four years after the 2022 tragedy - Bénin Web TV",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNTI4QjRKbW5RZHpmeW1PN2RsbElsTHBCdnFDNWg0ZTAtX1lVMTBoa241MmM0ZlhyS2RMRWxpNUU0dUZPSERoX1FxWVA1UGZ2RmVoczgyZXNlcFQ3TmlTcnZ5TnZLX1JYV3o4WWZMZ19HOWlWd2plM2ZRdWJPbndKeFZha0pnVW1tamRSbkVFSmc0MkVTTzJ4VmR6VlBYdjRTWXBUQTJGSndXZw?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "Burkina Faso grants new permit for Perkoa mine, four years after the 2022 tragedy  Bénin Web TV",
-  "iso": "BEN",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Benin",
-  "title": "Ivory Coast: Endeavour presents gold mine worth over 700 billion FCFA in Tanda - Bénin Web TV",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeUpHcV9zSjZ3UVJTbEJFSzJ4NUtJeDRBcmQ2N3V0bHhEa2Z0UFFLQi1LUjBSWmZGT3AyWWw4VHNuc2FaSzh4aWdJbmFjM1ZQclpybjZfRUJCSnlkbVVqWUJoM2JJS0JDdkZCMi10VkctSlczdmwteE41cUJyUG9QUGdQSGZiWFNuMlJMblVHc3pBSVdrZFVCWGpiWXhXZGdtVFZ6c05B?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "Ivory Coast: Endeavour presents gold mine worth over 700 billion FCFA in Tanda  Bénin Web TV",
-  "iso": "BEN",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Togo",
-  "title": "Togo: Evictions in Lomé postponed to January 15, except on sidewalks - Bénin Web TV",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZEs1c2FDbjVRby0xWjZiVno0NjNaWVctaE1sT1dMQWl3QjM5UU5YSENXYW5ndkt2dFk4blNjQ2xtcjJ1Ym1wTm0zNFF0ZWF1N2RaVTdLOHVybV9Eb1VZVzdSVHRNMVAxNlpTcGhqTEhaeTJUYlNCSEtnVFhpZUp3SGFCTjFCQzZvY2J1MjgwVmJoNmFRcWs0?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "Togo: Evictions in Lomé postponed to January 15, except on sidewalks  Bénin Web TV",
-  "iso": "TGO",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Angola",
-  "title": "Valaris DS-9 drillship finds hydrocarbons at Tchihumba West off Angola - Drilling Contractor",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM1JvN3hjMWRvWWRiWFBrdlJlVVBSdmZHejdMM2tGN1FlVGhwUmJxQm8yUml0U1lXTGNrOHlEM2huWnpDTWJpZHp0NFVNZTNFNjhRV1o0NEJ4dl9kY054N0NsU1dPYzd4QjdXTnNJXzFGSjAxN3l3RTJRWXl6cVFmMVVlVDVDOXRpWVMwMy1ZRXloX3RpZVRNaDZMSnFqUnIzWEl2aXFQM2R6T2M?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "Valaris DS-9 drillship finds hydrocarbons at Tchihumba West off Angola  Drilling Contractor",
-  "iso": "AGO",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Angola",
-  "title": "Sonangol E&P strikes oil at Burututu-1 offshore Angola - Drilling Contractor",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObFZGZTRHdmNZWXUwTkt0WTJqVjBZWTJrZm53VnhtVklEX1pNd2dXMXdMX3kwY2tBak9INmxxMzAxMi1LeVhrcGhEWlY5RGdKaGRDdGMyUFRGSXplOElYc01nWENtaXdZN1k5d0gtV29UenBRVE9aQUVJbThMQWl5SkVuWWNHcDFnaXpmVURZWC1PTWxJ?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "Sonangol E&P strikes oil at Burututu-1 offshore Angola  Drilling Contractor",
-  "iso": "AGO",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Angola",
-  "title": "Angola’s $180 million De Beers bid puts $1.8 billion value in play - Mining.com",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOC15dFlmbm5fV1k0LVFkWmRwSloxUGNpRElBSUlfNUJNNkNrZWhJa0JSaHozOVRDc3dGLU9vQW54emlqVVdfTW5QRW5iTE1sU1M2WU0yTUJIOV9FdVRBdVdrMl9TemJEMXZiWHV6cU15X1dvVmtNZVBManBpLUoxY0tNNFVybUFsa1JDa3dwQXE?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "Angola’s $180 million De Beers bid puts $1.8 billion value in play  Mining.com",
-  "iso": "AGO",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Lesotho",
-  "title": "Ex-miners petition Parly over compensation grievances - Lesotho Times",
-  "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1oTDRBZkliek42aXoyQWwydkpYMDdCMm9Sc0I4YVpzRDFuOXpQeXk5TVUxbnNHUVJlQXIxbFJodk9vcEE?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "Ex-miners petition Parly over compensation grievances  Lesotho Times",
-  "iso": "LSO",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Oman",
-  "title": "Iran says tanker hit naval mine near Oman’s Khasab - The New Region",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSF93eDdiZXczQWpoSmpkTVpWTGZTdEpMbkYzdE5vcHdOWngzaUY2SUFVaEtTS1VHRDJDeDljSFdPSmZ1X09jZlJuSnhsUEY1NzdWbWZPalB2X0tPSWFXX3FtYmV2RlhyY3dsUTczN0J4Y1gxTzQxT1VIaG5uWEU2Z0E2VG53YTNKcFh1VFdTaw?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "Iran says tanker hit naval mine near Oman’s Khasab  The New Region",
-  "iso": "OMN",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
  },
  {
   "name": "United States",
@@ -44942,162 +44734,6 @@
   "lang": "Unknown"
  },
  {
-  "name": "Turkey",
-  "title": "Gerapetritis on undersea cable: French vessel operating within Turkey-Libya memorandum with Greek permit and Navtex – that is enough - ProtoThema English",
-  "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNN2dWWGd1anpGN1lkeHB3YWtrNjExalUxRVhHaWVKUVU1TVlIYzlGRFRnenV2THVhRHhvb0U3Nzc5MFBCTWpPT1dnY0pYQ1BEMEFlS29zMEVvQmtKelI2TVNkcU90Q1Vab1BxSXFEQUpYc01OUWF3Y1VOeUkxYkpyUU1VbEtEZHBVNzNmd0lhRk5aN1RyMHVnOENuakZWWjFiZFlXWUd6WndtVkZSWDJQY01uZjZMR1ZHbjZ3Ti1taUpBUXI5enZRRGc5eVQybExTczVJZ3pWOHliWkhIN2Jtb2s4T044ZG1TM2k5QWdoelZ1a3c3d1R3NDF3?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "Gerapetritis on undersea cable: French vessel operating within Turkey-Libya memorandum with Greek permit and Navtex – that is enough  ProtoThema English",
-  "iso": "TUR",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Samoa",
-  "title": "US issues first deep sea mining leases off American Samoa - Oceanographic Magazine",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUkR0UURJaE5XdmdUNXBGTWQxamtXNVJjdGo4QklwSWdVRVN2U1lpVTFQME1aMzdfQ1BiTEhvNXRkeDl3YVFpeVVRSGwxdjJuVUhQLXhTV1NrNWZhZGV0TjBMZkZKckFaeEVkVTRQdzRUNFQ5cWxmM053UzJ1VTlsSXJZTEx2QVpjZEV3cnpSaFNoWlh4aHZLTnBHckg5Zw?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "US issues first deep sea mining leases off American Samoa  Oceanographic Magazine",
-  "iso": "WSM",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Samoa",
-  "title": "US leases American Samoan seabed for mining in auction deemed illegal by court - Mongabay",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNODk5Rjk4RWRRYnFERnY2Z2lTTGFGeGpjcy10WUxHcFhiNGZBOW5Yb1RvM21WYUFRamN2dFI3bzZMb2hSMHZlVWpiWVlyV21JS3NwX2ZzY3VwYkhhSmJCTXEwZXJwUU1KdG1RUmZIeU5jY2pLRUF0T1FVS0xndGdmalBiR1hIcFFhVnZ5c2RmaXZwMnZDdWFhNy1nY050QWp5bVRweWVoOWZLVXFDMXFCOGNNWdIBuAFBVV95cUxOVDlYNVB5dTMtM1huQXQyenVVTm5tTWZUYTl6ZWZyajM5S1B4RjNIZVczaTBIVVRKU3FUTS1JRnVwVmlEWmRLdjYxV0VxVE9xZWpyc2NFdUlsZzgwa1FvbXdVcGpQTEUtVFdjU01CUWxYODVNTkRYbnplRTY5NFdBZW5uRnNsV0ptVm04R0FDTThfRE5UNmtnYklnUTVTVTcwS2RwTXRyMjhLZ0dMS19CWFQ1ZXV0Smxv?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "US leases American Samoan seabed for mining in auction deemed illegal by court  Mongabay",
-  "iso": "WSM",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Samoa",
-  "title": "Feds Auctioned Off Deep-Sea Mining Permits In American Samoa. It Wasn’t Legal - Honolulu Civil Beat",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWW80WWhlc2ZYVHRSY0w5RFhCNzZjelRJX3F6NFRtUExKWWFBRkNfRUM0YVJDWl9zV005aXE5LXRHc2NvSm5jMThXMUxodnVhMkZReDRqWVkxdk1LTUtlLXZuZHVhSFRxYy1aQk9US0lqNG1BN0hXNlFBYVBqeEtHNkxBSEpGRi04NDVjUXhxTGNxd21uQlZGWDRaZEdqclotUlByZTJBeXZ6Q29QcENV?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "Feds Auctioned Off Deep-Sea Mining Permits In American Samoa. It Wasn’t Legal  Honolulu Civil Beat",
-  "iso": "WSM",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Samoa",
-  "title": "US holds 1st deep-sea mining lease sale off American Samoa despite court ruling - Anadolu Ajansı",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV1RjeVRkMW4tcGl1X3JUdXB6OWZqQUk5dmNjVV9VNUN5RWxPNkhmaUtBblhsSGdCQmdNNmp2S2lETFdaVjlhYzNJQkU5YUlXMWRUd1RhWjUwbUNVNk82Vk1ncE9KOWRzbUVnaWozNFJXUWhfQnR3YUZQWVNiRjNES3k3eTE3bEN4TVRWaW44SHNCcEp6cU9QS3g5cThoUzBPbFdiYW9zUmEtcHFOYnZoZlp6MG1WcERrNDlsXzJR?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "US holds 1st deep-sea mining lease sale off American Samoa despite court ruling  Anadolu Ajansı",
-  "iso": "WSM",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Samoa",
-  "title": "Only One Company Bid as the U.S. Auctions Its First Deep-Sea Mining Leases Off American Samoa - Nature World News",
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTDB1WjE2Q0JReWVZRk5pWmJnRUdjc2xyRXlGNHM3QUlkdlV0NEthZDNlTlRhMEtFMG9jS25PUVhqT2ZLMXVXcEpoMjBNQXA3YTBEZ3htOVUyRzhjUWExUTJBa2UzdzRtR3FRZ3M4TGRVUEppNWF5YzZPSWxITmJuVUNuTjVjc0ExRldaQWtxck9uYUJyUHdNaHdvM1FncTNxd3hXRzVESEJjOGZSNG1JbGVDSE9XaXVQQnVCMkFvRG50WjktWGxFT2w4MEx2V0I4SGZscmZjVTFGNUtI?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "Only One Company Bid as the U.S. Auctions Its First Deep-Sea Mining Leases Off American Samoa  Nature World News",
-  "iso": "WSM",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Chile",
-  "title": "Bill Gates visit fuels row over who should own Chile’s copper - Mining.com",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSExuZVQ2dnRzNVRSNG9JRFVpRUZaSmtpd3MwamxUX0d5OEV0aktsMWJNYVhsNG5EdTVfSVQyUm1wVTJjMWJScE1PcWZXSkhfVGs4ejA0VGZxVzNoejVRMzhsa2NLNVdYSkQzeFZ2ZkZ0V0duNE5TdTgxMjAtNktWc1k3Mi1KRlZUTEhCcE0zNm9uUQ?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "Bill Gates visit fuels row over who should own Chile’s copper  Mining.com",
-  "iso": "CHL",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Brazil",
-  "title": "Brazil's Lula advances legal protection of Indigenous land during visit to Amazon leader Raoni - Anadolu Ajansı",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcUNKVDhQRGxnVFJNUno2dzNFbHNRR2VoSnYtLWpjTF9nZFYwQWE4cU1DSF95d3RQM29MYW1qLUdqMUdrS0xXTlh3V1J5dzNuaFlfNlpEVUF5dXV0aV9kbmxURS1pX19Da280SjBkcnhUdzd4djhBOWhucXAxbk84RUV4MkU0aElvUUpvX2NrVjhnci1VMXJTZjJFNFUxZmVvZjlBNTdjaG5rdWJfUGlHWE1rUmZFbmx6TzlHWHIwT0Nxb1FmbWVXSmtwVG02VkM4?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "Brazil's Lula advances legal protection of Indigenous land during visit to Amazon leader Raoni  Anadolu Ajansı",
-  "iso": "BRA",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Brazil",
-  "title": "Brazil's Lula Moves to Protect Chief Raoni’s Birthplace in The Amazon Rainforest - Deccan Chronicle",
-  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaFhRMDlvZmRUNWFxc25Wai1pNmM1WXc4OTNkME92aThqbkY5b3AxdElaRk5Hdk1VdlRYNUhHQW1YaXBTZk02WHFvVThFVTU3Y0ZvMGpaVnVySXRqSlNvMHViWlZFbDVRTG1DTEJrQ3pOM3hkbWEyUTAtLV9YaFNJa2tQenVJSDlpMkhuUUZVNTNUYzhfRUF6ckxuM1RQa1dtTkM0Vm9udGtFSWFBSDZwM1ZZd0VDRExEVjZPck1oRHR6UlVlT2VyQ2FQcFV0VzRseVpDYVVkd9IB3AFBVV95cUxOS2FfQjZzZEdtMXZvdG92d0ZtcC1od1I0U092dFFWUXg0ZE5IakRsRGtXek93NFhvQ3kxcUdKYXBZTWYwVTB5bnFqZFhPRHFnTWlBUTdVYjJSYjIzaDZvN1RMNnFmdENJNUNGV2hMZm1XWmRsdGl3bEtqdHRQS3d2aFVYb2duVmpDUEFhNzBJZ0JxOXdMYW02S2lWZFFVNnVHQ1dTd1hWNWhNdFpDWE5KUFFnaUdIWWtQODNlTlBaQjVYSXIyTm9VMTF1amlfTk9DVXh5VlFLeGtxOG9v?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "Brazil's Lula Moves to Protect Chief Raoni’s Birthplace in The Amazon Rainforest  Deccan Chronicle",
-  "iso": "BRA",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Brazil",
-  "title": "Brazil Recognizes Chief Raoni Metuktire’s Ancestral Land as Indigenous Territory - teleSUR English",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMElzYWQ2NlJyU1JCX3dNbnB5TnZ6VzU5SWpNV1R5eGhXSjdLVFZNeTNFUG5mQ1RmbWViWUFwa2xidFB3ODhYWHc3SFNsSTRGQVdSS0xSM2lxbVNRMGd2Wk9KUFZmTUVBYmVrRTVEd1pKUW4xUlBIcktoaXJxUGdoTkVNM09lUnRVb2xsQjNHUVZGV0Iyb05CWjA3Z3NrNFVuT052RGxrYmhQc3ltUGtRcA?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "Brazil Recognizes Chief Raoni Metuktire’s Ancestral Land as Indigenous Territory  teleSUR English",
-  "iso": "BRA",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Malta",
-  "title": "Forged architect's letter submitted to Identità for residence permit, court told - Times of Malta",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVVZ4ZjU4YkVEUHhkSzB0eVFsZkROTTBjVkVfbE82VEpKenNudVZwYUtyVVBDNkdQOU9HbW9kdWVyeUZDclRHanNUekdPOFlwVGNDb2x2em8zTk4waTNwYzFzNG1RSVZlX0VDUHJVeldJamdIMXNBUFFYR0o0OERVdlFQaFZuYmd4VHZ0MlUwRGwyUlQyaVZBNE91dkEzTDd3dzJCcnBhVmFFUQ?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "Forged architect's letter submitted to Identità for residence permit, court told  Times of Malta",
-  "iso": "MLT",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Malta",
-  "title": "EU's formal letter to Malta regarding regulations on products that do not contribute to deforestation - TVMnews.mt",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSUpxY095MlR5d1pQNUoxeERRUFItRFJ3ZkNtbnVlRlkxTFdLSHhMLXNqcWJ2Z29XUjUyX2I2ZzBON245M0RTRjlYck5XUEt6b3RiYWNKejJKRUJOUXZqM1hoMjVEVkRqT1B4dEZyeFJ1RVRMUXI5TnBuc1AycmxCcWlndjlmdzR5YVdzT3lQZnpOWGxCRXI4dmU2aVpReVUtVzVlbF83TFN4eWptamduTFVtSWU3YUdDWVBZeHh0NzRMNEJFX1Nz?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "EU's formal letter to Malta regarding regulations on products that do not contribute to deforestation  TVMnews.mt",
-  "iso": "MLT",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Guinea",
-  "title": "An Air Niugini Boeing 767-383ER bound for Port Moresby, Papua New Guinea made an emergency landing at Davao International Airport (DIA) on Saturday morning, the Civil Aviation Authority of the Philipp",
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdlFsOEVpaHpUYkRPVDBpa3NuZU1Wb1dzRmxNclNDUVN1bFVBbEt6WGxneWN0Rmh2bFJvVGdWRV9Bb2tTSUJXZ21BcGFpZERuaEZyaTJpT2N3ajdNN25BNEpaWEZFTEJDV0dncnFWTHVpajNUa1hZUlpVd0VPaU85Z3lSVG82NjM5MG1DaVZRYWZ5T3B4NVo0cEJwTUZfbWpaMU81dVZjd21KSVJPUVF4dFZpcE1VUnlGZXpSVzJWbTBvUzdLb0thZEU1OG1RVGdXTkE?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "An Air Niugini Boeing 767-383ER bound for Port Moresby, Papua New Guinea made an emergency landing at Davao International Airport (DIA) on Saturday morning, the Civil Aviation Authority of the Philippines (CAAP) reported.\n\nRead more:\nhttps://www.gmanetwork.com/news/topstories/reg",
-  "iso": "GIN",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
   "name": "Argentina",
   "title": "Los gigantes mineros que desembarcan en Mendoza en la búsqueda de cobre - Forbes Argentina",
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaGNXUkZxUXpkdklBV2Y5N0pjUnRRSVVXLWJITURuQS0xRFRvRUpHWk9obkg2YXNndGlaVUxwRTdpRzhKbnRHUEhBdVVrOWxsVDh4M1VVaExKcVExQ2JJZ0ZINks2MUFGWVFFZnR6ck5MSTVnWFFCd0xpS2dRYVRWQ3V1OVZWanJhalNNbTk1SEI4ZGp0VEVEZVFKYm9XNEtaXzlib1V3UdIBrAFBVV95cUxQN3B5WHM1RFhsYTVCQzFZNmtIemM0MHJqQlFoZTlHMWY3Z2pwV0xSckRNX0VqRU5KTUFMVlY0Z21SREthV0ZhLXVXQldrM3FUbW13TXkwNFBpTGxKMzgwZ1dIc3dnN1d6bno2WFBZYUdobF9zY00xWHhXNXczUk5vaUd2VFJkUDFZYkZYV1Ztdzg5ZHdnRzNXS0w3S3QybFAyY08zNUpjTUZGclU0?oc=5",
@@ -45122,18 +44758,6 @@
   "lang": "Unknown"
  },
  {
-  "name": "Syria",
-  "title": "Explosion hits gas pipeline in eastern Syria - Yemen Online",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TTUtYTElXVlhBT2lEMU1DbGxwQnhJNlZhVVd0Q096WXkwQm4yLTR3bHJudWhDYVFnUDdYMWx0Tk9lRDlnM2tjZ3ExczhBVE9JWXNF?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "Explosion hits gas pipeline in eastern Syria  Yemen Online",
-  "iso": "SYR",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
   "name": "Pakistan",
   "title": "CDA approves over Rs22 billion wildlife park project in Islamabad - Dawn",
   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE43UUE1X2Z2SFh2TEtUR29SWWdULTJaVDFLN1hYQ0hvT0V6MWQ4ZFVYa3pzeHlmU2dzQkhxcW5Jd2tQYlRqSXpfRw?oc=5",
@@ -45156,18 +44780,6 @@
   "region": "Tacna",
   "widened": 0,
   "lang": "Unknown"
- },
- {
-  "name": "Benin",
-  "title": "Côte d’Ivoire : 700 milliards FCFA pour la mine d’Assafou, première coulée visée en 2029 - BENIN WEB TV",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPXzJ0TVpGZWJXMlhDX2VfSTFIbThndUdtQWlQaTVwSGVhMlFUX3RrMXFtYXh4UFJGZm96Y29pc0t5NHZ1eE1MamRSUndsQnl3RkhwLXY4OTZJNGRDQVN4WF9FbGFLVUNrSUNDdmlHd01yMGIzVC1Na3Nra3c1UW9rSi1B?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "Côte d’Ivoire : 700 milliards FCFA pour la mine d’Assafou, première coulée visée en 2029  BENIN WEB TV",
-  "iso": "BEN",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
  },
  {
   "name": "United States",
@@ -45240,18 +44852,6 @@
   "lang": "Unknown"
  },
  {
-  "name": "Gabon",
-  "title": "Pétrole : l’assureur doit verser 200 millions de dollars à Borr Drilling après le naufrage au large du Gabon - EcoMatin",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZkhzNnBPSmlsSlJEUFNsYnRnQjZycTlodXplSWJTSjNOSXEzODV5V2VISDl5SkZWSDVxQnFNT0I5ZnpyOTFBR0Rrc0ZvR2RzYXktWF9YSEVBQTNCNE5UZ2d5R29KUlF4MFYweFhnYkRJb1ZmNzUtQWlJTE1QU0lyRnFLRFlmbnBMVEJVRGJuNERWZzFvMVVReFNfVFNXd3ZLSkNraDQteGhEVlJBNzh0VWFNZmZVLWF2NkxERktOc1hvek5L?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "Pétrole : l’assureur doit verser 200 millions de dollars à Borr Drilling après le naufrage au large du Gabon  EcoMatin",
-  "iso": "GAB",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
   "name": "Colombia",
   "title": "Identifican a los tres mineros muertos tras explosión de mina de carbón en Boyacá - Minuto60",
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMnNrSzc3M1VrOHlyY2ZTNDJGQlFjd0o2OTdSZ3Ywa2JLNjJ3d3ZSek93NW1ScTgzRGl3bkVybXhRWG1JX1VKOW5WTUdULTFCX1BCX2hxaGtzRVBzYmZucy1RSGpJYWYweTZxUFQ2czg1WTVyUmJ4NEZuM1dZN1phTkFEXzItS25qdzYwSGN3aWJkd1gz?oc=5",
@@ -45322,30 +44922,6 @@
   "region": "Stockholm",
   "widened": 0,
   "lang": "Unknown"
- },
- {
-  "name": "Egypt",
-  "title": "Saipem wins Egypt offshore drilling contract - MEED",
-  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Va2VBQzBfSWFIUlg4U1E0RGVfSlVCVl8wbEN0YlZaWnRwMHZkLTl4M1hMN3VSbVFBb2FLQjZuNFY5OURFNkpqSWFGVG9rVGRmSDNweDBYajlmdno0bTlIZG9BRlY1eHUySmg5Qkh3T2ZxeUU?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "Saipem wins Egypt offshore drilling contract  MEED",
-  "iso": "EGY",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Angola",
-  "title": "Catholic Priest in Angola Warns of Aggravated Conflicts in Mining Regions - ACI Africa",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeFRrWkc3Y0o1aHhIbkhId250Qm1meDNRQ2dvM0pCVmJoSE9xamtIbEFkUWRCak53MlFqMXNCRkRYaVp5ek5KaFFrTHVacVM1a3ZMTXlmODV1M0c0ZFE5aTMxZFNiZ2lXMGNwZmNuNS1zM2ZpaVdLMFJyWFJScU53LU5jUkpqTy1yN2plRTY1RTA2V3ZyYS1oXy1yLXU0Qkw2NF9CYWRkOU9naEVzMTlR0gG0AUFVX3lxTE83NnJPNFJXV3RRbFRWMm1BaVJNNjZDeGV3N0xGdmNJVmlSb0tXQ1ltcm5ZTlY0OWExcERDUnZWVFpsc3ZPSGdPQU9YeFRPT0dTUVpFYXF4bXJnOGVjN0I3Zlpwc0xtREpWQTZKREIwMDJyUVdPb3VMWGlpeHUwMGhYeWVYZjdpUUQyZFFSQW5HczUtcjRHV0VIR0Rxb2pwZGdmWWVLTFpVTEZzTTFKaHJ1WnBwbQ?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "Catholic Priest in Angola Warns of Aggravated Conflicts in Mining Regions  ACI Africa",
-  "iso": "AGO",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
  },
  {
   "name": "United States",
@@ -45490,18 +45066,6 @@
   "region": "New Jersey",
   "widened": 0,
   "lang": "Unknown"
- },
- {
-  "name": "China",
-  "title": "NSCEB warns US-China biopharma licensing deals risk eroding US drug development pipeline - AllSci",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaG1EMktZNXRINFp2TVh3X3lvYkI4a0gxMHBweXZWdUMtakZSRmJlazRRdWJCbUdPQ0xDVWJZUmM0WFZRV0FyUEtpd3J4cEpxb250OWpIMzZ4M1hMRURoanZVOEktMHRXbHQ4Uzc2VFdJY0Fod25WX3VRY0Y2YkRrYTNHc0d6SlJKb09aVGtUVFBLNE9NaHNtUm9wSQ?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "NSCEB warns US-China biopharma licensing deals risk eroding US drug development pipeline  AllSci",
-  "iso": "CHN",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
  },
  {
   "name": "Chad",
@@ -45678,18 +45242,6 @@
   "region": ""
  },
  {
-  "name": "Oman",
-  "title": "IRGC Navy: Offending tanker explodes after striking mine near Oman’s Khasab port - نورنیوز",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZE5lMWkzVk9mUzhUWi1yNWpCbXBRYzlrVU5Fcmdwb1lBZ0ZTcE9lX056dDBaejA3VlhIaFA4SzBPQ1NtUE9odHFzRmRmcEhPWXJGR2Z0M0dVWGE1Rk9JR1BTNWZUZXM3MkdsYkw3Z1VHOEN4YTNUVXU1NzJIejdTUWlWR01EbHlFTFdaOE40WHQ1TGFZTnppbjFJWm1NUWZEWjdZUEZwbTJSV0ZnWUFVWjV3?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "IRGC Navy: Offending tanker explodes after striking mine near Oman’s Khasab port  نورنیوز",
-  "iso": "OMN",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
   "name": "United States",
   "title": "Harlan, Kentucky | History, Coal Mining, & Population - Britannica",
   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82LUpJWWhFT0dyakdrdUljdFRBS3hySV92RTlCMFpsMkp4V080UmRpbFV4LU5KWlF0UEVGMERqVmZ4NkZWRnNPZFIzTFVOTmJR?oc=5",
@@ -45794,18 +45346,6 @@
   "lang": "Unknown"
  },
  {
-  "name": "Iceland",
-  "title": "Top 31 Best Hot Springs and Geothermal Pools in Iceland - Guide to Iceland",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZlJ3bzBZcmJNZExYZmI4MEpxQ2NwMnFlMkdXYkxzUE5kcDlmcHNaeWhYeHRyV0dIbDNXUlo2ckl3U1d5NFNocGJUSzI0TDA1MVZBaXQxNUNNNllkM09lME1nOEZqQTZ1Q2h1RlFadlFmNVRrTVFDS1Nxeld6UXRUaQ?oc=5",
-  "date": 1795161600000,
-  "sig": 2,
-  "snippet": "Top 31 Best Hot Springs and Geothermal Pools in Iceland  Guide to Iceland",
-  "iso": "ISL",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
   "name": "United States",
   "title": "Kentucky Power asks state to build a $2.8 billion gas-fired power plant for big data center - News From The States",
   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOT2pDQVlfTkVjOWlBQTZFTjhLbzFLNUJBZEFLLThZMUkwUDhPVS1RaFNsdmxnRnlraDRtY0RzeDNQUk9PanBUOUVRcjUyN3ByWHlpQUdfTG9KOWdMMy1qTFpwdjRSR1pCWDdIR2hGNkpXWDU3MHpSanNuNkdDTDNsTUtBSDNISUtyREtWQllIeEV5NXlRZF9kT0s3SFU3dGVkQ3I0SnBpVUxzQzNyamxSQVJNbjNUZExyV0JscTQ1TQ?oc=5",
@@ -45830,30 +45370,6 @@
   "lang": "Unknown"
  },
  {
-  "name": "Samoa",
-  "title": "Court ruling clouds US seabed auction off American Samoa - Mining.com",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVlI3VE9HakxPek42alJOZlp0TGhKYW1fb3hZenZpM3p4M3UySWVRMk4zSnVkUnViaUN5WlRROFRFUThGdnpUQURDTDdPOV9PTXRxUlNXZm1tZmNJdHZ3bXFPbW1tMG5xMlJUU2phcVZWNGozaFhsTUtkMENuclliT1VMNjRtdlU?oc=5",
-  "date": 1795159910000,
-  "sig": 2,
-  "snippet": "Court ruling clouds US seabed auction off American Samoa  Mining.com",
-  "iso": "WSM",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "China",
-  "title": "China's first hydrogen pipeline exceeding 100 km begins operation, cutting transport costs by 77 pct - Xinhua",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YOWJ6QlFPdE1sUHZDaWJ6cTVPT0dOTE0wdy1TUGxBSzNuV2h3X21KMXRMN1Y0a3VLZ0dQbGVoSk5iY2ZKLUo5Qm1tMTd2aTh3Njk4RGVZN1JULXVFNUt2U0F5WkVNdnVpeE13aGRqb2ZSU3FwLVJJV0tNSm0?oc=5",
-  "date": 1795159515000,
-  "sig": 2,
-  "snippet": "China's first hydrogen pipeline exceeding 100 km begins operation, cutting transport costs by 77 pct  Xinhua",
-  "iso": "CHN",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
   "name": "Pakistan",
   "title": "Lahore ranks among world’s most polluted cities as hazardous smog engulfs Punjab - Daily Times",
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeno1TE02T1U1QUVIaGkxNGZRTWVHQ0p1dGd1OFBlRFMxejRUQVZqMmdFQnNDV1BEanN0RTZ6a0dPVjBlS2ljU1ZNVjdMS2c1ZGhtdVNqQmdTdk9feXlLT1VsSmRLS2lYSGtWLTVWcTlxbWpDcFFoei1RaW9ZUVA3OHBVZ0dtajdNUnNuQ2ZCNW95ck1YU3lDS0RLQXI4NktReDZTNGFqS3FOZ2FXcG1HbGphVGk?oc=5",
@@ -45866,30 +45382,6 @@
   "lang": "Unknown"
  },
  {
-  "name": "Samoa",
-  "title": "Deep - sea mining auctions spark environmental concerns in American Samoa and Northern Mariana Islands - Las Vegas Sun News",
-  "link": "https://lasvegassun.com/news/2026/nov/18/deep-sea-mining-auctions-spark-environmental-conce/",
-  "date": 1795157100000,
-  "sig": 2,
-  "snippet": "lasvegassun.com",
-  "iso": "WSM",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Andorra",
-  "title": "El Tribunal Superior dAndorra avala fer fora una llogatera per tenir un gos , però leximeix de pagar les costes judicial",
-  "link": "https://www.diariandorra.ad/nacional/261120/prohibicio-tenir-gossos-obliga-triar-l-animal-l-habitatge_209178.html",
-  "date": 1795157100000,
-  "sig": 2,
-  "snippet": "diariandorra.ad",
-  "iso": "AND",
-  "region": "",
-  "widened": 30,
-  "lang": "Catalan"
- },
- {
   "name": "Palestine",
   "title": "Almanyada gençler 20 Kasımda dersleri boykot ederek 43 kentte protesto düzenleyecek",
   "link": "https://www.haberler.com/dunya/almanya-da-gencler-20-kasim-da-dersleri-boykot-20444742-haberi/",
@@ -45900,30 +45392,6 @@
   "region": "",
   "widened": 90,
   "lang": "Turkish"
- },
- {
-  "name": "Singapore",
-  "title": "No option off the table : Tan See Leng points to  high standard of safety  in next - generation nuclear fuel as Singapore studies energy mix",
-  "link": "https://www.asiaone.com:443/singapore/nuclear-power-small-modular-reactors-tan-see-leng",
-  "date": 1795157100000,
-  "sig": 2,
-  "snippet": "asiaone.com",
-  "iso": "SGP",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
-  "name": "Pakistan",
-  "title": "Climate change and the unforgiving laws of nature",
-  "link": "https://tribune.com.pk/story/2641266/climate-change-and-the-unforgiving-laws-of-nature",
-  "date": 1795157100000,
-  "sig": 2,
-  "snippet": "tribune.com.pk",
-  "iso": "PAK",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
  },
  {
   "name": "Singapore",
@@ -45986,18 +45454,6 @@
   "lang": "French"
  },
  {
-  "name": "Mauritius",
-  "title": "Marica Galante si dimette da consigliera d  opposizione | al suo posto torna l ? ex sindaco Marcon",
-  "link": "https://www.zazoom.it/2026-11-20/marica-galante-si-dimette-da-consigliera-dopposizione-al-suo-posto-torna-lex-sindaco-marcon/19951782/",
-  "date": 1795155300000,
-  "sig": 2,
-  "snippet": "zazoom.it",
-  "iso": "MUS",
-  "region": "",
-  "widened": 30,
-  "lang": "Italian"
- },
- {
   "name": "Palestine",
   "title": "Sciopero generale con il ministro in città Sit - in di protesta alluniversità contro Nordio",
   "link": "https://www.zazoom.it/2026-11-20/sciopero-generale-con-il-ministro-in-citta-sit-in-di-protesta-alluniversita-contro-nordio/19951770/",
@@ -46010,18 +45466,6 @@
   "lang": "Italian"
  },
  {
-  "name": "Pakistan",
-  "title": "Mineral Marshall : Asim Munir great grab for Pakistan resources – The Frontier Post",
-  "link": "https://thefrontierpost.com/mineral-marshall-asim-munirs-great-grab-for-pakistans-resources/",
-  "date": 1795155300000,
-  "sig": 2,
-  "snippet": "thefrontierpost.com",
-  "iso": "PAK",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
- },
- {
   "name": "Front: deep sea mining Pacific",
   "title": "U.S. sells first-ever leases to mine the deep sea - The Washington Post",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZHlCR3JWYVFyRWQ5QzJsWmd4MTJBZk1PYzkzVUNfc25yZlhMVTBHZGJxNkI0ME83N3UzM0FrdzlyQWNLT0FBc0I0VXFhOFJSblZvU3hiaXpRR015Rm1OUWtVYmZ4cHl4Nl96emNtelBwVGRUOXNPelhTU3F1NXgwa1l2bW5JbVFDel9rc3B1ZHV0cmd5a1lnbFpZX21QOVYzNTBJdTdB?oc=5",
@@ -46030,18 +45474,6 @@
   "snippet": "U.S. sells first-ever leases to mine the deep sea  The Washington Post",
   "iso": null,
   "region": ""
- },
- {
-  "name": "Benin",
-  "title": "Togo: selling your solar surplus to CEET requires a permit starting at 150,000 FCFA - beninwebtv.com",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZFktTnlKeXVzRWRINzdxbi0zN1JMYTJTSVU2bnpQYnRsQUFWcUY4WjcxZ1Z0RXRpdEJDb0RCallxczRNN0VtRmhjMUZOTTc4cmx2cjBPZFQ3VUhMdV9VajI4OUlpLXFvbjdLbk52ZU1ZNnlsSlpJemI5LXNSVkVkNlYyRzlrUDlqWEZZOWFrZk5ZQ1BObEVYRC1fNWU3bG9vSmtlVzA2UkdKcFM1?oc=5",
-  "date": 1795154188000,
-  "sig": 2,
-  "snippet": "Togo: selling your solar surplus to CEET requires a permit starting at 150,000 FCFA  beninwebtv.com",
-  "iso": "BEN",
-  "region": "",
-  "widened": 30,
-  "lang": "English"
  },
  {
   "name": "India",
@@ -46494,6 +45926,18 @@
   "region": "",
   "widened": 180,
   "lang": "English"
+ },
+ {
+  "name": "Vanuatu",
+  "title": "COP31 sur le climat : les énergies fossiles disparaissent du projet de décision finale",
+  "link": "https://www.martinique.franceantilles.fr/actualite/international/cop31-sur-le-climat-les-energies-fossiles-disparaissent-du-projet-de-decision-finale-1100244.php",
+  "date": 1795116600000,
+  "sig": 2,
+  "snippet": "martinique.franceantilles.fr",
+  "iso": "VUT",
+  "region": "",
+  "widened": 90,
+  "lang": "French"
  },
  {
   "name": "Palestine",
@@ -58540,7 +57984,7 @@
   "snippet": "french.peopledaily.com.cn",
   "iso": "GNB",
   "region": "",
-  "widened": 365,
+  "widened": 180,
   "lang": "French"
  },
  {
@@ -60386,7 +59830,7 @@
   "snippet": "canadianminingjournal.com",
   "iso": "BWA",
   "region": "",
-  "widened": 365,
+  "widened": 90,
   "lang": "English"
  },
  {
@@ -60820,7 +60264,7 @@
   "snippet": "estadao.com.br",
   "iso": "GUY",
   "region": "",
-  "widened": 180,
+  "widened": 365,
   "lang": "Portuguese"
  },
  {
@@ -62584,18 +62028,6 @@
   "lang": "Unknown"
  },
  {
-  "name": "Tonga",
-  "title": "Tonga champions education as priority at COP31 climate negotiations",
-  "link": "https://matangitonga.to/2026/11/09/tonga-champions-education-cop31-climate-negotiations",
-  "date": 1794279600000,
-  "sig": 2,
-  "snippet": "matangitonga.to",
-  "iso": "TON",
-  "region": "",
-  "widened": 180,
-  "lang": "English"
- },
- {
   "name": "Nicaragua",
   "title": "Supremo de EE . UU . permite al Gobierno continuar la construcción del muro fronterizo en Texas",
   "link": "https://lopezdoriga.com/internacional/supremo-de-ee-uu-permite-al-gobierno-continuar-la-construccion-del-muro-fronterizo-en-texas/",
@@ -62606,6 +62038,18 @@
   "region": "",
   "widened": 365,
   "lang": "Spanish"
+ },
+ {
+  "name": "Tonga",
+  "title": "Tonga champions education as priority at COP31 climate negotiations",
+  "link": "https://matangitonga.to/2026/11/09/tonga-champions-education-cop31-climate-negotiations",
+  "date": 1794279600000,
+  "sig": 2,
+  "snippet": "matangitonga.to",
+  "iso": "TON",
+  "region": "",
+  "widened": 180,
+  "lang": "English"
  },
  {
   "name": "Bermuda",
@@ -85522,6 +84966,18 @@
   "lang": "Albanian"
  },
  {
+  "name": "South Sudan",
+  "title": "Energy Capital & Power / Press release | South Sudan Oil & Power 2026 to Bring Investors Directly to Juba Next Energy Opportunities",
+  "link": "https://energycapitalandpower.africa-newsroom.com/press/south-sudan-oil-and-power-2026-to-bring-investors-directly-to-jubas-next-energy-opportunities",
+  "date": 1792926000000,
+  "sig": 2,
+  "snippet": "energycapitalandpower.africa-newsroom.com",
+  "iso": "SSD",
+  "region": "",
+  "widened": 365,
+  "lang": "English"
+ },
+ {
   "name": "Dominica",
   "title": "Éric Ciotti , Emmanuel Macron , Rassemblement national , manifestations … le regard sans détour du maire de Coursegoules , village perché à une heure de Nice",
   "link": "https://www.nicematin.com/societe/eric-ciotti-emmanuel-macron-rassemblement-national-manifestations-le-regard-sans-detour-du-maire-de-coursegoules-village-perche-a-une-heure-de-nice-10744383",
@@ -85543,18 +84999,6 @@
   "iso": "NAM",
   "region": "",
   "widened": 365,
-  "lang": "English"
- },
- {
-  "name": "South Sudan",
-  "title": "Energy Capital & Power / Press release | South Sudan Oil & Power 2026 to Bring Investors Directly to Juba Next Energy Opportunities",
-  "link": "https://energycapitalandpower.africa-newsroom.com/press/south-sudan-oil-and-power-2026-to-bring-investors-directly-to-jubas-next-energy-opportunities",
-  "date": 1792926000000,
-  "sig": 2,
-  "snippet": "energycapitalandpower.africa-newsroom.com",
-  "iso": "SSD",
-  "region": "",
-  "widened": 90,
   "lang": "English"
  },
  {
@@ -91150,6 +90594,18 @@
   "lang": "English"
  },
  {
+  "name": "Botswana",
+  "title": "Luftfahrt : Dieses afrikanische Land baut den grten Flughafen der Welt",
+  "link": "https://www.handelsblatt.com/politik/international/luftfahrt-dieses-afrikanische-land-baut-den-groessten-flughafen-der-welt-02/100259813.html",
+  "date": 1792735200000,
+  "sig": 2,
+  "snippet": "handelsblatt.com",
+  "iso": "BWA",
+  "region": "",
+  "widened": 90,
+  "lang": "German"
+ },
+ {
   "name": "Åland",
   "title": "Framtida vindkraft kräver miljöhänsyn och respekt för naturen",
   "link": "https://www.alandstidningen.ax/opinion/framtida-vindkraft-kraever-miljoehaensyn-och-respekt-foer-naturen/1428489",
@@ -91160,18 +90616,6 @@
   "region": "",
   "widened": 90,
   "lang": "Swedish"
- },
- {
-  "name": "Botswana",
-  "title": "Luftfahrt : Dieses afrikanische Land baut den grten Flughafen der Welt",
-  "link": "https://www.handelsblatt.com/politik/international/luftfahrt-dieses-afrikanische-land-baut-den-groessten-flughafen-der-welt-02/100259813.html",
-  "date": 1792735200000,
-  "sig": 2,
-  "snippet": "handelsblatt.com",
-  "iso": "BWA",
-  "region": "",
-  "widened": 365,
-  "lang": "German"
  },
  {
   "name": "Namibia",
@@ -91516,7 +90960,7 @@
   "snippet": "estadao.com.br",
   "iso": "GNB",
   "region": "",
-  "widened": 365,
+  "widened": 180,
   "lang": "Portuguese"
  },
  {
@@ -91730,7 +91174,7 @@
   "snippet": "switsalone.com",
   "iso": "SLE",
   "region": "",
-  "widened": 90,
+  "widened": 365,
   "lang": "English"
  },
  {
@@ -95401,20 +94845,20 @@
  },
  {
   "name": "Sierra Leone",
-  "title": "Sierra Leone Innovator Turns Food Waste Into Clean Cooking Gas",
-  "link": "https://www.switsalone.com/sierra-leone-innovator-turns-food-waste-into-clean-cooking-gas/",
+  "title": "Beyond Compliance : Aminata Kamara Insights on Corporate Governance in Mining and Banking in Sierra Leone",
+  "link": "https://www.switsalone.com/beyond-compliance-aminata-kamaras-insights-on-corporate-governance-in-mining-and-banking-in-sierra-leone/",
   "date": 1792624500000,
   "sig": 2,
   "snippet": "switsalone.com",
   "iso": "SLE",
   "region": "",
-  "widened": 90,
+  "widened": 365,
   "lang": "English"
  },
  {
   "name": "Sierra Leone",
-  "title": "Beyond Compliance : Aminata Kamara Insights on Corporate Governance in Mining and Banking in Sierra Leone",
-  "link": "https://www.switsalone.com/beyond-compliance-aminata-kamaras-insights-on-corporate-governance-in-mining-and-banking-in-sierra-leone/",
+  "title": "Sierra Leone Innovator Turns Food Waste Into Clean Cooking Gas",
+  "link": "https://www.switsalone.com/sierra-leone-innovator-turns-food-waste-into-clean-cooking-gas/",
   "date": 1792624500000,
   "sig": 2,
   "snippet": "switsalone.com",
@@ -95874,18 +95318,6 @@
   "region": ""
  },
  {
-  "name": "Vatican City",
-  "title": "Det er ikke et grønt foregangsland , der bliver væk fra biodiversitetstopmødet",
-  "link": "https://www.information.dk/debat/2026/10/groent-foregangsland-vaek-biodiversitetstopmoedet",
-  "date": 1792613700000,
-  "sig": 2,
-  "snippet": "information.dk",
-  "iso": "VAT",
-  "region": "",
-  "widened": 180,
-  "lang": "Danish"
- },
- {
   "name": "Bahamas",
   "title": "Activist : Latest SpaceX landingis  total disregard  for Bahamas",
   "link": "https://www.tribune242.com/news/2026/oct/21/activist-latest-spacex-landingis-total-disregard-for-bahamas/",
@@ -95896,6 +95328,18 @@
   "region": "",
   "widened": 90,
   "lang": "English"
+ },
+ {
+  "name": "Vatican City",
+  "title": "Det er ikke et grønt foregangsland , der bliver væk fra biodiversitetstopmødet",
+  "link": "https://www.information.dk/debat/2026/10/groent-foregangsland-vaek-biodiversitetstopmoedet",
+  "date": 1792613700000,
+  "sig": 2,
+  "snippet": "information.dk",
+  "iso": "VAT",
+  "region": "",
+  "widened": 180,
+  "lang": "Danish"
  },
  {
   "name": "Algeria",
@@ -97046,26 +96490,6 @@
   "lang": "Gujarati"
  },
  {
-  "name": "Mongabay",
-  "title": "IUCN’s Madhu Rao on the world’s protected areas: Progress, pressures and the race to 2030",
-  "link": "https://news.mongabay.com/2026/10/iucns-madhu-rao-on-the-worlds-protected-areas-progress-pressures-and-the-race-to-2030/",
-  "date": 1792590972000,
-  "sig": 2,
-  "snippet": "A park ranger in the Democratic Republic of Congo survived an ambush that killed colleagues. In Cambodia, mines and dams are pressing against land set aside for wildlife. In the Amazon, illegal miners are changing tactics as authorities try to remove them from Indigenous territor",
-  "iso": "GL",
-  "region": ""
- },
- {
-  "name": "DeSmog",
-  "title": "Oil Industry Consultant Joins Climate Denial Group Run by Tory Peer",
-  "link": "https://www.desmog.com/2026/10/21/kathryn-porter-oil-industry-consultant-joins-climate-denial-group-global-warming-policy-foundation/",
-  "date": 1792590664000,
-  "sig": 2,
-  "snippet": "Kathryn Porter, a consultant to the fossil fuel industry and a prominent critic of emissions reduction policies, has joined the UK’s foremost climate science denial group. Porter appears frequently in the media as an “independent” expert on energy issues and has been interviewed ",
-  "iso": "GBR",
-  "region": ""
- },
- {
   "name": "Thailand",
   "title": "Thailand to launch wetland horticultural expo in November - Xinhua",
   "link": "https://english.news.cn/20261021/b30f2fb835c14d75b8b659d95a0042e5/c.html",
@@ -97076,16 +96500,6 @@
   "region": "",
   "widened": 365,
   "lang": "English"
- },
- {
-  "name": "Front: LNG terminal opposition",
-  "title": "EU vows to develop Arctic renewable energy, says oil and gas should stay in the ground - The Barents Observer",
-  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZzB4U0s2ZWlkNFJSVTI3YXpiZzU1Rlhaajh4SEctMTdsX3pwRGUtc1dyM0ZSQjByTk5xSC0wTk1iNE5VSjV6TmVFQkpDeXZSbWtrV2o5czcxZ01vcGdYSFdrUm1YdlFXMzBsdGJHMk1OamFTMDB6RE5TYkdOaFo1MWd2VTU0RXFHeldPS3ZObDhtVlI1LWdIM3llUlpudVV4d2tkZG9IRW5qSjJCNVZTaGFncTNZTWxfM0Vxbll6VWNLNEx6TWZBTEd6YkV3dVU3bnNZMzJwSE9odw?oc=5",
-  "date": 1792589401000,
-  "sig": 2,
-  "snippet": "EU vows to develop Arctic renewable energy, says oil and gas should stay in the ground  The Barents Observer",
-  "iso": "GL",
-  "region": ""
  },
  {
   "name": "Timor-Leste",
@@ -97172,16 +96586,6 @@
   "lang": "English"
  },
  {
-  "name": "Reporterre",
-  "title": "Canal Seine-Nord Europe : la justice demande de rejeter le recours d'associations",
-  "link": "https://reporterre.net/Canal-Seine-Nord-Europe-la-justice-demande-de-rejeter-le-recours-d-associations",
-  "date": 1792588797000,
-  "sig": 2,
-  "snippet": "Le tribunal administratif d'Amiens a examiné, le 20 octobre, le recours déposé par les associations Protection du territoire Seine-Escaut (PTSE) et Nord Nature Environnement contre l'autorisation environnementale du canal Seine-Nord Europe. Ce couloir d'eau de 107 km de long, qui",
-  "iso": null,
-  "region": ""
- },
- {
   "name": "Zimbabwe",
   "title": "Zimbabwe Faces Prolonged Fuel Cost Pressure As Oil Price Relief Unlikely Before 2028",
   "link": "https://allafrica.com/stories/202610210505.html",
@@ -97216,18 +96620,6 @@
   "region": "",
   "widened": 90,
   "lang": "Italian"
- },
- {
-  "name": "Mexico",
-  "title": "Minería en Sonora mantiene producción estable, pero requiere más exploración - Expreso",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNFctcFQ2SzhiQVF6RmJlcWt3cloyUmVsWDcyelEzM3Z6d0dWZXdUZVdXRGxiMHVyQUlrZ0ZXM2w1akVXelB5U0lFZ0dXZ1d3UUZVZldWR1pjU1gwVTlFRW1LbGUtS1o2aGY3SWlPQjRVams0VkRSVE14Y19Pdk5XTUxVQk1xRTdwU253NGc3YjQ5U1ZoLVpCWHZjR2hYOThvSC1nZdIBqgFBVV95cUxNX2tBTHFwOFRlLWpkTTgzOTc4UzJlMVpaZlVabnRuMGhLSWM0cjN6cWRaeGNBWmZqVUZfVnMtZkhNVVhnaHhGc0h1Y01aQ01rWmVrMnBjbE9OMy1WX2FNc0M3MXBJWmdUVUJzQkoyYmpvelBBN3RoVWtGZE5HOHBTcC1hcVVMc3hpcEtHa29qckxRaUd3bnBER0tCa3JOMFltWlBaS0pfZUJsdw?oc=5",
-  "date": 1792587600000,
-  "sig": 2,
-  "snippet": "Minería en Sonora mantiene producción estable, pero requiere más exploración  Expreso",
-  "iso": "MEX",
-  "region": "Sonora",
-  "widened": 0,
-  "lang": "Unknown"
  },
  {
   "name": "South Africa",
@@ -97384,42 +96776,6 @@
   "region": "",
   "widened": 90,
   "lang": "Portuguese"
- },
- {
-  "name": "Peru",
-  "title": "Perú y Ecuador preparan una hoja de ruta binacional para reforzar la gestión del agua en la cuenca Puyango-Tumbes - iAgua",
-  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNy1tQi1nTTdUWTF4bTVZZFYzNG5XaEtlZ3RaS0FKR1VGak5Za3JVSEl2b29JMUNSWlNtN1FSaUUyWGZ2M09YRDRDWmc2bEp3LXNBbWwtdXFTTm9SWVVEdXQxb2YwdWxHdXdYUWQ3XzhDSV9adUUtMTMtd3RKaXluZ0UyY0FyMUNoUlM0OGtsT2JEQUoyRWxWLUo3VXpSMmhURUYwV3hjc0xyczBPUFdTTEJaTnRISmJuMFlGaE5pbjdleXo0dXpnZk5zQm5NLWxwSmI5MXJ1R2VneFR3cjFETDZ1QWlRckdG?oc=5",
-  "date": 1792586246000,
-  "sig": 2,
-  "snippet": "Perú y Ecuador preparan una hoja de ruta binacional para reforzar la gestión del agua en la cuenca Puyango-Tumbes  iAgua",
-  "iso": "PER",
-  "region": "Tumbes",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "South Africa",
-  "title": "Eastern Cape Operations Reduce Capital Pressure With Rental And Pre-owned Equipment Solutions - Mining Weekly",
-  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNc1U0eVI3TVZ1M1pWR2dCOElJd3ZaeVBDRXVneHhFd25NdlV3UGE3SUMzTGZUY0YtMXlWMnIyRnV4dkZuTF8xM1BYaURSRlpGMFRnSXR5X2dqWFhDQTl4LW0tajZGb1hGYTNqYV8yb0g5RUpfcDh3SHpDaEhtQzRKZjU5RWpOdUFJN01FWWhrVlBadl9QT2V6R3kwVFUzTDJ3WnR4MjVkR2Nod1JMSkF4VmZ5NDVfeWxtYUhCcF9zTlIzb2JFNHJpWXBBQkpzR25PZDB2eXZzZWI?oc=5",
-  "date": 1792585980000,
-  "sig": 2,
-  "snippet": "Eastern Cape Operations Reduce Capital Pressure With Rental And Pre-owned Equipment Solutions  Mining Weekly",
-  "iso": "ZAF",
-  "region": "Eastern Cape",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Colombia",
-  "title": "Hallaron sin vida a minero que quedó atrapado en mina de Cucunubá, Cundinamarca: fueron más de 100 horas de labores de rescate - Infobae",
-  "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPQmY0RGI3MGhtbFJNNjVPVkhacVA4V2hnRHBoR2NTWnJUUlh1QkdmWW5hNmxGS0x4cnM0R2hhZzdOb25NRHlqNUpSLS1oWGVRVmxDUDItd0p6ekQ2UEtINU5lMzlaVWIzX0NTRWhPQUFVLWJUMi1wcmdTU3BnbDF1T1pOVWlHS0JTeGF5SjI5emsyeThrRW1OQTFSakNCSFBLYzRVa09zUGp3bjFRMDR0RkpjMEJpaVppNFFtTW1SSDdKRnNaQzZTQ0cxS1Y3Z1pNUllrOG5jbkoybWN1R2NZRFRQVVBqYmV5V2oyeUY5bHdmWDJ1Wkx5OXFXelh0UdIBmAJBVV95cUxNYWx4cVVocDlSYnNValpyOVluanYxZHppNjB6UnkzQ3J0MWM3dEN4SnZKWGxoWUNoTjlKWUpfOUVhck9nQTBLQUNLRVB2bW1ua2x6NXc5TEg1S3hyNUliZVVUdFBLcUtsX1lkX3V2Mk1FN2FCQ0FZdDhlWjBuWTBLVXYxd1d3eUE0MVlrYTU4WnNCWW1RY3hxbzA0VkFvXzVxTm1KeVc5X3kxTDgzdVFwdVc2N0lQSWVFZTlBQmNWU3BudzRUMVlvcVljNDMwNFUzQ2tQZTFOWjZWak1ieTJDWlFqZzRNRUJwLXoyOVdUYXdGNGUydjQ0THlyZUxOQVg4SmM4TUl1VGVXLV9iTTRFUkduVGk4Q2sw?oc=5",
-  "date": 1792585827000,
-  "sig": 2,
-  "snippet": "Hallaron sin vida a minero que quedó atrapado en mina de Cucunubá, Cundinamarca: fueron más de 100 horas de labores de rescate  Infobae",
-  "iso": "COL",
-  "region": "Cundinamarca",
-  "widened": 0,
-  "lang": "Unknown"
  },
  {
   "name": "Algeria",
@@ -97626,18 +96982,6 @@
   "lang": "Portuguese"
  },
  {
-  "name": "Mexico",
-  "title": "Gobierno de Jalisco anuncia inversión para sanear el canal de Las Pintas - El Informador",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYlZKcC1UelZRSEtYWTQ3U1hGUDg2b3hlaEI3eDRhYmlDcEpoWE1BbkNHSmlqeWZRN2xwZWdNZmU1MmhfZXVzc3AxYUlKLUQzTW5nUGRhbU02aWZMc1l4X3A5QzFMUUo0bUJWU05ianZHN01KV0pKWmtDY3RVZWdJc1hmWFBLY1VGNHNsQmxvaTFOTF9PckJoanlib2paY2wzRDlzdTgzUnZBU2l6Vjc4cXZmVjE5b0NDS2NHbzIyMDVpOWPSAcgBQVVfeXFMUDdsd016LXd5Qm9IMXFkZi1GbnJncGhmOHNyVTRSazNaQVJBN1Q2emUtZExTZjRoRHFTSmxILVUxTjNaWHo2aEQ2REl5WGJEeW5KMHpTMVNKUlZLNTFLUG1ILVhXUVBNSjlOTWlaYS1PVDRJYUwtQUdwallDRGp6by1LNGdfZWV4eFhIbVVlTkw2Y21PVDFXZURxYU5LczcybW9FUUdEWXpGV3FVYm9xYUVVdXpzUElkc25tX0RoQ0Q2T25iclhBeDk?oc=5",
-  "date": 1792580923000,
-  "sig": 2,
-  "snippet": "Gobierno de Jalisco anuncia inversión para sanear el canal de Las Pintas  El Informador",
-  "iso": "MEX",
-  "region": "Jalisco",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
   "name": "Mozambique",
   "title": "PR DEFENDE TRANSFORMAO MINERAL PARA INVERTER BALANÇA DE PAGAMENTOS – Portal do Governo de Mocambique",
   "link": "https://portaldogoverno.gov.mz/pr-defende-transformacao-mineral-para-inverter-balanca-de-pagamentos/",
@@ -97722,18 +97066,6 @@
   "lang": "English"
  },
  {
-  "name": "Italy",
-  "title": "Road haulage: further lorry blockades in Puglia, Campania and Calabria - Il Sole 24 ORE",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQlNTTm56S1BvdEZPWFlHS2ZhdFFqaXE5YzkyeENmajVTbVA0YU51TFNuWjRUSVM1X0xuSjlVMEVXYUxQMHhZelNpZWt4SXpBcEp2YV9kdWxsUkhydWh2RnJ5ajAtS3JEUV9UUlU1YWh5ckdUQjdKeVlCdjM2elgxb01oVTFPUUxnUjdidHdmQUE4RUNFMjNjazJJLTY4ZWxs?oc=5",
-  "date": 1792578541000,
-  "sig": 2,
-  "snippet": "Road haulage: further lorry blockades in Puglia, Campania and Calabria  Il Sole 24 ORE",
-  "iso": "ITA",
-  "region": "Calabria",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
   "name": "Palestine",
   "title": "Investigimi /  Fox New zbulon rrjetin global të  kaosit  me 101 organizata në 9 vende , mes tyre grupe  Antifa ! Si koordinohen protestat e dhunshme nga Parisi në Tiranë , planifikohen  valë  të reja",
   "link": "https://report-tv.al/lajm/investigimi-fox-news-zbulon-rrjetin-global-te-kaosit-me-101-organizata-ne-9-vende-mes-tyre-grupe-antifa-si-koordinohen-protestat-e-dhunshme-nga-parisi-ne-tirane-planifikohen-vale-te-reja",
@@ -97780,40 +97112,6 @@
   "region": "",
   "widened": 365,
   "lang": "English"
- },
- {
-  "name": "Nigeria",
-  "title": "Ondo Attracts New Gas Infrastructure Project to Supply Manufacturers, Transport Operators - Investors King",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWHQ3cUxScy1kZWZpOGN1bU5zc2xCVlFzZlA4WWNpcEFKajAxQUplejU3aXJJVTZQdHFrT0RoSXdnMU5QcHZFZ3RWYi1zbno1WV9uX1dqVmV2SmJpanBQVU82dUpVYkx5N0FTYmVhZ3Nubkg1Q3RoR1B5UXlldUhzUVFZMGVXbC1oYmc0Zi1fdmNUZ0U3NTdCdmRkZUFwWHdTTDI2cUZaTnlZNHl4NURHOExob0RBZjdsbHZzck5aR2JHaDM40gHKAUFVX3lxTE1Jckw4bExqWDR1RFBacFV2dHhRWjVRT3VDMnlrLWU2Y25mSDZ3VGFydGw5cXhnX1liazJ4TERsZ0Y3aW1VSVFuWjBHWEYteXJYN1g2dUxDWkhuLWZIYkd3Zjg1SEZmd2o3NUo2ZXFNOXNLQVFCVl9wakZ4WElCMFlLc1lPVDlJRnpKQUcxVXJsUlhzaktlcnMyM1VpQjNUSDNkeU5ZNWNkUEZCSFNfRHJOdnc1UHZhWm80dm1QaTZ6VWtqQ2hraDJCZnc?oc=5",
-  "date": 1792573793000,
-  "sig": 2,
-  "snippet": "Ondo Attracts New Gas Infrastructure Project to Supply Manufacturers, Transport Operators  Investors King",
-  "iso": "NGA",
-  "region": "Ondo",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Germany",
-  "title": "Proteste in Frankreich: \"Gen Z regelt das\" am 31. Oktober in Bremen? - Weser Kurier",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUnZGQkpaRFAxVVBBaTlpc3RNZjdaR0gxa3JGME5YZ2FIc1plMnBWUkZGX3Jxd3dVa0dqYXQxZEdTWW9nSTMyTXJNQmg5ZzV3cmRFamJwa1lRX21Xc280ZHpwRlBRNEo5Mm5DY01ldmtmUWdNUVBGSVc1UnJfQkgyd0tNa1dkOTBiMGxSUy02cXZfeU1OM1FBa3U4WTMzdFVJS3VVdlh2UVRaemNqMjZWbkUxZ3R4TmFzNWRReW9R?oc=5",
-  "date": 1792573320000,
-  "sig": 2,
-  "snippet": "Proteste in Frankreich: \"Gen Z regelt das\" am 31. Oktober in Bremen?  Weser Kurier",
-  "iso": "DEU",
-  "region": "Bremen",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Inside Climate News",
-  "title": "Britain Rethinks Its Nature Protections to Unlock Nuclear Development",
-  "link": "https://insideclimatenews.org/news/21102026/uk-nuclear-development-nature-protections/",
-  "date": 1792573200000,
-  "sig": 2,
-  "snippet": "Over the past year, boats have plied the waters around Hinkley Point C, a nuclear power plant under construction along England’s Somerset coast, laying and testing a network of ultrasonic speakers across the seabed. This technology, set to drive fish away from the plant’s deadly ",
-  "iso": "GBR",
-  "region": "England"
  },
  {
   "name": "Mauritania",
@@ -97924,16 +97222,6 @@
   "lang": "English"
  },
  {
-  "name": "Climate Home News",
-  "title": "Turkish giant sponsoring COP31 cut climate goals then cashed in on oil boom",
-  "link": "https://www.climatechangenews.com/2026/10/21/turkish-giant-sponsoring-cop31-cut-climate-goals-then-cashed-in-on-oil-boom/",
-  "date": 1792571400000,
-  "sig": 2,
-  "snippet": "COP31 sponsors should be screened for “climate integrity”. Yet Koç Holding has become a top partner while its oil refiner runs flat out and its climate targets slip\nThe post Turkish giant sponsoring COP31 cut climate goals then cashed in on oil boom appeared first on Climate Home",
-  "iso": "TUR",
-  "region": ""
- },
- {
   "name": "Algeria",
   "title": "Bangladesh Gas Pact : Algeria Offers LNG and Urea",
   "link": "https://www.riotimesonline.com/algeria-bangladesh-gas-pact-2026/",
@@ -97958,18 +97246,6 @@
   "lang": "English"
  },
  {
-  "name": "Italy",
-  "title": "Autotrasportatori, la protesta dilaga in Italia. Salvini avverte: “Blocchi rimossi in Puglia, Calabria e Sicilia” - il Giornale",
-  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMUhoY2FnSFUxRFlWS0t4a2xzNGdPV0x5N185Z0RjVDJVdjgzRmRuM0tZdklocDhGUUJlR1VqUnRQU3Nwd2JDM2QySzdNbEFkTTh4cnQ0Z3BUUW1SenZFV25ueVRHNGtYOEF3TWw1d0h6U0t6c09XMzZGOGtkMHk0eUxPQVQxQ1lLaUJvZmM0M1Z3dUVPaXFfRTI2alMwbEJUSjRDTVFsU3ZPOHNXVjExWmFhVEplY0xZR3RIWUVpR1F5bEMxdFVtWDhobnlpdWxrUzVkbk5LTUU?oc=5",
-  "date": 1792569747000,
-  "sig": 2,
-  "snippet": "Autotrasportatori, la protesta dilaga in Italia. Salvini avverte: “Blocchi rimossi in Puglia, Calabria e Sicilia”  il Giornale",
-  "iso": "ITA",
-  "region": "Calabria",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
   "name": "Ghana",
   "title": "Finland Offers 14 - Day Fast - Track Residence Permit to Ghanaians and Other Foreigners – Ghanamma . com",
   "link": "https://www.ghanamma.com/2026/10/21/finland-offers-14-day-fast-track-residence-permit-to-ghanaians-and-other-foreigners/",
@@ -97980,18 +97256,6 @@
   "region": "",
   "widened": 90,
   "lang": "English"
- },
- {
-  "name": "Ireland",
-  "title": "Free e-waste and battery collection days taking place across Donegal - Donegal Live",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVndjbVVYRlpHR0JvbU1uZXBvYW42M29YZldkTFVQemNVV2lwMWdITEgzb0JuSVdGZURMelp3bGpzTTh2X3NrWUdMTHVFOVNFWEZIOFZKUDJ1WDBoMTk5ZXJlckNhQlVVNUdoaU8tZXFaQ0dLalh3NENDbjMxNEhYMEk3OEJ0UWFwM1VPYkpNano4QlBwNVlScFp4ZWpwZE50Z1lRWm5PV1lnT1k0V25lTjV5dw?oc=5",
-  "date": 1792567860000,
-  "sig": 2,
-  "snippet": "Free e-waste and battery collection days taking place across Donegal  Donegal Live",
-  "iso": "IRL",
-  "region": "Donegal",
-  "widened": 0,
-  "lang": "Unknown"
  },
  {
   "name": "Iceland",
@@ -98018,138 +97282,6 @@
   "lang": "Spanish"
  },
  {
-  "name": "United Kingdom",
-  "title": "UK government approves natural gas project off Scotland despite environmental concerns - Oconee Enterprise",
-  "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPVmNfeDdjTjlveHQ1cWR6Q2l3LXcwX3RSTlF5QWNDVE9tVEgzODhWd2VvblphT1k3YUlJZy0xNW5yYmJpbmFDdHdzbDdIcm1EQlZZOS1DTy1vbGFLbnNtVEM5XzJLcWlfZ21nN19IQ2VZSGxfRy1CSm1LaExGa0hycHZMM1c5Qm41UjBjT3NKVHZvelF6Z2Zka1VYQzBVVFBINW1fdDgtb2lkSkxmX05ZdDZ2RU9NNkRHdEtCWWdwZ1YyblpfZXNNQVp3TEt0WTBXMU9ieGdXM2xPeW02WklKdjBsN3d0VDBzMFNyWWRsQ3dscU8zUmp0dHFZTDRmR1E2ZGJjSGJ6aC1CZV9v?oc=5",
-  "date": 1792567169000,
-  "sig": 2,
-  "snippet": "UK government approves natural gas project off Scotland despite environmental concerns  Oconee Enterprise",
-  "iso": "GBR",
-  "region": "Scotland",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Front: Indonesia nickel mining Sulawesi deforestation",
-  "title": "Nickel brands listed on the London Metal Exchange tied to deforestation in Indonesia - Eia-international.org",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdEtLVmhtME5QTmlsa2o4NUYwd0xPU1h1cC1ybU1sSjRMYWUzTWplVXFmTUdpTHhXbUpVMEMyNGpMUDZ3QlRfbGMxbXM3VGk5Nmw1QzJVd0M3YUktWGJjckc0TUI2SFprdkpjZC1mTGN3ck1lQzVrWjlKTHNEaXh6bS1RX1lOakhSQ09TdjlwRm96YzBsQk9KZF9vVVkxeUJMcVRqYjFrczJ6T0VsRXFXVXFQZENLWkJQQWNleA?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Nickel brands listed on the London Metal Exchange tied to deforestation in Indonesia  Eia-international.org",
-  "iso": "GL",
-  "region": ""
- },
- {
-  "name": "Front: Indonesia nickel mining Sulawesi deforestation",
-  "title": "Nickel Sold in London ‘Linked to Rainforest Depletion in Indonesia’ - Asia Financial",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNmdoMWhiN3diQXhodnllUzNJUHJmVVdoUTQzdHU2UUVQV3FYR3VYRm8yay1NM05HOG82dG44d3BUQUUxeUZ6dFpLNVhNanlSRGcwM0NnaW1nSmFJeUI1Wl9fXzRQZGY2WGhaVjQzUlRtMWRMNWgyX2VsWXh1V05QQlFIRGM1OFp5SGVIcnhQWi1fRmgteG90WVZUOA?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Nickel Sold in London ‘Linked to Rainforest Depletion in Indonesia’  Asia Financial",
-  "iso": "IDN",
-  "region": ""
- },
- {
-  "name": "Front: Brazil Belo Monte dam",
-  "title": "Brazil’s Supreme Court suspends permit for major Amazon gold mine - AP News",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWS05WW9hUTlxa1Y4NGFQbWhLYXBiZEtDTGhLX0p1NWNvY2lveElCVEtkV2dNbjA1bENzNnpxMHpHTjNsVEtiUlNLdnNWQXJJUVROOHZhcTh5TmdBS0g3ZUxDc3lraHhNN0FYWU1wMzFlSXZXT3p5WGlUN2lDUjlqSV9qdU5xQXZLRGdSQWVGWmZ3R293emlCMFZmcWdWdW1meEZCTXlIZFBUejF1dXF0RkZpeVoyMUEwT09lQjlCSko0UG1ZSGNzRQ?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Brazil’s Supreme Court suspends permit for major Amazon gold mine  AP News",
-  "iso": "BRA",
-  "region": ""
- },
- {
-  "name": "Front: Panama Donoso copper mine",
-  "title": "First Quantum’s expanded Zambia copper mine on track to exceed processing target - CNBC Africa",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMjZ6S3g3Z3NSempUX2otdGZNQkc3NnV0ZDRuMko5QXd6bjJjbEpqQjVmemNXOTFzS1VId3pScFYtRmpuU0txZWNPQkpoam9JRkh1Rms3WEwwUVV3RVVyUVNKUEs5OTYtZm5fMXdvMTZ4TEE5bXc5MFBXSTJLTjVZNDhhQVNrYV9Md2dpZG1kZUYwOHFsRjlLYW5aaTVYY2FiNi1nbXpERFF1ODRNRzllUg?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "First Quantum’s expanded Zambia copper mine on track to exceed processing target  CNBC Africa",
-  "iso": "ZMB",
-  "region": ""
- },
- {
-  "name": "Front: EACOP East African Crude Oil Pipeline",
-  "title": "Moving African Oil: Cross-Border Pipeline Soon To Open With First Oil Expected Next June - Forbes Africa",
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeHdCa0gzMnhhblBuUGx3ejIyT3R2NXlsTU1JejlENktSaUhSbWIxZzkyS1d5THd1bzE4TWYwUVd3c00xR1U5XzlfOThVcURzQVlJbDA4a1ZNcG5xQlhyQXZJS3pZU1dRSTQyYTlJM21oRDU0SGpvaXhRaFVfVnd4QVZYcFh1eWRkTWRWcUpnTlVZRko1RlhTY0pJSWY3ZkRIVnRRY2RtTkhIa1V6OVJ4TG1TcnRPWFVGZzB1VW5qZ2Z4YXZuTlpDMWpoeHhyMDRtQ29MOXp6S0EzYmx5?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Moving African Oil: Cross-Border Pipeline Soon To Open With First Oil Expected Next June  Forbes Africa",
-  "iso": null,
-  "region": ""
- },
- {
-  "name": "Front: Adani Carmichael coal mine Australia",
-  "title": "European banks accused of coal double standard after shunning Adani’s Galilee mine in Australia - Counterview",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZjNpTVV6QTFIcDRwMmVkTXkwVmx0eWlYMTUyNERwdFRzMUdsZkVBazl0Q0U3NWwxbEFFZUxFekxjdmJwbk03MjdkUVNhQnVaNWdEcDdCWFVySTlNUnVmT0l4N24zVlUweFN6dUlJTm4tckpVY1NkSm1rSjhsV1JrdWFlSFY?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "European banks accused of coal double standard after shunning Adani’s Galilee mine in Australia  Counterview",
-  "iso": "AUS",
-  "region": ""
- },
- {
-  "name": "Front: deep sea mining Pacific",
-  "title": "Deep-Sea Mining Is A Threat To The Pacific And Hawaiʻi - Honolulu Civil Beat",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdk9VaTdTYUdxSUlQejY0Z0dYcnI2dEJjdnJ3eWtxSTFrS0NCTk11T1c5T2NYRGFPTmxuWFZURU42SnNEV0dwQmhJN2JpM0M1bzF3Uzd5cm9ZSndvdG9XS0I2T2ptMDgtbVlKeXdXVmpzbl83MG8zV09LQXMyb0dyQlpNZm1QQQ?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Deep-Sea Mining Is A Threat To The Pacific And Hawaiʻi  Honolulu Civil Beat",
-  "iso": null,
-  "region": ""
- },
- {
-  "name": "Front: Peru Tia Maria copper",
-  "title": "Mining giant Grupo Mexico reports higher profit on price boost, trims copper guidance - Mining Weekly",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaElKMENEUlJZR2d3R1N5MXU3SnMxOVYzTFN0aV9FdHR1SlROZFBHeHZqLWFRZ1RhMFI0UnFjSlp4RF9BRkFKOG1qcDlhOVJIS0xHLVoweVdqLU1xbHZ4R3VUcElfNkNlamg3Z0I2eExkeS1GWUIyaVhaQWhMWVFjX1BpS01leHJyQms5Xy1pOGZVZWt6cDljTkp6WkZaTExfSU5qdHdUZ1hBaS1ONlVJSzlqV1E1VlVwY2c3QjFyaTFSZ2lzamdHS25uWmo?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Mining giant Grupo Mexico reports higher profit on price boost, trims copper guidance  Mining Weekly",
-  "iso": "MEX",
-  "region": "México"
- },
- {
-  "name": "Front: Brazil Belo Monte dam",
-  "title": "Indigenous Resistance Wins Major Victory as Brazil’s Supreme Court Suspends Belo Sun Mine Permit - Amazon Watch",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRlFWTFNHaF9VX21DbmliSGZrVnZ0NTZQRVgyaUZ6aVdfc3VnLWg0SlJybFAxdXNwdWZmTG1DTXlRcE8tb1g5Z1E5dk5RaEdscVBPQXlXeGhuQ2RkTXZRVl9RcnRBc3E1RXhEWjVBOU9CNlF4cW1aX2JpZWV1U0hxOWdCZUZhZzQ4dllRUFZsNDgzMG53QkFSV0VQNEpSMmVNLTRFbEtiWklabWxKWUxwem1DQnZObTdGRHAwVWl5RFB0X3c2R3ZoX1lGZUlQbUk?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Indigenous Resistance Wins Major Victory as Brazil’s Supreme Court Suspends Belo Sun Mine Permit  Amazon Watch",
-  "iso": "BRA",
-  "region": ""
- },
- {
-  "name": "Front: Portugal Barroso lithium mine",
-  "title": "Brussels hints it may “reassess” 'strategic status' awarded to Covas do Barroso lithium project - Portugal Resident",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLWFuMXdJTDkyZW9zRWhvYTF2M0owektyc1ZGMmNiNllJZEUtMkhZVU9BbUh5S0g0RFBNY2YwRG91SmRMenFHZEY5Mk9PZV9XTkMwNUdlLWFEQlVwOUZJNmtzcHFnWnJDYWtOYzJETFEySlh3SDYtd3QyTmplR1c1ckEtTVVQem1GVGFPb0xkVmVYRjN3WTdabkowbGJvN0pzYlBDdndCZE1VZENqUEZnNU1jNzVlZG15cTNScENhQ1B1bXM?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Brussels hints it may “reassess” 'strategic status' awarded to Covas do Barroso lithium project  Portugal Resident",
-  "iso": "PRT",
-  "region": ""
- },
- {
-  "name": "Front: Australia Beetaloo fracking",
-  "title": "ANZ: Don’t Frack the Outback – Day of Action! - Green Left",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSEdhVFRIODgyZzFDLUl0V2psTDg4ZkRYOTZqckx2ZmJ2WkpaTG1TbDR5ZGJnSExRZGgtWWw1LVdybFFteDdyVHBpcGZ0Tm5mLXhXeUpyYUNNYVJWOHl4TDlZSVRNaGJRdEJLV00zeklHREpIbHZnU3ZnUGUyeEJzenVB?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "ANZ: Don’t Frack the Outback – Day of Action!  Green Left",
-  "iso": null,
-  "region": ""
- },
- {
-  "name": "Front: New Zealand seabed mining Taranaki",
-  "title": "New Zealand opens call for offshore renewable energy permits - Ocean Energy Resources",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdjhFZlh5VUJuU2ZtUXdIX0JUa0duM3NCWnpmb2IwZFZxQXF2SG95NXdTWHFjT3ZZbnZ6X29UMXZPS3BaSkY4anphY0lPSm1zTHRfOXZZcGRLcUVYdlBnZVcwT2ZfS1hhY2ExUnpDNzlpT1RWYzBXZWFJRnE5MzdBMmV0TzRtbnd5STJzckZzS0J1eDc3N2Z6WVJKMFZYN2hTRl9ZeUxfSnZadw?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "New Zealand opens call for offshore renewable energy permits  Ocean Energy Resources",
-  "iso": "NZL",
-  "region": ""
- },
- {
   "name": "Somalia",
   "title": "Security Minister Fartaag Chairs Fifth Airport Security Meeting, Pushes Demolition Plan - FTL Somalia",
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcVdkNjBzMl9wcHN1UFc3dmY4TUNlYnN2OGI2VFVIMlNGOGJZWkJxaVdkanNaNDNma3dqMkF2NGw4WV8xX2dQcnJWWXNPRXhLR290ckg1ajZyVnJZUkJoWGRqM1ZKOEtvVml4Ym1XOXZ6UTlKU09HYVZuX0NoY3cxV0R6NUp2WUFHM2J0cVUxV3c3MWV4MFl1Z0pSOG5OZ2NUd1JSUVVndWZPenVpMm1N?oc=5",
@@ -98160,402 +97292,6 @@
   "region": "",
   "widened": 90,
   "lang": "English"
- },
- {
-  "name": "United States",
-  "title": "Westinghouse investing $1B to make a new kind of uranium at SC nuclear fuel factory - South Carolina Daily Gazette",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObTd4ejVHaGFtU2p0d094S1htTHgtMmhSWDZ2VlhPR2xQS1JiWUlxX3JhcVprbWp1eHp5aEY2YXVDYVVuaGUtcl9ZWV9pc09XbTNSbktXSjF3UlZOSUdfcnZqTWZlbDdiRjFyMlpnTlh4YVBSR2RxcHFRdER2Yk9OVFRwOWcyaUUwY0V5bndwbjhReGdCVm9ManUycUg0cTdjcnYwNmZSaTlaVVNzVXNfX1YtbXJPNkJVWXV4UUVn?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Westinghouse investing $1B to make a new kind of uranium at SC nuclear fuel factory  South Carolina Daily Gazette",
-  "iso": "USA",
-  "region": "South Carolina",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "United States",
-  "title": "Startup proposes massive nuclear power plant campus in Lewis County - Kentucky Lantern",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR3I5RDNPdVdwS0pIdnVDMHFWMUpsUl8yTXFCUXV3cFFqcW1HWHZaUnVvb2sydGNpN3dTcFdBY0xFamNtcDV3OFdpTlZncXdiRUFxYlFkem9EcE5ZNEpTbHRkLUEtYlFhdllic0E4Y0F4dlJLVk1TM2YtTi1pejdYWjlEVFVST09WaC01TlcweHlqUjB0NkVxdFBBMFJlMGRzci01MVE5ZEFVT0U?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Startup proposes massive nuclear power plant campus in Lewis County  Kentucky Lantern",
-  "iso": "USA",
-  "region": "Kentucky",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "United States",
-  "title": "Virginia Tech showcases mining technology to top U.S. energy official - WDBJ7",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUXJTdERzd1djeU5HcWRidDlHcUI1dHlqaXJKc3Y3bjlxaG9fUFRPQW9UbEdjX0NUS2pvTEZBTl9WRlJ0TzNJcDF2S3plaTBjN0I3bTZ5QUtSZVVpb2FJY1R3U2JsMGxlT0dSMWR6RjFnT2JCUDBvcGZaR0FDVkw2QnRPTWRkcXI5ekRic19weF9JbVFOM2lpajBfUnp0X3fSAbMBQVVfeXFMTWFQXzVraU51bzR3by1WM21fbTJ0cmVfNWh1eVJpTWplNFdpeFh6ZEotWkdGdVY2anF0WDc1UW40TEs2N2RMUUtyclNkYnV5RUhOb2tSUVBvYndfOV9kY0ZDTE9mVnlSeUNVakJ0NF94TllldE51TjVkbnZoZHFxSEJVR1VDaWFBZ0xEWmRZb3JSUnEwSkFNSklWNE5vdDdqbnZlUUFRTjhjZC1KQ2JSUWo1Vk0?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Virginia Tech showcases mining technology to top U.S. energy official  WDBJ7",
-  "iso": "USA",
-  "region": "Virginia",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "United States",
-  "title": "Virginia Tech Shows DOE a $73M Mine of the Future [2026] - shattered.io",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16TjAyaE9kb3BKVVBuemc5NkFLc2ZxOVhrcnl5c09qNGFFU2NvbUQwNmlUc3RqSXF5b25BODhyUlpYT1UzeEkwNFlOU1JsdlRSY3JQUU9NN2NoeWtIY3htR3VrQWxMY181ZHpXRG9qSnNiWHhEV0NCbDdZT0YtRlk?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Virginia Tech Shows DOE a $73M Mine of the Future [2026]  shattered.io",
-  "iso": "USA",
-  "region": "Virginia",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "United States",
-  "title": "Maine judge greenlights state’s initial approval of Juniper Ridge Landfill expansion - Bangor Daily News",
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLU5RdmFLQmdRNUx6dTFCWDlpUmlfYzlEM3FpYXFGSEZNUkhvN0tSMjEya1MyWDNsUl9oR3VCMnBia1ZzclBqLW9ZaGhraUZ3ZTJBU05aWGR1R0c2bXhNZkpRRlJ4VXcydVlWU3JKY0c4aUpXWVJubkpuS2pqblVvaFN2UVhweXVSTzF4UXZ3RlpnQnlRUmZCZzExa2tPU2NnQVVvOFpjeERyZ1BJT05vTXdZd0RfaW1IZjRIOWVKeF90RHJzTUdSUE1QeThXX01LRS1VTU1HWVZiZE5XYmF6U0hn?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Maine judge greenlights state’s initial approval of Juniper Ridge Landfill expansion  Bangor Daily News",
-  "iso": "USA",
-  "region": "Maine",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Brazil",
-  "title": "Cariri paraibano atrai mineradoras australianas em busca de titânio e terras raras - Movimento Econômico",
-  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcjQtRm9xUDFoSmVnay02QTktc2lkenVvQ2dZSlp2UDV0aDFacXRhVlExSjNmSFdIcTdBV0tYRTdVYWliNzVZWkxpRFAzUndXOTNXQWFSNXBPaG5vZmFYNTV5QXoyMkY4VGtrbE9Fb082Tm4yUlNxb2Y2MDg4OWREbzh6MmQydGhlSHBrMEI0dks3UVBOaHZGbjVYVk0wTlFRS1pFeHEwTTdmN1hYUGc0SEQ2NnNJamZiNjJiRE1ienU1YjExQWZPZW5TeUN0bVhvMDFWX1hLRXd3QQ?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Cariri paraibano atrai mineradoras australianas em busca de titânio e terras raras  Movimento Econômico",
-  "iso": "BRA",
-  "region": "Paraíba",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Peru",
-  "title": "Antamina y autoridades promueven cinco ejes viales en Áncash - Rumbo Minero",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU25uMk1XLXFQdHhTNV9TMkUzZ19TN2NBQVFDTC1vSlh4OWlPUnhyQV9wUXEzUDF0Nk5zUnhrejlyMjUtRm1GTXZCVVlEQXE1cWgzQW00U19Dek1WN1A3NWRWalBEc3dlOFp6bDI4enp3TWhQODVtMHdzbFlfZTZKV2pvYlFkbGZSZm52cERSTVNYMXlUd3EySkxoTVh2ckctSzdGUEtTYkZOTkk?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Antamina y autoridades promueven cinco ejes viales en Áncash  Rumbo Minero",
-  "iso": "PER",
-  "region": "Áncash",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Peru",
-  "title": "Perupetro impulsa inversiones en el Lote Z-72 en Tumbes y Piura - Rumbo Minero",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTFBIRi1mNjRVQTFUUm9QZjJJaUIxZnl0X0ZCZVVBSzVlc3JRcDd3X3RmNmw4enlmeXNoRTNKZ3dBcmhGVlNOa3BkcW1HT3kwOXUzS09RTHlaaGhKZGdBTzQxZERGNHNwQXlFZ0FpZWtmcGpKclFHNERpUkM0OXU5UnRyN2UyN09QSnlnUS1WTnFnd2k4ZVZKUmR5MXhjVng0MVRBUHFFdXJSaV9KMUdnenhwRWVvWGp2RkxHcw?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Perupetro impulsa inversiones en el Lote Z-72 en Tumbes y Piura  Rumbo Minero",
-  "iso": "PER",
-  "region": "Piura",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Peru",
-  "title": "Quiulacocha: Cerro de Pasco Resources asegura el 100% de los relaves tras pagar US$ 6.65 millones - Gestión",
-  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTGpvcVBPbXo2cTZvU3cwbzNGU3Z3OW1LZlZMbjRyVUFpcnFlVy1pYlFHcmpRRWV3MFVvRVpxMWh5WmxmLVhkamJBWjJyMGFwTUFnTmsteWlPTVJvalN6Y1pjQWJXYTV0NjhZOE41Y3FMUWREMWVGVGxBRFZCWTFQM1JicHp0MFhqaEVQSVh0YTRBRXZOTlJsaGV5MnU3VVdoTkF2RVptdlNRdHl6enV4Y1Z1am50TFhxSFpMbWxwcDVILTAwejYzaHEtc2IxbU5ITFNXczNoMGFkT3ZxaHc?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Quiulacocha: Cerro de Pasco Resources asegura el 100% de los relaves tras pagar US$ 6.65 millones  Gestión",
-  "iso": "PER",
-  "region": "Pasco",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Peru",
-  "title": "Cerro de Pasco Resources firma acuerdos para desarrollar el proyecto Quiulacocha - Rumbo Minero",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSUdJV0NRWVd3NEV5UnlXTnk1T1BHZmotelFGSkZqTUtGb015TnNYdXdOY1l2M2gwbFVrc1BWaHlvY1NUZ0hLQUlhMFVPNDNfQk5XQzh1c0xqY0xqRWdYMk00UnlIdzNZTHBCRVZPaWwxemxWQVRXYkRPMUpyb1NLX0N5enFKODhjWjlGUEhXbmoxakZ2QkNYTnhFWVpRbm5aVnNCYWJiT1oxbGs5N2duTnBLNFc1V0dwanRVQWthbTlhM1ZkamNfN0hEMA?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Cerro de Pasco Resources firma acuerdos para desarrollar el proyecto Quiulacocha  Rumbo Minero",
-  "iso": "PER",
-  "region": "Pasco",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "United Kingdom",
-  "title": "UK government approves a natural gas project off Scotland despite environmental concerns - AP News",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORG04b2lmR3h1bzYwZTJ0bm5BdjBObWE3OW9XOHBSSzQxTWZGc3V4bmVUclZYekVFdE03VDlRQTYtbWY4YlZuTUlzTzF4VDVGRENhUTBCdUVXczVQREdnTEsyM3hnS3NNSEt1MEVPbjRrUEFDLUFjdGRWRGFDSHBIT0l3T0tQa0h6dmtwSjlDRFF3RmhjSDhuUjh0NFdpU3VMYmsxWGlB?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "UK government approves a natural gas project off Scotland despite environmental concerns  AP News",
-  "iso": "GBR",
-  "region": "Scotland",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "United Kingdom",
-  "title": "Sumitomo Electric Opens UK’s First HVDC Subsea Cable Factory at Scotland’s Port of Nigg - DredgeWire",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWG0zOHlEb1EtTFZjNjhGeEEwVTNobjNTZmhOMExlelZMbEtpT1pQek9XS2oxcnVwNGZiYkRDWkZPR0F4eEZULUpoSXBkUzN0ai0tbmlSanowcmxXaGJaU1NtSkRGdVpTazBTOWtON0t5M2I1Y1hxVFI4YklMZ1BqUXhaSDN1MlFzX1BLdG1lY09NQmxWSjVKZmQ3MW1TZHVMejhBMmRzWmV5MW1IcHc?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Sumitomo Electric Opens UK’s First HVDC Subsea Cable Factory at Scotland’s Port of Nigg  DredgeWire",
-  "iso": "GBR",
-  "region": "Scotland",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Italy",
-  "title": "Road haulage: further lorry blockades in Puglia and Campania - Il Sole 24 ORE",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVi1HX1E2WEI0VzJrOUhnc1pjZGkyRVdXYUpGLWF3b1RZVWxHYUN6ZFFma3RPajVyd3Nwd3RkeFNDRS00ZHhrX0gyaVlHaG8tQXQ0YjdrakJCb2M4VVhJQ002YW43cFZja3VoSFZHd0hZV2owcDE0ZGNHZkpNWlBWNng2X0pVYTBuakJVdGM5Szl3a1NiaWFybmc2RDVBTUlkalRFX01vZGNGbEJieG1PaDZ1RQ?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Road haulage: further lorry blockades in Puglia and Campania  Il Sole 24 ORE",
-  "iso": "ITA",
-  "region": "Campania",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Italy",
-  "title": "Protesta autotrasportatori, in Calabria continua il presidio: la lunga coda dei tir vista dal drone - la Repubblica",
-  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMFRIVTh4ZllrSFVQWlJKTjVGVVp6UHJWQ2M5MU5ZM2NYejAxZFZvOWxnZVA5UEd2c2FpNVl1bTRHLXpWY2V2SmswT3E5cG5sLWtJWUQ0R2ZFWkZtYU9ndHR4VGlJdHYzUl9UYWV1blU5R0xCMGxIVTktOWl3TERocm5KS1BUaVgtS1kxdjJCU3A3aWZJc3UwVElaei1NNm9EcTRHcVc5ZzBIV3NULTNQcEdtMEhTNTl0U25RNFdYcGdmMUxYODEzcE10dkdBUzlmTVE3WVhJazdIbTVZNko1bXN5VzlWNHNOZ1ZWV0tkVWo?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Protesta autotrasportatori, in Calabria continua il presidio: la lunga coda dei tir vista dal drone  la Repubblica",
-  "iso": "ITA",
-  "region": "Calabria",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Ireland",
-  "title": "Protest over University of Galway's ASTERISK involvement - RTE.ie",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUkUtYUtlV0lqTHNIVU43ZWEtQUlsR3dRWE83NFVrYklINE94bnpfSGFxeHNONGExRUQxdGwxTUJRRklFVEV1Tndkc2k1N0VWR1Y3ZGZXNlhadE0tTjFaVGNBWENQVDVybzJqd0k0ay0yNEdKV19hd2lWVHlKQlUzOS1uOGk4Nms?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Protest over University of Galway's ASTERISK involvement  RTE.ie",
-  "iso": "IRL",
-  "region": "Galway",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Austria",
-  "title": "Massive Protest: Students Bring Vienna to a Standstill - Kronen Zeitung",
-  "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9wTFZLRmVMOE5iR3NwVDVfbTNjeVJpZVdrM0RQTUs2Zk9tUHZDcWo2YUtVYXNJX0NTbXJaSG9JX1lrZw?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Massive Protest: Students Bring Vienna to a Standstill  Kronen Zeitung",
-  "iso": "AUT",
-  "region": "Wien",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "South Africa",
-  "title": "Limpopo’s R52.6bn SEZ investment pipeline targets 20,000 jobs - Inside Metros",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX2pDVVBmNF9YUW8wY2NoM1ktM0NFT1dEZms1dFM2SWZKX2UwekVUZ0JFV0pseGw0VktLR2dGTmR6U1BUNWppeGJhSVdiTDQ1OHVvNndZSlp4S19sTEhqMFBaX05VeWYyLWd1QUpFZ3dYQjE5TEZlbFc2U05LbEpfMmNjSnV4U1hPTzBQNFk3TlNIQTRFd25KZklrVDlfYlk?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Limpopo’s R52.6bn SEZ investment pipeline targets 20,000 jobs  Inside Metros",
-  "iso": "ZAF",
-  "region": "Limpopo",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Nigeria",
-  "title": "Bandit leader expels Zamfara community for refusing to mine for him - The ICIR",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObWZYcXJ4ejU5c1Y5bThkRUtPTGpwdlB2YmlYYmJpNFZObmZvdE9sTUdMdXhRMHN2ZEZ5dUN0VnNXVnF2MnVGZ3Rtd0xaUmtsM2UwVk1OUGtsVTdaQ0NYSVNsb1RsZnFJeGZVajVDV1NFLVh4d1hHUzRNd2ptblJfcWYyM0hiRTdjdnpQenY3eEUxUktrdmJPVTlMVTY?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Bandit leader expels Zamfara community for refusing to mine for him  The ICIR",
-  "iso": "NGA",
-  "region": "Zamfara",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Nigeria",
-  "title": "Shut down hazardous gas pipelines, HOMEF tells FG after Rivers explosion - Premium Times Nigeria",
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZWJJcXozSlExd1lYMGgtVWU4UWNBSWhCaGVjYkYwNDljenRvMl9pOXdvRlF0OUJ4YmwtWjZPbGQ0ZzN5U1o4dzBYTi1RUlZzSWFmOGdiU0pWX1FwWTJmM2U1Q3daaHVxVGZ2clBCNk5rT2RpNlFqa0tBSXBaWjdxSWRBdXh6YUo5eU9adkFfcmJUR040QWlJbmltWTRhLXFqWDlsMWpkVHhEdVBBRXBxa2xKaVNwLXV0Y0ljWkNqcGhXTlFSVzcwTWptTTlocEpvU0x5NS04bkZBV3VL?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Shut down hazardous gas pipelines, HOMEF tells FG after Rivers explosion  Premium Times Nigeria",
-  "iso": "NGA",
-  "region": "Rivers",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Nigeria",
-  "title": "Bauchi Governor Orders Military Crackdown on Illegal Mining as Allegations of Terror Financing Mount - Truth Nigeria",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNb3NybWwtU0RzUzRRclFDaGw0c3dZLXVUXzY4NUVCMUxYZlFuVVhDejFxdnRmdjRza1NURU12UXQ3cGRZRUxkSDVIOUdPZ2JiempNYnYzSlpvMDlZNDJ6SURVWUlRdnp2YUtIdVlwalNTa21FaWNSWGNpWFlkWTUzQW5LTHZpRmk5b1Z4N3Y5ZTlzYnY3QTN1ODVpdFBrUlJUblJUNTR3RzQ5SmxvRnZ1dDczaFJObHdRck55RkRXX3VGcGQtNTRCdEtpY3NlYm8?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Bauchi Governor Orders Military Crackdown on Illegal Mining as Allegations of Terror Financing Mount  Truth Nigeria",
-  "iso": "NGA",
-  "region": "Bauchi",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Nigeria",
-  "title": "Operation Whirl Stroke Foils Pipeline Vandalism, Arrests Suspect in Benue - PRNigeria News",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rRG9RcGpfOVVEUmsyV1hLSU1saHY1NzdWQkFKWlo5TElNelZHUVBpbkU2RF8xaW9adHdLMl9VbDcyeEtieURvWXRtTnljTTZzZmEtUlZOdmJtZEFycEN5dmFzUlkyanVnS0FtcVZaZw?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Operation Whirl Stroke Foils Pipeline Vandalism, Arrests Suspect in Benue  PRNigeria News",
-  "iso": "NGA",
-  "region": "Benue",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Nigeria",
-  "title": "OPWS foils pipeline vandalism, apprehends suspect in Benue - The Sun Nigeria",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeV9HeVFteFRITE55NEVpLTVNZlFaZ2thWUpCWk54elhrWmdBWjRLVWFXY25BZlJwWDItYTRVc0VWUHRFOHg4dThUNEpkYkxhcTdJWGZ1WklDelJLTUtNSmtrdWNsemZCbDFnazk2VE9TaHptMk1UbTc2Z3lMTThUWDhB?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "OPWS foils pipeline vandalism, apprehends suspect in Benue  The Sun Nigeria",
-  "iso": "NGA",
-  "region": "Benue",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Nigeria",
-  "title": "Ilesa Gadget Dealers Protest Persistent Burglary, Call for Urgent Action - OsunDefender",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa3R4cFM2MXN1ZkVFbEhfYXZNUF9pZkRscWFwcXlfeXJjLVBiNWhMVlRlMVliLXFkSW1ZMzhmZzR2WllUOE1kS1p2T2RXTVFvcXRQd0QwcG1LWlg2VDZIOEQweXItX2pQSGZ1VDJSZmRMMnpkMnM3M01tSUNFM3lrRGJjX29HU2sySWJBR09nS1FwTFFNbUJTVVFibl9kdw?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Ilesa Gadget Dealers Protest Persistent Burglary, Call for Urgent Action  OsunDefender",
-  "iso": "NGA",
-  "region": "Osun",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Nigeria",
-  "title": "Ododo Pledges Collaboration With Mining Engineers On Safe, Sustainable Mining In Kogi - Independent Newspaper Nigeria",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWjVKRjNPWWgzcFhISTZFcTBaS2ZjUnd0LV9GekJBSmdqQlQ1U2llc0U0dVFoMEFRaGdPRm5wSmkwTXRpNm5oVkxKVDNHZ0ZfVlVveXNwMVdkak03MklvQk8wTFJSWVdsYmFndWNwSnZMcGN5ai1ycElTNGhWMFFSa0JZblJKSk14SHR2VE45LW5UNDllQ2tiYlNMNXRGa3k0a2RicEdQWENKOWFM?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Ododo Pledges Collaboration With Mining Engineers On Safe, Sustainable Mining In Kogi  Independent Newspaper Nigeria",
-  "iso": "NGA",
-  "region": "Kogi",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "New Zealand",
-  "title": "More than 220 native plants stolen from Canterbury river bank - 1News",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd0ZJbU5iejBHSDFsVXdlZ2ZUcldaOGo1OUZ5VmpBYWNIbXI2c3BwdmhUa1UzZGpURm50QlIzVHdXWnEySGR1RHZTWDZ3MzVQOVNWS0d3eXJIMlMyYkg3TWZjTUEtTUZ1ZmQwRXNHZ0ExNlpJQjIyY1B5RHZCZ1RoNklPZm5DUG1RM0l0T3l3Ry15Y0VFMFI3U1hrM3Itdw?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "More than 220 native plants stolen from Canterbury river bank  1News",
-  "iso": "NZL",
-  "region": "Canterbury",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "New Zealand",
-  "title": "225 native plants stolen from Canterbury river restoration site - Chris Lynch Media",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdWE3TlczVURjc3JkSG4yeWFPSVYyUnRMRFNvamlMYktrSXBQVW1DcHYyY09OTXlneE5SOFRXajdSUjFabXZJLUt0M2k0ZDdVMmFFZ0FTNTNobG5FYmNxUE9fNG5zeVVmMlUxekR0UkdPc0I2cFhqS2psLVNaOGhxamxlMkRjMXdXbzk2aFphTUdUUWZvemV0TlB3Y25ZbjE2RGtFai1PVkNTaWs?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "225 native plants stolen from Canterbury river restoration site  Chris Lynch Media",
-  "iso": "NZL",
-  "region": "Canterbury",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Colombia",
-  "title": "En video: momento exacto del deslizamiento de tierra en mina de oro en Nariño que dejó 14 muertos - Revista Semana",
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTEVLLXV2UndDSkFtVXNlZDNfY0VtZ3g4TktUWlRycTFUQjJ1aGZaVDhIUUliSTJCVTJWOUpMMGd4UmJaNUQtMlRVQmJidUlNSlhFeWpON1hrTWNuR25QeDR4Q05VYkE0bERlc04yMzNUMW1qUWd1V2s0WWJWa1BBMjFOOUJkRGhIV1FtVjlwd193aEdmZ0QxdGZWeWpzNUhsWFBvN0xXQ25vTXg5dnl6ajU1VDlVandTOVRySUwzSGJ1blFZMlJSY0tGenpmZENBRWRKZldrTTE2MHc?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "En video: momento exacto del deslizamiento de tierra en mina de oro en Nariño que dejó 14 muertos  Revista Semana",
-  "iso": "COL",
-  "region": "Nariño",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Peru",
-  "title": "Fiscalía destruye bienes por más de S/ 8.4 millones en operativos contra la minería ilegal en Madre de Dios - Instituto de Ingenieros de Minas del Perú - IIMP",
-  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOclBYU3YwUWlET2JIWU9qNUZGN2t4T2lhLU1WVEJ3N3VrakNodFBkamYwcjlJdTAxWktoMEtaT1pRVGpvNUpvSENKbV9XT1I3QllCUDNTRmpvZmFJSWtnRHdJYzFaOUY1UGdGc3NGNHg3MGtSQWdkaW85MGJ3UGlGM1lFRjJxS3NhUk0ydXUtZE9fbGlQVWZXZEZyQ1laUW8tYmtocG1sOEUyd1JSOGNlXzg2R1JPeDhtNTBHelVJeFNoV2JubW90SUExMUVQQUJkRFlNTEpqazFrdw?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Fiscalía destruye bienes por más de S/ 8.4 millones en operativos contra la minería ilegal en Madre de Dios  Instituto de Ingenieros de Minas del Perú - IIMP",
-  "iso": "PER",
-  "region": "Madre de Dios",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "United States",
-  "title": "North Dakota oil companies speed up well completions as prices rise, state regulator says - Reuters",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTUkzdkdLbmthMWJveTRsTWs4U2p2VV9ZQlo3VkRmWHhubU5ZOTVfaXpBOFBaQ0Y0Y1FEcWwxUURhcnUtOHVreDl1VXRwNUFvczE0UFVVNmM0N0lzNnVMQkNwclFtclJzOVY3bUUyOVVidjRHVW1Ydnc1Vl9KWUZkeDEzdHR0dlhNUl9IbGJBYXFhZFRnaHJMbzFLYXh3NFZNVW5VX29EWkhxamx6a2lJNTN1LXoxTEZfbElJZzJHWjlRQ1FuWGY5WTNjZl8?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "North Dakota oil companies speed up well completions as prices rise, state regulator says  Reuters",
-  "iso": "USA",
-  "region": "North Dakota",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Mexico",
-  "title": "México: van ocho caídas de la producción minera en 2026; Coahuila mantiene al alza extracción de fluorita - vanguardia.com.mx",
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWDFZRExBTjltUzJYSXJ3MjFpWVIwM2pxWU1KOW50NjFFaVJSTHI3S1l3Ull0YUxJT1k2MS1lZ2JiSVpYNTJJNUtfQWxuWC1IbFVPSFlwR2lnM2VKVXJYYVM5SDJpbHBnR2d6V3JvbHFkdlVPOVRYLW5KRkE3N0tKa3hvek5WY1pzNTVYaDJSU0dvUmVtWTlCVEdHSTBzcFlNSU1FT0VtdWhfblBYRFRTM1JWem03SV9WOExrWmxVWTNFRGs3RGxPQXUxSnJhaUtrNWU5cDEtWi1Td3QzSzdTMQ?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "México: van ocho caídas de la producción minera en 2026; Coahuila mantiene al alza extracción de fluorita  vanguardia.com.mx",
-  "iso": "MEX",
-  "region": "Coahuila",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "United States",
-  "title": "Guardian Metal Resources Appoints COO and VP of Environment and Permitting for Nevada Tungsten Projects - Yahoo Finance UK",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWDMyTzM5NnIxZ2JvMzI2QTVfMTBnaG9zdzNzdUhTTG1RaDRaSTNRVDBaLXE1dWxCQVRMRmo3Rng2QmEzeFh1OTVWTi1ZS3VDeklfd1N1MjNzV2xqNW1kNVlveGJ0QS1qQjhpcUFsajRaUUYxb1dwMDVVUjNEMWw2Vlgxclg2NDh0XzFaUGhKTQ?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Guardian Metal Resources Appoints COO and VP of Environment and Permitting for Nevada Tungsten Projects  Yahoo Finance UK",
-  "iso": "USA",
-  "region": "Nevada",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Nigeria",
-  "title": "Army foils pipeline vandalism attempt, arrests 18-Year-old suspect in Benue - Punch Newspapers",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcW1keTZ6U2dZYnZoWkd6M090U0JWUGhHUUstYk4zczZtY3c2X3VGemdaQ3pveS1hM3ZPZzE5d3JHQ1g3SVFWRGNnVTBzNWUyNnVHYmtTX2piTk9VbTBWRmNQcWJwMjhiOWhRWkxIVHU0RTB5Xzk4QmZCd3Q4cFI2Z3dMVjltSk52RUdWb3hScjdBUXZFR0J3TDBSbw?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Army foils pipeline vandalism attempt, arrests 18-Year-old suspect in Benue  Punch Newspapers",
-  "iso": "NGA",
-  "region": "Benue",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Kenya",
-  "title": "Public health officers protest in Nairobi as strike enters 92nd day - The Star, Kenya",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdkotM3BoaUpBYkEyVDkxOTJGOVZGQWFWN05jVXRfUGo3X1lrNmVCdjJ0YmRmWDdkdzF1bk5kY2pMYVoyeHR2QlZhVExOcFo2RFdVZVhqVG96WW1GdFFHLTU5MVVHOGdzdGRwTUtYd0hZQWZTc3VIcHUyVDkzSjhvSDZ0SlVKdzNmbkt5TkRyQVZGVlBZNk1DTk9nNFc?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Public health officers protest in Nairobi as strike enters 92nd day  The Star, Kenya",
-  "iso": "KEN",
-  "region": "Nairobi",
-  "widened": 0,
-  "lang": "Unknown"
  },
  {
   "name": "Angola",
@@ -98570,402 +97306,6 @@
   "lang": "English"
  },
  {
-  "name": "United States",
-  "title": "Plumes in the Permian: How New Mexico Can Leverage Satellites to Find And Fix Oil and Gas Emissions - earthworks.org",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVlFpaGZSelB3RWdib1NqWm9sMThEdTVUUVRGYXF4N0hOWXdGa3VCQ3hpOVNpamtFUFFWMllEMG9nQVVVOWtGV09zaXlfVl9lbGVnUVFJUVJoTFNjMnFfTjhPeEtiMFdXNDA1SFVOd1BILTJSVkM4a3V5TFA3NHpzWjRfRnFkMVl6R05KR3M0NmZYdG9TWUVCMlFVcVpGVEJHSXZmbkp6d0N4UTNGLWdsSkk4RHBPTUJOS191ckR4TkF5VTBydGFwT2NnMzE?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Plumes in the Permian: How New Mexico Can Leverage Satellites to Find And Fix Oil and Gas Emissions  earthworks.org",
-  "iso": "USA",
-  "region": "New Mexico",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "United States",
-  "title": "Climate and Health: Extreme Heat - Wisconsin Department of Health Services (.gov)",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwbjU2Q3hWcTEzbzZqM2FSSGF6Qktta3YyS2FPOUVhQUx1aEVPXzVrdnZvOURMUTA3TmRYV19rVWxFTHVVSHVONFJOUjIxZkYtc3p0LXVqb1c5UQ?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Climate and Health: Extreme Heat  Wisconsin Department of Health Services (.gov)",
-  "iso": "USA",
-  "region": "Wisconsin",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Colombia",
-  "title": "Sin vida encontraron a minero que quedó atrapado en mina de Cucunubá, Cundinamarca: fueron más de 100 horas de labores de rescate - Infobae",
-  "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPQmY0RGI3MGhtbFJNNjVPVkhacVA4V2hnRHBoR2NTWnJUUlh1QkdmWW5hNmxGS0x4cnM0R2hhZzdOb25NRHlqNUpSLS1oWGVRVmxDUDItd0p6ekQ2UEtINU5lMzlaVWIzX0NTRWhPQUFVLWJUMi1wcmdTU3BnbDF1T1pOVWlHS0JTeGF5SjI5emsyeThrRW1OQTFSakNCSFBLYzRVa09zUGp3bjFRMDR0RkpjMEJpaVppNFFtTW1SSDdKRnNaQzZTQ0cxS1Y3Z1pNUllrOG5jbkoybWN1R2NZRFRQVVBqYmV5V2oyeUY5bHdmWDJ1Wkx5OXFXelh0UdIBmAJBVV95cUxNYWx4cVVocDlSYnNValpyOVluanYxZHppNjB6UnkzQ3J0MWM3dEN4SnZKWGxoWUNoTjlKWUpfOUVhck9nQTBLQUNLRVB2bW1ua2x6NXc5TEg1S3hyNUliZVVUdFBLcUtsX1lkX3V2Mk1FN2FCQ0FZdDhlWjBuWTBLVXYxd1d3eUE0MVlrYTU4WnNCWW1RY3hxbzA0VkFvXzVxTm1KeVc5X3kxTDgzdVFwdVc2N0lQSWVFZTlBQmNWU3BudzRUMVlvcVljNDMwNFUzQ2tQZTFOWjZWak1ieTJDWlFqZzRNRUJwLXoyOVdUYXdGNGUydjQ0THlyZUxOQVg4SmM4TUl1VGVXLV9iTTRFUkduVGk4Q2sw?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Sin vida encontraron a minero que quedó atrapado en mina de Cucunubá, Cundinamarca: fueron más de 100 horas de labores de rescate  Infobae",
-  "iso": "COL",
-  "region": "Cundinamarca",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Nigeria",
-  "title": "Troops foil pipeline vandalism, nab suspect in Benue - Peoples Gazette Nigeria",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMkNUVzR0VE0xb2xYTGpGRXVsa3Z5QlVZcUpHRkpZTXdKZHBtLUtiaFJueWxoaTZjRWNsTXBFbjJualRUMUZLUzJiT3JGazR4QzI5LUd1cks4d0g5Vk5XTld0Mlo1MUZnYnN3Y2YyYXZXeVVKbVpSejFlUnNOeG5sdw?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Troops foil pipeline vandalism, nab suspect in Benue  Peoples Gazette Nigeria",
-  "iso": "NGA",
-  "region": "Benue",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Mexico",
-  "title": "Agosto dejó dos alzas y dos bajas en la minería de San Luis Potosí - Líder Empresarial",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOY2ZLNm9sY1BrT2Rlcm9xOE9hRTZBck4wdDVRNXRaWnAwMXAzVnplcnIwY09ZWTBLdHoxVFNCNHlmN1Q3cW9xSjJGTVpOZ05Wd2RsY1dTZC1PSWdLZk5VNUJiMFRQblZOQ1lleXY4N0hzMnplWEhTNHFQZVRsSHYyLWxfUDRSdw?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Agosto dejó dos alzas y dos bajas en la minería de San Luis Potosí  Líder Empresarial",
-  "iso": "MEX",
-  "region": "San Luis Potosí",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "United States",
-  "title": "Shapiro Administration Celebrates 500th Orphan and Abandoned Well Plugged, Continuing Historic Progress to Protect Public Health, Create Jobs, and Reduce Methane Emissions - Commonwealth of Pennsylvan",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNS253UFowNEFYRmF1cEo1QzZxM2tiLTZhMHd4MWxpQjJPa25MUGZVZE1IcHo2ZWZKd3NISXJBd2lLdUN4MWF1dGdNTGo3cWUyTXJwSGR0aUFIZU4zMVlNaEZoM3h5MmZBcm5IMFJCc0NSUE5xd2VSRWZWOV95NDNOczRPakV4RTBUMzZwcUdZSDlUWWlGdGJnRmItelhWa0laUUJKNE5NSXpkemNvRFREMTIxQXB6dzhkMF9wYmJ0ZEQ4ZWM?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Shapiro Administration Celebrates 500th Orphan and Abandoned Well Plugged, Continuing Historic Progress to Protect Public Health, Create Jobs, and Reduce Methane Emissions  Commonwealth of Pennsylvania (.gov)",
-  "iso": "USA",
-  "region": "Pennsylvania",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Australia",
-  "title": "Queensland's Mining Reforms: standing, scrutiny, speed in approvals process - Dentons",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd0NheU14ZlpEQUl2Z09JTVRXUzZLeEdEQVdDYmpmVlEwUExrRW5ySElvTm01QVBwb0JWVkY0Z0JfakZQcUlOVERPQWFTZlpPNjFXSXUxQl9vWF90Ti13Zy1XYkVvdUlZdkp6LUswUHlsU1FhWFNvN3NCR1U4YW5SQ2NtVGlZd2t6Yk5BRw?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Queensland's Mining Reforms: standing, scrutiny, speed in approvals process  Dentons",
-  "iso": "AUS",
-  "region": "Queensland",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Pakistan",
-  "title": "Is U.S.-Pakistan Mining Deal Behind Khyber Pakhtunkhwa Emergency? - DD India",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdEdZUE1Va1hDX0FHdVdGaGVQUmU3VnNiS1hxRUFkWnR0a3doc0ZPcTlhMWlPQ3dJQjR1OV9EQ1pnWlV5R0lxQnZqdzMyR01NNEtVYW5EUXZ2NmV2eVhZMTM3Y3l2RjE2eUxZb0hjLW1mTGlsYTdOak90RWdWUWJ6SlNyRk9RS2l5RGFKM2RxcWNrTXRqcGlZREJB?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Is U.S.-Pakistan Mining Deal Behind Khyber Pakhtunkhwa Emergency?  DD India",
-  "iso": "PAK",
-  "region": "Khyber Pakhtunkhwa",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Front: Brazil Belo Monte dam",
-  "title": "Brazil's Supreme Court suspends permit for major Amazon gold mine - CTV News",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR19ONnRPa0swYnNOSmVpTmhYNGhadHBwUnMwa0FBU2RPVV9wTDJaZ1BLbTZlSFZ4bnZNSThqUm5BMkE4OUxSOWE3WWxOVXRRZUI5UzF6QVRXbkw5QnI1YmxLaUJXdWxQb1VPbTJJVEI2WFhBaF95RG9FVVA3UjBOUGJJMmtlM2pOVmtDZUNHWlpnUTRLNnVKR0VKVjBMTGRIZFZVdg?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Brazil's Supreme Court suspends permit for major Amazon gold mine  CTV News",
-  "iso": "BRA",
-  "region": ""
- },
- {
-  "name": "United States",
-  "title": "US Department of Energy grants $42M for gas pipeline from Pennsylvania to New York - Mining.com",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdUE2bVpHYTNNMjdPZEYtUUJJN0s0em5JNTBQSFdWMmJuVGNYRlk1dVZ1S2RyTEFKS1NqMFpvRjBuQ1o3MzFVTkNXckJVek9lZGk3WFJYVEpsYlJISjY5TDFHZk5Jc2tzWGFVYUt2TEJ1M2c1aFBNaFdqV3k5MWxOUmdFeGpvOEZFckVxcjhIRDh4TG5FSnhVZEJUZU0yOHpGcVFHWG5XcEk?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "US Department of Energy grants $42M for gas pipeline from Pennsylvania to New York  Mining.com",
-  "iso": "USA",
-  "region": "Pennsylvania",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Austria",
-  "title": "\"Inakzeptabel und absurd\": Verrücktes Bier-Verbot und Fan-Protest trifft Austria Salzburg gegen Tabellenführer Linz - salzburg24",
-  "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPZktWZS1PeUFPRzJoWHp5Yl9TeWVCakhFQUdvR0duOHJCaUVTbHh6bG9pTF80bGM0TXhtYmp2czZtSTZqNENxUlBNeUZmV21qVEhaVXhCUExpRGdXYUNnblVIOEo1aEhfRjNjQlJZWC1NY0dDYnNxUVBPUHNvUXB3THNxZ1JOUlc3NmRBOTBpR2ZXb0U2cXNWSlRMS1JCSGhkcXRUeExxamZTc2h2cjJubm9iN0h6eXQ0WE5yMnkwOUpfZG9NTWp1WjhWMDhfZmZ2ZGhQajFWSmVLd29DaG1kT3V2dlVuU290ZUlnQlFkcU40b1AxUUZaQXltNnJsVEtmdHlqQTVnWlc?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "\"Inakzeptabel und absurd\": Verrücktes Bier-Verbot und Fan-Protest trifft Austria Salzburg gegen Tabellenführer Linz  salzburg24",
-  "iso": "AUT",
-  "region": "Salzburg",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Bolivia",
-  "title": "“No vamos a permitir que se descentralice la educación”: policía cerca y gasifica movilización del magisterio en Cochabamba - La Izquierda Diario Bolivia",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaWo0NTZxZDY1N0VYY3BWUGpkT0pLUnU1OEk5OGFONHJKc3RTSmJSX21TbS02WTNJNlRBX1c5cGJ4OXhmdkU2V0htSFZ3ME5QLUVicG0wZ0hwS201UFVwNzBuZTZWTGU1SkhvMXFqUG5BZ19vOFdwUi1vQ1l5WmsyMWh2MW9lNWotc00zRU5zbGx3WG1qT1g0dWljemJXcHo5MkJXNWVHWWVubUpORVhpSTdRNEdrQ1lEXzB6NXJIV2F6cXduT2RZR1ZiYTjSAdQBQVVfeXFMUGM2MVlpSUNhUC12cVlhcmxfdzhtMTkwSWdKVS1KYUpoWEE5WnNwR1Y2aGppSmVkQmVfV0tHdmlMcFZ6MExjUS1FMHQyaTV5VWh2QmpQUU1FcjFwYkNUekhGVldSS3piVjB3eUM1TjNXNE5KU252ZXJESVhYNHFsNDZRaURndnN5MFI4TWh2R0kxaERaUngxVmVPZzdlRzM4YW9sdk0yLUg2dm95UFFDN3FiclFmTE40ZlN3SnhnNW1oZmtHeUU4cE1qRF9IOGZ0MWJiMmw?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "“No vamos a permitir que se descentralice la educación”: policía cerca y gasifica movilización del magisterio en Cochabamba  La Izquierda Diario Bolivia",
-  "iso": "BOL",
-  "region": "Cochabamba",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Mexico",
-  "title": "Grecia protesta: alto costo de vida y escuelas destrozadas - Sol Yucatán",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSnZrVVQ0Z0dkbzMtNDZqdVN3RHBEdm9GWnpnUHB2MXNIMGlZWS1XbHl0T05XLVFGbVhFeTAyVmZZQkZoMGFOX2I1N1pJdnVtdllYWUZNa19xMkhjSUtPYy1SRFh5TWRZYUNjX080Tk1ZRXVTVjZtZWVQdFI1RWIzV3ktSEZnM0U?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Grecia protesta: alto costo de vida y escuelas destrozadas  Sol Yucatán",
-  "iso": "MEX",
-  "region": "Yucatán",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Mexico",
-  "title": "Declara Tlaxcala emergencia ambiental - Quadratín Tabasco",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYnpCT0JNOUdReGk0SzJaNHZSejhRY0M3aG1kcU9RWkVGWGVkamVXOXRXdzRER28zbzlqSm90SlQ4dllEZ293TDVfUHVmbmdaRXZhN0c1MThuMFFsMG84U1dqdFppVkNPSTFCYVpsdVVkdWtXWlJFTHB0SGZKbEJueGhIdlBVaFAtUmc?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Declara Tlaxcala emergencia ambiental  Quadratín Tabasco",
-  "iso": "MEX",
-  "region": "Tlaxcala",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Front: Brazil Belo Monte dam",
-  "title": "Brazil’s Supreme Court Suspends Permit for Major Amazon Gold Mine - The National Herald",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeDJZeEMtZGtHMGhLQVJCQjRHM0wtNmpQN3AxQ0JDbFljM3IxVERsbVFnam1JTnk4R2lDbFFSWUlxeVM4RkdjZGY0bmkwRjlBWXI4RWw4UG5DWFJGUlNsUVVpZWpYRUR6YUZGc0xIV1VLcEdVMzlfVm4waFFsdHM5dWNmb3JtOFVVYloweTFPNkl6RjJQNXJRdjlnaERKdVdO?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Brazil’s Supreme Court Suspends Permit for Major Amazon Gold Mine  The National Herald",
-  "iso": "BRA",
-  "region": ""
- },
- {
-  "name": "United Kingdom",
-  "title": "The United Kingdom has allowed gas extraction off the coast of Scotland despite environmentalists' protests - Українські Національні Новини (УНН)",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSVVYNFZQeVFPbURpUHF6YWdMRGswWjJRZzJDbmNQVHNwUDNsejRXb2xiZEtlbWd5T0l2dG90OFotd3ZpQjNiX2cyRDJEVGFKbF9FbEZpV3lLb1c4NGRVRUthMWJkYWRzdm83SEtDVGJyVlFCVHVhNjh2S1B0Q25qajEwbTlNWFQ2QzVsY05EVThDOU00ZHV1dThPVVRyMEdxbHY2dDZ2VGdWZVJ2TnFrbnJ4Q21KbnEtU0NEWnlQeXJnVVdzSlM4Y9IBxwFBVV95cUxOSEFYeWJKWkpPY052aTlGeTFVZHNuOFhPYUdkRXFrMUswek9zTnVRNmxMcGZrWW13bHhQdC1kUjBYX09TM1pnM25iblZrR3praktiUmhoU0NHNHlRbVVFbXlRRi1McE1Ld01kTlBpTmotd2stVkp2dGYtWjAwOG5yZDdyQVUzVXVfajZFaTg2QlJlQWd1dDQwYmY4YXpDcUVzcWFOWmc5TV9acGJicUdwN1BZR21raTVXT3VheENVdHpDWHZGcXhJ?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "The United Kingdom has allowed gas extraction off the coast of Scotland despite environmentalists' protests  Українські Національні Новини (УНН)",
-  "iso": "GBR",
-  "region": "Scotland",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Front: Grand Inga dam Congo",
-  "title": "DRC: Kamoa Copper awards fourth baseload solar-storage plant deal - African Energy",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZzFCVWNQbFJJOHg5a2J2MHcxNlBqWEVHQlEzN2ZUOFlmSWY1cm4yS1VZRTBXdENfV3VMVVBjbHI1VGI3YjlKVWhjZFVQaFVyLVh5bS1fNkhJVTJ1MnRPRGRoM2VySkFkUWdBZTBCWVR1QmtfMmR5RGhWQ0lvUUlTU0pLNTJkLW93YlVPRjAtNkVhYW9YWEdka3p0a2haM2NXRkZfNkNzRFR5cGFnNWxDVE5uUUw?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "DRC: Kamoa Copper awards fourth baseload solar-storage plant deal  African Energy",
-  "iso": "COD",
-  "region": ""
- },
- {
-  "name": "Front: Serbia Rio Tinto Jadar lithium",
-  "title": "EU diversifies critical minerals supply chain with New Caledonia partnership - Mining.com.au",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUElRRGgwTG1fSVJSTTlrODhlT0RETUhnemhIdlVUVVpabFpKaktHeG9oU1gzTXBpZHNITEJET3BHN3dZWGJ2b3kzakNJZWt2c2s5VGo3NlprZHlNU0hLak5UVlR2MHJMeWltY3RmWlI5R0tfUDd0UU4weDRtZ09aUFkzWXhhNGxCWmp4QVQ4S2ZrcXJhbUp2bVJnMVZNTERq?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "EU diversifies critical minerals supply chain with New Caledonia partnership  Mining.com.au",
-  "iso": "GL",
-  "region": ""
- },
- {
-  "name": "Argentina",
-  "title": "La minería argentina proyecta 65.00 empleos y San Juan busca anticiparse a la demanda - Minería & Desarrollo",
-  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdW5aSDdJYWxxem1aVDFfV1k2Y3RqM1FyT0pDU3EwMDFrOFNYMWt4Ull0dDJ1ZVJXWGxiS1N6alMwdzdXMlJ0M25tWnB0SF9FUVpPb1FOSVktSnRWRXJsZldIaUJVLUhxbzF6QTk1M3UwOGhvMDFtdG12YUROSVB0LWw4aW1YSXN3WEFUZWs3bzdiRkpkdVc5U252ajlPSTBnQndlLUpWVng5WEZ1T3VLOGZrU25PM19YRVMyaURiRlRoWVpadTg5M3lCTXFZUDFUdU5OUVQ3aXlleWlIb2fSAeMBQVVfeXFMTjEtUTJST1V4VEh0TEZqcW9EaDFkVlB5N0lVSC1hUkJ5Szhvbjd5X21yNUNFSWJ1ek5kd3hwaC1ocWNqYVgtbkZZbHBUOTBQWjUxcG1oTjNIQW9wMkZaZURwMGxLak5DcVA0bWFfTU1CNkVJbDEzaERnVldEQkMyVkdyMERXbkVYaUhnVTc1MTVlazNSMHJzbDVvRWlBbFAxR0JKdGpMTmZBYW1HbTc0cFZPZGFhcTFWRnhDN0l2cXJmbXc5MndRLTMyWVNoX0lGUThiQlBBUkZwSUptSzNfWmMyMzA?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "La minería argentina proyecta 65.00 empleos y San Juan busca anticiparse a la demanda  Minería & Desarrollo",
-  "iso": "ARG",
-  "region": "San Juan",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Argentina",
-  "title": "Faltan 21 días para Argentina Space 2026: El evento que reunirá a referentes de la industria espacial y tecnológica - Salta Mining",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORHBaMUhfV1JZbFdJejh4OGxlRVpEZS13cjZydktXNGRYYzljWWM5RnY3LVhVWUxjb2lZdGRyRzR4SzZMT1IwV0FvejNrNkJsTE51TjVzazFQcTZaTldnUENUaFhNODNkWTZITDNaSkxyUUNrVnkzSWVPb29TR18zYU5vNkJEdk94eHl2OE9Rck5ONk05MFFYcjVRcjRiaGxTS25UTk5WS0lEOVNSUmFERjVRcjRxSmhyb0o4?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Faltan 21 días para Argentina Space 2026: El evento que reunirá a referentes de la industria espacial y tecnológica  Salta Mining",
-  "iso": "ARG",
-  "region": "Salta",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "United States",
-  "title": "Westinghouse Announces Landmark Expansion in South Carolina to Advance Next-Generation Nuclear Fuel - Westinghouse Nuclear",
-  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVmVSTHRPcHF2aktVcjRZaWNrekxxdGlGU0NUcGpTU1g0N0dZY3lUVTIyRzZ4UklrdG80SmtOWExRX3FTdDdyanp0MDFuYWZQeDM5VnlCVXJQZ1VnVTRGM01ITkZFTEsxYS1CTTRjdWlkblFQdkNROGlUUWZxb29fS2F6b2QxOFBaTHVDNjFrU1E5ODBiTWV3WG1PVTROOUFFQUVEX1hVN2NPMEl5YjBwY0RlcHpCNG1BakJjZlZscHRtZW1DNm1vNWRiaVl6Z0l3RkZyWmlISQ?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Westinghouse Announces Landmark Expansion in South Carolina to Advance Next-Generation Nuclear Fuel  Westinghouse Nuclear",
-  "iso": "USA",
-  "region": "South Carolina",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "United States",
-  "title": "Oregon’s 119-MW Leaning Juniper IIB wind farm is getting new equipment to supply Google’s data centers in The Dalles - Energies Media",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GSDlqc3ZZb1NLNlQ5UVloZ0wxRFJVaEVJeV9xQ2tzMGxSVWp4SmRQd1FuVE4wTk5qdjFEM0JQeWxPeWZYSXhBeVlmazJYMDdneDEyRE5qTkF3TWlWZ1pUcXdtTkNDclhHNXFGRmRNNXhkMm8tTDIwYTJ3?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Oregon’s 119-MW Leaning Juniper IIB wind farm is getting new equipment to supply Google’s data centers in The Dalles  Energies Media",
-  "iso": "USA",
-  "region": "Oregon",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Brazil",
-  "title": "Fazenda Pau Brasil: boiada jovem confinada chega a 20 arrobas no Tocantins - Giro do Boi - Canal Rural",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa1k5a0NuLTV5VVZ0NXhURWhTNTc3aE16UGhoaU1hNEI5RVhNVlYzX3JDSTRhQy1UWVRzM0U0SWlEQk1oX1RLdTlEcmczanMzdERtWGdOZGNubUNSOGhoT0JCWjNidG42Q2tTVWNYWmJlMF82bmJyZ0JZQ3RDbkJ5dHFzNlJ4Y1J1a1p1Q3ZfOVJ2MDM2Wndyd0J1RWhfbjgyZ3I0OTh0dzEzZnZiYzlCTkE3NWIwcmU4Y0M4?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Fazenda Pau Brasil: boiada jovem confinada chega a 20 arrobas no Tocantins  Giro do Boi - Canal Rural",
-  "iso": "BRA",
-  "region": "Tocantins",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Peru",
-  "title": "Cerro de Pasco Resources adquiere el 100% de los relaves de Quiulacocha en Perú y paga US$6,65 millones por la operación - Revista Digital Minera REDIMIN",
-  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX2trcDN4THVBUU0wWElWUEJMVHlWdW9iWDlTbFc0cGE0Z3lCMUhNelBYdm9OY09IV0FDQzZiSmdKRHdqSDc4LXhLdDBlX3BxWUplQ2hYbVhKdkhYbVN5UVE3V2hRTVBDREN6MU90Z1gwVXZrMXo0WUowSElfaHpGTndmMDNMZDFNNUNRaXpma1FZcVNGUm54Z2pnSThqN1BNek9IdjVjRVg1c3l0cV9ycG1rV2VQNG9pR3M0TzBrcWlEakYzT0ZzYkdDQzFxanJ4VFZvbkQ3aW52UQ?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Cerro de Pasco Resources adquiere el 100% de los relaves de Quiulacocha en Perú y paga US$6,65 millones por la operación  Revista Digital Minera REDIMIN",
-  "iso": "PER",
-  "region": "Pasco",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Nigeria",
-  "title": "Troops Foil Pipeline Vandalism, Arrest Suspect In Benue - https://thefact.ng/",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBldXpjMk55dWhreE5qd1lDSDE4dHk3SXJjSDk2YnRSSTVYaXFJZWtMc2pCSVBwb1o1TGpYQklxZDVSOGFKRjZieTJRcWhzZEFEVnhMNEpTZndZUmVlWjZTek9hUEJjME9QS0ZCNkdIbHcwM1BnVllJdTZ2bjhQdzg?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Troops Foil Pipeline Vandalism, Arrest Suspect In Benue  https://thefact.ng/",
-  "iso": "NGA",
-  "region": "Benue",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "New Zealand",
-  "title": "Recycling and diverting waste from landfill at Auckland Zoo - Auckland Zoo",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZE84UTZyMHZxaTNCbnROZE5WN1FCOERKNVozTzBlYk02cGJGWVRiZjVyUjFxeDFrOVl3Wmg0QjB1T3FNNnZFQ21XV050WVk2TXEtQmNGNVNPd2VELWl0bzJ5dnpFRE9FM2otcXgxTmgtaGpmOF80MVI2UUthNS1oWGhTbnVGWXd0bS1DdmNvVUxCazRWeDd3ZVhR?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Recycling and diverting waste from landfill at Auckland Zoo  Auckland Zoo",
-  "iso": "NZL",
-  "region": "Auckland",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "United States",
-  "title": "DOJ's noncitizen voter list is unreliable, officials say. And, U.S. pollution rises - Georgia Public Broadcasting",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTU81QUZYbi1YNktibmFGMEl1OGhSOTVvRnZWTkIxRmNYRTlIcE43N19XbnJGUmFFT2ZkaGMybHp0bFJRQVZQb1d6TkpsQkZBcWJTVFhrVDlhOUFvcDFuM2E4eVpxVWhOSVpZcmljVnU2dEpUWUZpYnQxYzBpTW01SmVKRkNBSHNodTR0M3R5VGJtQnc1eDFxMFoyX01XaE41eGRKT3F0SHV0aVNTYVhV?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "DOJ's noncitizen voter list is unreliable, officials say. And, U.S. pollution rises  Georgia Public Broadcasting",
-  "iso": "USA",
-  "region": "Georgia",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "United States",
-  "title": "A 30-foot dam on the Connecticut River gets its top 3.5 feet from five air-filled rubber bladders bolted along its crest, and after 25 years of pumping them up and letting them down with the river, a ",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbUFYeU5Cd3VYTjdfYURsT0JOZ3RqNEhBTHpjdjhRMFJKUWxrZ0xjaERYNHFYdHJqdmxfRjg1N3hNUG81TDZLMkRMQWhuTno5YUVKYlJUaG9mTW5OMTlhbHY0U2ZqQW5BYUZ3MFE2dUM2aWNteERsZ0Vucl9Bc29GaWNR?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "A 30-foot dam on the Connecticut River gets its top 3.5 feet from five air-filled rubber bladders bolted along its crest, and after 25 years of pumping them up and letting them down with the river, a British company is bolting on new ones one span at a time, two of  Autonocion.co",
-  "iso": "USA",
-  "region": "Connecticut",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "United States",
-  "title": "Enbridge Nears Startup of Tennessee Natural Gas Pipeline Expansion - Natural Gas Intelligence",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOejhscllHQksya0FrdkhBUkY5aUVDaFAyblJxR3VBSElMUEpKemdaZnVGZUJBX0Y5YkhONjdqaDAzMTVUYzRoUmlvM1BWM2JUdUNPRUx5X3lLaHlGTHRRNThLbjRMaGc1STJOUzk3MkZMYnA1ZERGY0ltakNRb2Q1QmpBVXZqQ2RkWEMtaXdUOXdHa21NUXNOZUxHSVVzZ0ttd3c?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Enbridge Nears Startup of Tennessee Natural Gas Pipeline Expansion  Natural Gas Intelligence",
-  "iso": "USA",
-  "region": "Tennessee",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Mexico",
-  "title": "Personas trabajadoras del IMSS protestan también en San Luis Potosí por salarios, insumos y falta de representación sindical - Zona Docs",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM0tRVS14bjYwRzBlSS02aEh4UW5iMkE1UnROQVFTa0Itd1ZLSGZEX0Z4ajVIQUZWUXppR2lmaDgtOFYwU3c5Y25tbTU3ZHdrNXJqRzBKNjdfWWVQQjhfWmJ1UFdsekh0Zm1fcDFOTmtnQUo5QlRXTEJMTi1NY0sxeGRGLXR2ako5OWgtbng3RS04cVZuc1E?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Personas trabajadoras del IMSS protestan también en San Luis Potosí por salarios, insumos y falta de representación sindical  Zona Docs",
-  "iso": "MEX",
-  "region": "San Luis Potosí",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Peru",
-  "title": "Cerro de Pasco Resources asegura derechos sobre relaves de Quiulacocha con contrato vinculante de 30 años - Minería en Línea",
-  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc0Z1RHFYWlVRd3dBU2g1R1hNTldpdGtRTWtJa29ZQzIwdllTd2NudDdVc3ZsY0RIOU1ydHFEVjRaUW9IQUY1VTdFcXFmQUVHS0o4RXZ1NGw0NGd3Vy1pNmF5N2x4WU96ck1QZk5SVWgxTVVmM29RaXBxS3NvOTNJOFNnRnlQTzV0dGxVWml1cFctbnBsNVRFU01Yamc5VGNxRDVRZkl1b1ZXclM0cUZBMWgxVUtuSVZTSUpPdVN2WFYyNzdoLTNxeUVoQTdrQWNqbjZodld2OEM?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Cerro de Pasco Resources asegura derechos sobre relaves de Quiulacocha con contrato vinculante de 30 años  Minería en Línea",
-  "iso": "PER",
-  "region": "Pasco",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "United Kingdom",
-  "title": "King Charles, Queen Camilla, and the Prince of Wales are meeting with members of the community in remembering the 116 children and 28 adults killed in the Aberfan disaster on the 60th anniversary ❤️\n\n",
-  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSXoyNmNmSk15eFBZbU5TX1hrdUZTblRJeHcxYzJVd3dDRFF1WThSeEtDazA3eEJ2Wnptd2NIWEVCUjlBNW9RdU9Xd2N6M3ZTVm5sc2ZUaGNqOW1EdjN5YnFGVHYzMkFTR1QwSDJLV2JzSVlWTnF1TEkzSU9FUnhadkxOX2ZiYlFMQmFEQzY4b1ZQUXNWa1VFQXlMTDVWLUJ5d0pnb0VlNldCcTZEZldGVXg1SGI3RXhfU0VQQnVKWlllTjZVQ0JmSXREUXo2c0RkUTdXMHllY2JyYlptRVV0eGN5WkVudw?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "King Charles, Queen Camilla, and the Prince of Wales are meeting with members of the community in remembering the 116 children and 28 adults killed in the Aberfan disaster on the 60th anniversary ❤️\n\nAn entire generation was almost wiped out when 150,000 tonnes of coal waste slid",
-  "iso": "GBR",
-  "region": "Wales",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Front: Brazil Belo Monte dam",
-  "title": "Brazil’s Supreme Court suspends permit for major Amazon gold mine - Washington Times",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR2lEbkFFU2c5V2JfVXl0R0xMd21EaHNCTUhvTEJ3QVpmSXo3dWgyZkc1UVIyY29rd01pZTZ0cGNqTDB1UXZ2MmYxRG1aZlk2Z1d1a0EzVnoyckx6UUJncWQ1aWtJQjhmdGtLOV9rQ2ZyVTMydUtETWtiR0Z6eEtLN01kNEVQVXkzUzhyQ1QySVRuX1JSZHl3NzJqYWZZOWMzVkFCZmlqRVJwOGJkRzV3?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Brazil’s Supreme Court suspends permit for major Amazon gold mine  Washington Times",
-  "iso": "BRA",
-  "region": ""
- },
- {
-  "name": "Front: Brazil Belo Monte dam",
-  "title": "Brazil’s Supreme Court suspends permit for major Amazon gold mine - Winnipeg Free Press",
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNFltRGR6QU9ZLWRES0RLUXJibUFIMG5LMkhQZl9aX25nd2lCYTZodC1Qams1MFM3Q296Y1MwU1Q4bE5MQlAxOVJQUnZ2a1lsN0MtbUxVYVhsSVBUclIzcFZBOEk0NnVuWHlDbi1CVFFJN1ZmMlpKVWlfNnNpczRhejFmNGtUanZsTEVEdmZIMngtb0JEWi1qZHI3MmwzOFJ0blpQeTNKcW14M2R4TEk1UUZ1MHdrYkhHNFpMY2tPM3E2Q0s5ZWhXX25QdFVtNWtaSHZ2Yw?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Brazil’s Supreme Court suspends permit for major Amazon gold mine  Winnipeg Free Press",
-  "iso": "BRA",
-  "region": ""
- },
- {
   "name": "Senegal",
   "title": "Senegal Seeks $595 Million for Gas Pipeline Expansion to Bolster Power Grid - Pipeline Technology Journal",
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNclFsX2xoQWpxOWhYb2JUdEpwX0Z3dDZjSzBCU01BSTNOT2ZfQjAxOXliWmxzQ01iQk5RT0NNSF9BclZzZERsaXN1Vzk3Ykpoa1g0LVR3dE04cGVrT1JWWEtDM1Z5NnkxVTlkeEUwRE93MmtycEJ3QlhzRzJNMVpTd0dKektXc1d2ZnY0bFN3ajVuRFZKTF81UDJMeVNTQXN0ZUp1a1k0alI?oc=5",
@@ -98978,384 +97318,6 @@
   "lang": "English"
  },
  {
-  "name": "Mexico",
-  "title": "Minera contamina 13.5 km de arroyo en Zacatecas - El Sol de México",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNczJfNExpMWZXd0dyaU0tLVRqY0d1a3g1UF9tZkpKMHZuQ0NQRzVQWHoxLVdhVEdXQkRvUEZ5R1VzZzRXVWFhOTNTRHI5a3E3UDB3NmwtWDNZaHB1a0QtU3hlZXBTQ1FzVzdXS0VBR0RQZTd1MFZEc0l1S00yVzRVZnlkNnBGdVhMaWxBWkNETkFfMTV2aEZiamwyeFJtNU0?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Minera contamina 13.5 km de arroyo en Zacatecas  El Sol de México",
-  "iso": "MEX",
-  "region": "Zacatecas",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Colombia",
-  "title": "Inteligencia advierte que el ELN evaluaría crear un frente para entrar a Casanare y Boyacá - Canal 1 En vivo",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa0IzaUE5cE1EMFA3Q3ctOUg3c0MzSGJrMl9UVUgwdHNEUWdrcW9lOUtCenVmUXFueENaalRyS2pGdlF0T2FyY3RSYUcwRThSYmJ3UE1Za1E4czE3UldxWUJpMVEydV9POXJ1M0xUc0lzMWRyNExFS1gzRmh2cW03V0tFWENRVkJkVnNUOTBMMjI0N0xibWR0dE1vb1lIU3Eya3ZTV1VpdElZblk2ZG1kY0MtZVg1bWVJRVc3RVNEU3JJRlh6NE1OLXRMVdIB0AFBVV95cUxQdFdyaVBDdVZIM0hEbGRBVzZCZ3VManVNOFZrTmFmNkI2VkZ5RURMY1Z0QnU4QUlxY2RDcUtzSm1hX2hDOW9Cc1VYLUxxWTJtQ0J5MUhOSkpHdTl5RWJ5M1dQd3p6el9vVTQzM1BXRnBHcG56cGVZa0VESDluYzhBOGNuZUd3Tlk0QXBTZnIyUFhjQ3FZWl80dzRkN0d5VmJ6bFNPWWdsNTQ0emZTblZrZ3g0MnRPMlcyZzFIeEN4Vl9jWUtEUWVNdUdyV0JRb0M3?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Inteligencia advierte que el ELN evaluaría crear un frente para entrar a Casanare y Boyacá  Canal 1 En vivo",
-  "iso": "COL",
-  "region": "Casanare",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "United States",
-  "title": "Satellite Detects 166 Major Methane Leaks at New Mexico Oil and Gas Operations - Capital & Main",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRGRZQTRtS1Q1ZzlROV9JTzViNnp1Y3c1M3JKZHBfYlBhUTRvZGEyYzlBdWVNYk9pbzVJVVZsc0liRk9iNENSNHpTVTV4STBfREx0cmtocnZlYnJnNkk1dzRXRGFmTC00M01odzZZR1J1cmZ0blhETjNjYUZiNnp4bklLUi1Db0lQaTV4ZHBNUjNLNW1wSkhuUEZ5Slp4MWIzZWVWbG95Uk4?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Satellite Detects 166 Major Methane Leaks at New Mexico Oil and Gas Operations  Capital & Main",
-  "iso": "USA",
-  "region": "New Mexico",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Front: Philippines nickel mining Palawan",
-  "title": "A second life for Palawan’s black gold? Nido-led group bets $100M on long-idle Cadlao oil field - Bilyonaryo Business",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQzMyVmhlVjBTLUxXZTFWMC1Ga3RVLW1wNXRRUnYzY2FNZXlQbFhCQ1dCdDdfOGtVcTJuSnE3WVNsX291dTdWQTJublZIQkRaVDBObmV3N1Vud3BDSVFFSTlFaW5zXzdnb2M1ZnlKOVEyRklhOFBLU21HdmktNFh1MDlUTlpoRjkxNnNFSkQ4eHNuZUh6RVFicjNlaDBaa29FaktHaFpWTzB2dW1yODZjNWVNbGdJdEU?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "A second life for Palawan’s black gold? Nido-led group bets $100M on long-idle Cadlao oil field  Bilyonaryo Business",
-  "iso": "PHL",
-  "region": "Palawan"
- },
- {
-  "name": "Mexico",
-  "title": "Refuerza Hutchison Ports compromiso ambiental y escolar en bachilleres de Guerrero - El Sol de México",
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZGxaVEhOWTdzQTFzV1BYd0VMbjJSZmpDZHc5dGNyOUE2S2k3S1Z1bE1oV01OMGFRNU5wR0Q4UlNLd2dNc0w0ajJYbWUtSDZQSlhZNDVNM0pRVG1nMzBXZ2RYcXIxd3UxQzY4NEtWWmJmS0lOMGJ5UXJTOE9KVDU3YnA4UjdmTWI1UjJublptNWpSZHpOYm9iSHRXODFrTzNoanNaS1FOTVJDa0pfNVg0ajJlcG84OTdGN2FnM3ctN0Y3THVyNFE?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Refuerza Hutchison Ports compromiso ambiental y escolar en bachilleres de Guerrero  El Sol de México",
-  "iso": "MEX",
-  "region": "Guerrero",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Nigeria",
-  "title": "Enugu begins surveillance at airport, council areas to curtail Ebola spread - Premium Times Nigeria",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYmRnendEUy1XMWJIbzJ4b3VJeWlvRmd2MVZmZ3liSTFwSWtVMlpXWkktNXVEckQ3WFViRGw3RTlmMlU0OUlFa3NCVVd4LWpKLWdhT3JDeFJfbHNackswSWJiNVZhWDZSUFhZSUI0UnZFdXJvdTJUMGtRTW9mNUk1YTVtV3VQSmZIR3lsM29uYV9uZlBJb3h2TWxLSWt5MHA4NnFhdHlyYVpIZm5Hb1VZMUZ6amRIakhMakdJUzZwRkZIclFhZ0Z3Ql9PQQ?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Enugu begins surveillance at airport, council areas to curtail Ebola spread  Premium Times Nigeria",
-  "iso": "NGA",
-  "region": "Enugu",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Front: Peru Tia Maria copper",
-  "title": "Southern Copper beats Q3 2026 estimates with record sales and a $1.30 dividend - 24/7 Wall St.",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQREpBbUFxcGpmaXhSWEd3S3czajk2MU00ck1iNHQ2QUItc1FDS2FId19hODBBc0FVcXo4YnlESEFoX3RmaUxiMzR2X1FRcWtienRHUjBVNHpaeDZmUE55aG9sOWxQc2pfSkJWNWYwU3R2X1hSZG9FSGtmMlhrbzdJQjBKYlBNeTAwdkh3VkZwVF84dVBLNmZZ?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Southern Copper beats Q3 2026 estimates with record sales and a $1.30 dividend  24/7 Wall St.",
-  "iso": null,
-  "region": ""
- },
- {
-  "name": "Front: Brazil Belo Monte dam",
-  "title": "Brazil's Supreme Court suspends permit for major Amazon gold mine - Bozeman Daily Chronicle",
-  "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPYlBrNEY2WWhxcy1ENndVVURFeVlrU1VMNEFsMXYyNTl2Tk4yXzJ6TjItUVZEeDdzTDZMYmpZLTZOUEhtMTRUVEtrN2NCY1h0c29yUmFNejRaT2liSFN4REVvbTBoZWV1Z25IUHA0OUNGWVRpbGREVDE0R0tsSXFJOFVERXdkVXFId0Q4T0QxOExyMzg0M1V0aWFadmpoVGNpNEJGLXVCRENaSnBjaEJjWnNqTDd6MUF5OGhDSzRvNjhsWnE3M3VhU1Bxdi1lLV9iLVBiYV9vVmdxRHNwcnYwcms1b1dRa21uVGxKcno4b3k2NjBpcWFBVEdhdmpROTJK?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Brazil's Supreme Court suspends permit for major Amazon gold mine  Bozeman Daily Chronicle",
-  "iso": "BRA",
-  "region": ""
- },
- {
-  "name": "Front: Brazil Belo Monte dam",
-  "title": "Brazil's Supreme Court suspends permit for major Amazon gold mine - Daily American Republic",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc2xhSm1qWEtXUWZIeW5rWXpiN05iSGQ4OU9XU3Z0b0lXVkwySVRIMXo5eUdyRHN3ZUpFRDc2anBiSTYzX1VXX0s0Z0xFM05kTDB2N2U2a0xTS2VRaTNuaUFzcDIyTklwSnNoM3dGZ1pkWnEtVHRvaFp4QmhYTjgxVkNzTlFIYThNN1B1d3AzRzdlVkwxVFhKdkNmczREcVF5bEVBOVhR?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Brazil's Supreme Court suspends permit for major Amazon gold mine  Daily American Republic",
-  "iso": "GL",
-  "region": ""
- },
- {
-  "name": "United States",
-  "title": "US to auction deep sea mining leases off American Samoa - DredgeWire",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTzZLdlJvYndvUjNyWkRIS2xfYmhDQ3FodHZlR3ZrcjJpcE1wajhwSlRjWkUta1EyMW4zZXo0T0l1U09sXzdCSXJ4bVlGNXpsV3VsWTFQSXpuUkdYd2RXNnZ5LWZtZWFDOUkyQVVWUG5hZjByN1NZbXZyRm10S3UzUXlmXzItQQ?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "US to auction deep sea mining leases off American Samoa  DredgeWire",
-  "iso": "USA",
-  "region": "American Samoa",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "United States",
-  "title": "The Nuclear Company Proposes 6.6-GW AP1000 Nuclear Campus in Kentucky - POWER Magazine",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPci1QekR0VTFtSWZhRnFkMGdoOWNGS2ctdTNuYnZ4WFMzMk5obTROOHk3TnRkZ1c1NFJ5WWUydTJtemFVaFRab2dQWjctWE05eU5XNkkwWHRPdzNGamJ2bXk3eWNKbUViSTR1aDRoWnVkTlNJWndTUWxXaURjWW9GV2xrTTlSZW5OSVBQSFVwX3Y3amg0RTdyNVNmaw?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "The Nuclear Company Proposes 6.6-GW AP1000 Nuclear Campus in Kentucky  POWER Magazine",
-  "iso": "USA",
-  "region": "Kentucky",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "United States",
-  "title": "Trump administration wants to reconsider permit for Massachusetts offshore wind project - MyNorthwest.com",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSlc4ckZuckVJSU1pcUpyeHV1M3dvUWZQVFB1ZkotaTAxQ2xyYWRYcUl0LW1uV25rdDkwWlJtMFQtUEhObTdFaWx0UXNzYlpLcDlvbk9weEZkS29jSm9FajVkSUpKeldoMXRpTGIyelk4ZGhobXAwZzdQLXloZV9WSHQwSVl4VWRfNkI0bUpiZjVSN0VhT0IwWTBjX0JHNWJqcllIdE1iSTY0V0VkdTVGV1k4QkdFLTA0NVJqLXhtMDlya2VYQUo0?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Trump administration wants to reconsider permit for Massachusetts offshore wind project  MyNorthwest.com",
-  "iso": "USA",
-  "region": "Massachusetts",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Brazil",
-  "title": "PARÁ | Simineral lança Carta Santarém com dados ESG - Brasil Mineral",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTGZqVUltbUp6SWRHQ3pTd3k1NFdtcVVLSnZIZWlsb0wyS1RSZ3A4YmVub2huaU1QVmxVM0NkY3dHSldzLTlQaFFqeGFvbmdQMDlHTVd6Y3NRNXlZcm5aNll2cDdoN3NxNHhlLTBlc21BdHFuOW5DNmtxdkFSTWhDOFp1ejlzNzZQS1E?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "PARÁ | Simineral lança Carta Santarém com dados ESG  Brasil Mineral",
-  "iso": "BRA",
-  "region": "Pará",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "United States",
-  "title": "The Colorado River is shrinking. Here’s why that matters for Utah’s biggest cities. - The Salt Lake Tribune",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV0VQZnZzdktyV21fRnJ6WjdxMkxzTjV5U0psb3UzaUlOVTlKOUx6ek1jSThPeTUxOUFuMUZYTW5mTGtPTHF3Nmc2ZXBvQ3dVdVhRQkZBdzBCaENhSlN0cjV0TU9qSW5IODZqN1dJOFJ4YzNkVVZXQnM3V1FPbG9YaDNCM2lQOWZCR1E?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "The Colorado River is shrinking. Here’s why that matters for Utah’s biggest cities.  The Salt Lake Tribune",
-  "iso": "USA",
-  "region": "Utah",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Nigeria",
-  "title": "Troops foil pipeline vandalism, apprehend suspect in Benue - Daily Post Nigeria",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdXl2dWN3b1hnWUU5Tm15dkxkbVRvbGFRV1NhNGdkcURKZEM4Z3k3ZW9Nd2lsdlNuVFhkSXNUSGo5ZFRlWnNtR0cxdUNCTXljYXlnaGY0Tmlocy1JRDVXMEhuUXRZcTRzY21tQzBWa3pmVXlxV1h2enZGZkktT3VaZGxQcmdZMjRWYjlELVVQdURjelFH?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Troops foil pipeline vandalism, apprehend suspect in Benue  Daily Post Nigeria",
-  "iso": "NGA",
-  "region": "Benue",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Front: deep sea mining Pacific",
-  "title": "Deep-Sea Mining, Explained - Earthjustice",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yUElwRkY2d0dqdHlobzJOclNsaHd1UlZqVU1Jb2hDQklRcGZUTzNUX2E3bV9VandpMTdreUdyWWI3bUw4dXgzSENBc3JWLV91ampucmhsVXN3LTA5MktWZUs5YTVtOWlSY1E?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Deep-Sea Mining, Explained  Earthjustice",
-  "iso": null,
-  "region": ""
- },
- {
-  "name": "Front: Brazil Belo Monte dam",
-  "title": "Brazil's Supreme Court suspends permit for major Amazon gold mine - The Batesville Daily Guard",
-  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOX2kxNC1kdGhNU2lfOFUzYVUwVF9pM21raGpMeWxUeC0zVmtyeGN5Y0dncjNTRHdMWmJfb0cyZkZFMWZBcF9YWGtsemkwWE5CNGZDSHVfZ0REYm5seTFBdGZHR2pWVFJtNUpmdU00NGRHZzNNb1NKZ3p2aEVqRkZ1NDV0dHJ0Sjd3bk52MnkxTzFwWWl5U09oWTFJYUtBZ0JYbDgyTlJHQ3ExdC00a3RKdHNISk93U0h2VG0zSE83a0h2dHNlaTVJcTN5ejNSenR3Y0RHQ2JsbHl0Tk4wQk14UVUwVTVGaDJs?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Brazil's Supreme Court suspends permit for major Amazon gold mine  The Batesville Daily Guard",
-  "iso": "BRA",
-  "region": ""
- },
- {
-  "name": "United States",
-  "title": "Photos | Gulfport Residents Organize for ‘No Kings, Just Voters’ Protest - Mississippi Free Press",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOckNlV0tRRUlVSW0zQTVDYnk4NkZ1V19YVm9xQ0FxU01XMU5fY05GQ0ZJVzN5MDRPbkF0eGp2Z084LXJQYzZ2Q0hBaWdJMUdfbU8xZnlXZ0tEc2hCbTdtVF80SHQxcnVtNmU3dWtwc1J6ZWdLeXdyV1Bpc01NS0ZMZWxCSzE1QmloLWp1dzlEcFBXSE5zN1hSekNUU0R2a1hRNDl4OTBEaEQ?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Photos | Gulfport Residents Organize for ‘No Kings, Just Voters’ Protest  Mississippi Free Press",
-  "iso": "USA",
-  "region": "Mississippi",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Nigeria",
-  "title": "Troops foil pipeline vandalism, arrest 18-year-old suspect in Benue - Daily Nigerian",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10ZUlIVFozNmE0TDdqRl9MaTF3WGhMX2ozYk1PTGRwRzg0QmhBV1cwZlFQdURpM2JjN0lseER3Z0FqOHF0bXBfc19oSE1NSDEtYlFnUVlXSEZMVTY1bUtTMUkxUlhVc1Ax?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Troops foil pipeline vandalism, arrest 18-year-old suspect in Benue  Daily Nigerian",
-  "iso": "NGA",
-  "region": "Benue",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "United States",
-  "title": "Trump Taps Wartime Powers To Revive Long-Stalled Pipeline With $42 Million In Taxpayer Funds - The Maine Wire",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc3pGNUh5OUJENnZLN1pyTUFOUlgyQnY4WnpiUEZNMWJIaXBtWWNkaWVsM3ZfVGx5V0pOY1B1UlFYZlVzdjJXNXpKNWdZTi1idWFZWFJJMGt4Z1R2MXN1UWhiNFpzOGctY0ljcFlIc1pDYmNEZFE4R09nNFJnRXlOSU5YamtCbndoUjNYa3owMGxiN3JDcV9KeXRwcGM4V1B4R1ItNUhqMHJUYndOSGl4Q1hYcWFLVWVrV3NTdXBXM2swbjd2b2p3Vw?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Trump Taps Wartime Powers To Revive Long-Stalled Pipeline With $42 Million In Taxpayer Funds  The Maine Wire",
-  "iso": "USA",
-  "region": "Maine",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "United States",
-  "title": "Nuclear power campus proposed in eastern Kentucky - WHAS11",
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeWMybjRxQXlVbVdCbXVQQ1pDNVlic1d4b0tqalg2QnlTRWJ2WEFma0tfUjZTczRhTlBfQVl3ejNpWXBOSTlQd0NPV1ZURWpCZ1VtaU40dUtNUmd5WjFtUmpSNWxETmp3UUJ6V3BGSHpTa1poRjNZXzRoZVJxTWlEc1JNZVVhOE5NQjNuYWdnOW5xc09DOVp1MVdqZElzRzdRbERuNTlvSTFLV2NwTkQ3V0lHODI0N09TUW5uQlJjS2tLbTNBT2M3bXR1U3hYb0lfc0E?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Nuclear power campus proposed in eastern Kentucky  WHAS11",
-  "iso": "USA",
-  "region": "Kentucky",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "United States",
-  "title": "The Nuclear Company proposes 6.6 GW Kentucky project - World Nuclear News",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQby0yV3JQVndwWUtkM3ItNDRLWWJzSUtUdnlhSEVoZmU3bURfbzNmM3lWN1hYMjA2cUtZaGtyekdpM0pTZzFyWW5PX1lUT1FLS3ZCMmJSSEJGSXdSNVctbWtmX3VPS1JnQThnU1pzOTB2bHNkcjZ4eFFtRENQNy1xeTFxOF9GSFkxMERJZVpEZkU4TEdOZlE?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "The Nuclear Company proposes 6.6 GW Kentucky project  World Nuclear News",
-  "iso": "USA",
-  "region": "Kentucky",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Colombia",
-  "title": "Gobernador de Nariño pide formalizar la minería tras accidente en Iscuandé - Canal 1 En vivo",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaHpKR3pHb1doNGxJN0JHWE9vX0pnUVU1eGVIWFdZWHNwRWJFT1pvZWo3SVowOXFvb05ta2VBc1FzcERoeVJwLTVLMGROQmdkdm01Z1lpMDJYeV9BcXV0MWl2RXhrS1ZuQlNHNnZrbnV1YmlmZEllUGc4TmYwTlA0LVpkbkZfR2pEbjlndlo1ZEs1TVl5dExwQ2VBc0hnTEticEtTamVoMFlFQdIBrwFBVV95cUxPYm0zZ1lWdmJmblBHa2gwdmhOWDlJdHZLVHREQmlkeXR0cnNZWjhuOFZZdXQ5dHFYT3hRRXFEOWZzclI2R0xLcDZESmctT2FtekNfbDdtYTFnYkFDdFU0VDcyMVZuVDl3LXZCcExxOGlJZkpmLWlHaXE1V0VxOUhnRk9XM3huLUx0ZlJlLWlQQTNDZDlQdnVDRkFkZTdSX2VMa2FHSnVwQ3ducUk0T2RN?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Gobernador de Nariño pide formalizar la minería tras accidente en Iscuandé  Canal 1 En vivo",
-  "iso": "COL",
-  "region": "Nariño",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Front: Brazil Belo Monte dam",
-  "title": "Brazil's Supreme Court suspends permit for major Amazon gold mine - Newsday",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOckFTSXdaN1lZaV9EamxubnViR1JtTlRrQkIyaXhJTUU2bkF2N2gtRWxLdDFOQWJmMnQxQ2JldlM1Z05CSWs4SmhMSmxkTjVxV05BSWFiUHVsMGlSQVRFbzBLVU9UaFVfbDFCemRySTRpVWJ1LW5RckU1Qi02QzY5X0QyTldPZXlQTFNQQnJ4UHh0cTRkdWNoT0lST0tjMURSeU15dWtQbnF4SG1McGZGSjN3?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Brazil's Supreme Court suspends permit for major Amazon gold mine  Newsday",
-  "iso": "BRA",
-  "region": ""
- },
- {
-  "name": "New Zealand",
-  "title": "Otago sewage sludge 6,500x E. coli limit spread on farmland - B2B News",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOakRBd2Z3NmF3LU9Ib1ZEenRUTGxfZ0RRdDhXUnA3bW9KcUQ1MXc3dlQ2UjZLbGxJVHU0SmtBSy1WTHVKQjhOVm1PZVlXcFp5aDNjcmtmc0pXNVN3UjFJeHY3cjhfUThTdmF6S0pCV2VjUmdsTjg2RVNqNkJyOEp3UkRoY05TZ0tncWlUeTV3?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Otago sewage sludge 6,500x E. coli limit spread on farmland  B2B News",
-  "iso": "NZL",
-  "region": "Otago",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "United States",
-  "title": "Tennessee emergency officials assisting with natural gas explosion in Overton County - WZTV",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTkkyZ1o1Yk5xMVI1S2FwOHlhcnZ6azFRU0lWbE0ta1oyTTZYRWZjdFB2OGtDMmtveDQ2cDMtQXFncHlJSDlIVk8wcENFd2U0bDd3bGZoMmhvNWlsM3pYZ2pwYk5pN0c2N3Y0ek0tSk11TVdOZ0tUbGdWRnF4VzFyYngxVFVPelNzaDZZRFM5TmdZX0pGSTFTQjQ0TDcxV2JyUE9MT1h1cXhuckxheDk1ZGNvOA?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Tennessee emergency officials assisting with natural gas explosion in Overton County  WZTV",
-  "iso": "USA",
-  "region": "Tennessee",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "South Korea",
-  "title": "DW News. . For over a month, a shark was stranded in a South Korean canal while millions watched her fate unfold. After multiple failed rescue attempts, divers finally guided the shark, nicknamed Buka",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWWxrZnlEUl85MmNqLV9nRXpWZFIwT3l1MmJKam16Qm5pYXg0WW52TThUTzJnOTl5SEs4N3VwRjdkbTJLN3ZDVWlHN2laUnRTdzEtMXVJRWJpaVBzTVBfYzNUZzhWeG5heW9LMHlLYzhpeGk0dGM3cmJSV2pVYTh0YnRyR2psb2czd09XQzMydjdBelFCc2xJTGNCdEx2VEZyUFlmR2wwaUY3clRpUmlDWllFQ2FGR2Frd2J0RzlhSlM5dw?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "DW News. . For over a month, a shark was stranded in a South Korean canal while millions watched her fate unfold. After multiple failed rescue attempts, divers finally guided the shark, nicknamed Bukangi after Busan’s north port, back to the open sea. Her stor  Facebook",
-  "iso": "KOR",
-  "region": "Busan",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "India",
-  "title": "Delhi Pollution: दिल्ली में लागू हुआ Grap-1, पार्किंग चार्ज दोगुना, कंस्ट्रक्शन पर रोक समेत कई पाबंदी - NDTV India",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ2htS1U5ZkVfMVczdllOTEk3bkszTFFEUk9CcVNSbzJyVnZHb0pXX29nQWFTQlRpOW02QlNNLTcwWmtycWhVUmFMSEJjNWx4dm1sOFcxbTJYUzlGbjBLSktWdWEyT3Y3WkNXajB2cVVmY3JMZVp6YTFqd09fMkRyMWo4ZlNidzg?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Delhi Pollution: दिल्ली में लागू हुआ Grap-1, पार्किंग चार्ज दोगुना, कंस्ट्रक्शन पर रोक समेत कई पाबंदी  NDTV India",
-  "iso": "IND",
-  "region": "Delhi",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Front: Indigenous land defenders mine pipeline",
-  "title": "As communities prepare to oppose extractive projects, Canada reaffirms the ‘strengthening’ of the mining-energy sector in Colombia - Peace Brigades International-Canada",
-  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMUlnNF81bXA1MzZySEZpYVRKSks3ODdscDZSclhBTjQ0cGE0Yjc2NWhuNHJfMWFhY1pXWDYyaUJuVW82Mjc1cU1PdEFrR195T3BuSXZtT3dDc0Y1cnFjay0xOTI0OEtKd0dhc24wa2xONkVxLUZ4dVZoZmN2dkNqaXZpREJjMTdMRVJRVHNMck1fbkhwcTRpTzYybjJiTmpreFJWZjVxaTBOMXJHUmRoUGJtSFhOcUo4TE1iWHd0WDRIZHNvYy16WDNzcEN3MFJsVDNlek83NA?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "As communities prepare to oppose extractive projects, Canada reaffirms the ‘strengthening’ of the mining-energy sector in Colombia  Peace Brigades International-Canada",
-  "iso": "GL",
-  "region": ""
- },
- {
-  "name": "Peru",
-  "title": "Las Bambas siembra 47 mil alevines de trucha en ríos de Apurímac - Rumbo Minero",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEF2U056bXM0aERCcE15dGJmaHNVdjJXbmJ4U2M1dXBiSUhOVnpJaEhTdjBKaTRDMnRveGtOdjJULTVnZmlKQW9WUHYzVlRKRndJUHlNZFBWZ20zd2c1b1ZTMC1yNFZZbGxSakRlT0xOUU92MkQ5bl92cmZ2Z0hJenJqaGJQLUlVTWl4V3lYc0xWcFUteFpfd09DWkxsZzhYYkhwdHVQM0lieUxVZ1NPVw?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Las Bambas siembra 47 mil alevines de trucha en ríos de Apurímac  Rumbo Minero",
-  "iso": "PER",
-  "region": "Apurímac",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Front: Zambia copper mine pollution",
-  "title": "Gold price boom fuels deforestation and water pollution in Ghana as mining governance comes under pressure - Africa Sustainability Matters",
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUWE4TjAyN21QTmFFQ1FDUlpKS1NyeWdSejdPcHV2VjVqLS01NHEtMnhSZHJGa1BoQ3V0NmtHNEU4Q3hTeWdCdXh1NVFXcllDOFIxZWlmYldQeXFSaDJvU2ZpdTVpRG54TEwzRU10R0trOHQ2eXo4RmJfcVBPMzQ3aF9qaE10dk9TRWNnd3FHdG9DNjhlSGE5a2VnRDZYdDBsNXY3SUxJQXk1VG04UExrSndFaURQclUyMTczRGEzSFZUWHRNcVV5WFg1d1VvYWVLVkNNRjV2c0VMa01JaDcwWA?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Gold price boom fuels deforestation and water pollution in Ghana as mining governance comes under pressure  Africa Sustainability Matters",
-  "iso": "GHA",
-  "region": ""
- },
- {
-  "name": "Peru",
-  "title": "Huancavelica: Completan solicitud de Ficha Técnica Ambiental para perforación del proyecto Pico Machay - Rumbo Minero",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRnY0OXdZRmpfRW5GUTJhTUtSR1duMGR2OXpPN2ZOcFBETWRycnNCWlVxejRxVi04RVhSVG4zQmJZM3IxbEhydUZCcVd6QkhZQy1QaTJYWmZGcU9va1pkcjVTOFIya1p5NWE2NHRuaURRWVAteU1UYVFZOVA5Z1pVaU5hRjdOZGdVaGZyS2UtTTRqQVN6RnhUemxZaUpsaHEyRjduVFA3LXN1VENS?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "Huancavelica: Completan solicitud de Ficha Técnica Ambiental para perforación del proyecto Pico Machay  Rumbo Minero",
-  "iso": "PER",
-  "region": "Huancavelica",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
-  "name": "Germany",
-  "title": "„Gen Z steht auf“ mobilisiert zu Protesten Berliner Polizei bereitet sich auf umfangreichen Einsatz am 31. Oktober vor - Tagesspiegel",
-  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPREhwUEp0dlp6T1ByYmxwX3NwVG0yLWI3VWlVT2Mwc2VkQkEwRFRoZFJQRUxyb0tqTWpmcWlGSDdNS3lQMEJMb1JnUlpkcGhPUVVaUWZWTHdsQ2xfVjFNSW5xanRLWjR6S2lhNE96ZmZsWmtJSk1RMExwMk9zTjRvOU1WZ0thRmFBOWs4X0hscUtKbU1RdmNMTG9YN1VZRDRhQlQ3N01mZlVqWTZ6b0ZBbVVydGxWV2VBM3p4dV9jdlk1aEl2VWc5cUJLcFNzRDlrSFh0ZDBRZE1zdVAxMU5WVUc4TzFkd3Zkb0JfcWdCajNhRnhfRFFn?oc=5",
-  "date": 1792566000000,
-  "sig": 2,
-  "snippet": "„Gen Z steht auf“ mobilisiert zu Protesten Berliner Polizei bereitet sich auf umfangreichen Einsatz am 31. Oktober vor  Tagesspiegel",
-  "iso": "DEU",
-  "region": "Berlin",
-  "widened": 0,
-  "lang": "Unknown"
- },
- {
   "name": "Mauritius",
   "title": "Oposición pide a Taddei aclarar contratos o renunciar – Periódico Zócalo | Noticias de Saltillo , Torreón , Piedras Negras , Monclova , Acuña",
   "link": "https://www.zocalo.com.mx/oposicion-pide-a-taddei-aclarar-contratos-o-renunciar/",
@@ -99366,18 +97328,6 @@
   "region": "",
   "widened": 90,
   "lang": "Spanish"
- },
- {
-  "name": "India",
-  "title": "Chandigarh Electricity Employees Protest: Protest on Nov 3 - News Watch India",
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lVG50OUk0Vm9GYjh0NWR3WUxxb2xLOUpYeklWbnA2WF9qMzA3NXp3OTdaby16ZEYxWE5OWVUwVmk2dGdhQ2dKU1BQQjlZYmNNTzZOalZ2THFLT2xhcFB1UDQwS0FYZE1acGVuTjN2WHQ5cWpaTGtn?oc=5",
-  "date": 1792564966000,
-  "sig": 2,
-  "snippet": "Chandigarh Electricity Employees Protest: Protest on Nov 3  News Watch India",
-  "iso": "IND",
-  "region": "Chandigarh",
-  "widened": 0,
-  "lang": "Unknown"
  },
  {
   "name": "Samoa",
@@ -100016,18 +97966,6 @@
   "lang": "Italian"
  },
  {
-  "name": "Andorra",
-  "title": "Cum comentează presa rusă de stat învestirea noului premier al României și ce spune despre Luca Niculescu",
-  "link": "https://www.digi24.ro/stiri/actualitate/politica/cum-comenteaza-presa-rusa-de-stat-investirea-noului-premier-al-romaniei-si-ce-spune-despre-luca-niculescu-4001259",
-  "date": 1792521900000,
-  "sig": 2,
-  "snippet": "digi24.ro",
-  "iso": "AND",
-  "region": "",
-  "widened": 90,
-  "lang": "Romanian"
- },
- {
   "name": "Bahamas",
   "title": "Opposition challenges Govt over latest SpaceX landing",
   "link": "https://www.tribune242.com/news/2026/oct/20/opposition-challenges-govt-over-latest-spacex-landing/",
@@ -100038,6 +97976,18 @@
   "region": "",
   "widened": 90,
   "lang": "English"
+ },
+ {
+  "name": "Andorra",
+  "title": "Cum comentează presa rusă de stat învestirea noului premier al României și ce spune despre Luca Niculescu",
+  "link": "https://www.digi24.ro/stiri/actualitate/politica/cum-comenteaza-presa-rusa-de-stat-investirea-noului-premier-al-romaniei-si-ce-spune-despre-luca-niculescu-4001259",
+  "date": 1792521900000,
+  "sig": 2,
+  "snippet": "digi24.ro",
+  "iso": "AND",
+  "region": "",
+  "widened": 90,
+  "lang": "Romanian"
  },
  {
   "name": "Mauritius",
@@ -104396,6 +102346,18 @@
   "lang": "Indonesian"
  },
  {
+  "name": "Seychelles",
+  "title": "Un Parlamento della biodiversità : e se a decidere sul futuro della Terra fossero animali e piante ?",
+  "link": "https://www.corriere.it/animali/biodiversita/26_ottobre_17/un-parlamento-della-biodiversita-e-se-a-decidere-sul-futuro-della-terra-fossero-animali-e-piante-3cead457-8288-4d02-bc36-8ff1bd438xlk.shtml",
+  "date": 1792261800000,
+  "sig": 2,
+  "snippet": "corriere.it",
+  "iso": "SYC",
+  "region": "",
+  "widened": 180,
+  "lang": "Italian"
+ },
+ {
   "name": "Liechtenstein",
   "title": "María Carolina de Liechtenstein cumple 30 años excluida del trono pese a la reforma que permite reinar a las mujeres",
   "link": "https://www.larazon.es/gente/casa-real/maria-carolina-liechtenstein-cumple-30-anos-excluida-trono-pese-reforma-que-permite-reinar-mujeres_202610176ad31d376e8df44596b37efe.html",
@@ -104444,6 +102406,18 @@
   "lang": "English"
  },
  {
+  "name": "Bahamas",
+  "title": "Opposition Rejects Budget Surplus Numbers | The Bahama Journal - Jones Communications Network",
+  "link": "http://jonesbahamas.com/opposition-rejects-budget-surplus-numbers/",
+  "date": 1792187100000,
+  "sig": 2,
+  "snippet": "jonesbahamas.com",
+  "iso": "BHS",
+  "region": "",
+  "widened": 90,
+  "lang": "English"
+ },
+ {
   "name": "Lesotho",
   "title": "IAEA insta a movilizar inversiones para cerrar la brecha global en radioterapia U - 238 | Tecnología Nuclear para el desarrollo",
   "link": "https://u-238.com.ar/iaea-insta-a-movilizar-inversiones-para-cerrar-la-brecha-global-en-radioterapia/",
@@ -104464,7 +102438,7 @@
   "snippet": "lamarea.com",
   "iso": "GNB",
   "region": "",
-  "widened": 365,
+  "widened": 180,
   "lang": "Spanish"
  },
  {
@@ -104478,6 +102452,18 @@
   "region": "",
   "widened": 90,
   "lang": "English"
+ },
+ {
+  "name": "Maldives",
+  "title": "Da dove arrivano e dove stanno andando le proteste in Albania",
+  "link": "https://www.ilpost.it/2026/06/23/albania-proteste-fenicotteri-edi-rama-donald-trump/?homepagePosition=25.1&referrerPost=3704748",
+  "date": 1792134900000,
+  "sig": 2,
+  "snippet": "ilpost.it",
+  "iso": "MDV",
+  "region": "",
+  "widened": 90,
+  "lang": "Italian"
  },
  {
   "name": "Solomon Islands",
@@ -104538,6 +102524,18 @@
   "region": "",
   "widened": 90,
   "lang": "Norwegian"
+ },
+ {
+  "name": "Maldives",
+  "title": "Albania , studenti in piazza contro Rama . La protesta incendia Tirana",
+  "link": "https://www.quotidiano.net/esteri/albania-studenti-in-piazza-contro-rama-la-protesta-incendia-tirana-e524ff0c",
+  "date": 1792099800000,
+  "sig": 2,
+  "snippet": "quotidiano.net",
+  "iso": "MDV",
+  "region": "",
+  "widened": 90,
+  "lang": "Italian"
  },
  {
   "name": "Gibraltar",
@@ -104788,7 +102786,7 @@
   "snippet": "nowgrenada.com",
   "iso": "GRD",
   "region": "",
-  "widened": 90,
+  "widened": 180,
   "lang": "English"
  },
  {

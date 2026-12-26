@@ -179,6 +179,79 @@ def _num(x):
     try: return float(x)
     except (TypeError, ValueError): return None
 
+# ----------------------------------------------------------------------------
+# grid-fix: some sources publish locations in map-grid metres or feet (Irish
+# ITM, Web Mercator, Lambert-93, Montreal MTM, US state plane) and SAY SO in the
+# file: a GeoJSON "crs" member, an "epsg" column, or the layer's spatial
+# reference. These helpers convert with the system the source itself names.
+# Nothing is guessed: with no named system, or without pyproj, an out-of-range
+# pair is refused (returns None) and the row is left out.
+# ----------------------------------------------------------------------------
+_GRID_TF = {}
+
+def _in_range(lat, lng):
+    return lat is not None and lng is not None and abs(lat) <= 90 and abs(lng) <= 180
+
+def _crs_name(obj):
+    """'EPSG:2157' from a GeoJSON crs member, an ArcGIS spatialReference, a bare
+    code or an urn. None when nothing usable is named."""
+    if obj in (None, "", {}):
+        return None
+    if isinstance(obj, dict):
+        if "properties" in obj:                      # GeoJSON: {"type":"name","properties":{"name":...}}
+            return _crs_name((obj.get("properties") or {}).get("name"))
+        code = obj.get("latestWkid") or obj.get("wkid")   # ArcGIS
+        return _crs_name(code)
+    s = str(obj).strip()
+    if not s:
+        return None
+    if "CRS84" in s.upper():
+        return "OGC:CRS84"
+    m = re.search(r"(\d{4,6})\s*$", s)
+    if not m:
+        return None
+    code = int(m.group(1))
+    if code in (102100, 102113, 900913, 3785):       # Esri / old names for Web Mercator
+        code = 3857
+    return "EPSG:%d" % code
+
+def _to_degrees(x, y, crs):
+    """(lat, lng) in degrees from easting x / northing y in the named system.
+    None if the system is unknown, pyproj is missing, or the answer is not a
+    place on Earth."""
+    name = _crs_name(crs)
+    if not name or x is None or y is None:
+        return None
+    tf = _GRID_TF.get(name)
+    if tf is None:
+        try:
+            import pyproj
+            tf = pyproj.Transformer.from_crs(name, "EPSG:4326", always_xy=True)
+        except Exception:
+            tf = False
+        _GRID_TF[name] = tf
+    if not tf:
+        return None
+    try:
+        lng, lat = tf.transform(float(x), float(y))
+    except Exception:
+        return None
+    if lat != lat or lng != lng or not _in_range(lat, lng):   # NaN / inf / off the globe
+        return None
+    return (lat, lng)
+
+def _ll_grid(ll, crs):
+    """ll is (y, x) as _geom_center returns it. If the file names a coordinate
+    system, convert with it; otherwise keep the pair only if it is in range."""
+    if not ll:
+        return None
+    name = _crs_name(crs)
+    if name and name not in ("EPSG:4326", "OGC:CRS84"):
+        got = _to_degrees(ll[1], ll[0], name)
+        if got:
+            return got
+    return ll if _in_range(ll[0], ll[1]) else None
+
 def _money(x):
     """Parse a currency value that may be numeric or a string like '$5,000,000.00'."""
     if x is None: return None
@@ -2017,8 +2090,10 @@ def fetch_arcgis_hub(max_datasets=3000, min_value=1000000, per_ds=4000):
         # find a valuation field from the layer metadata so we can ask the server
         # for the BIGGEST projects first instead of an arbitrary slice
         order = None
+        _hub_sr = None                               # grid-fix: the layer's own coordinate system
         try:
             meta = _get_json(url.rstrip("/") + "?f=json")
+            _hub_sr = ((meta or {}).get("extent") or {}).get("spatialReference")
             for fdef in (meta or {}).get("fields", []) or []:
                 fn = str(fdef.get("name") or "")
                 ft = str(fdef.get("type") or "")
@@ -2047,6 +2122,12 @@ def fetch_arcgis_hub(max_datasets=3000, min_value=1000000, per_ds=4000):
                     ctr = _geom_center(geom)
                     if not ctr: continue
                     lat, lng = ctr; _hub_precise = False
+                if not _in_range(lat, lng):
+                    # grid-fix: this server ignored outSR=4326 and answered in the
+                    # layer's own system; convert with the system the layer names.
+                    _fx = _to_degrees(lng, lat, _hub_sr)
+                    if not _fx: continue
+                    lat, lng = _fx
                 props = f.get("properties") or {}
                 val = None
                 for k, v in props.items():
@@ -2487,10 +2568,14 @@ def _arcgis_project_from(pr, geom, det, cfg, floor):
             return None
     la = _num(pr.get(det["lat"])) if det.get("lat") else None
     lo = _num(pr.get(det["lng"])) if det.get("lng") else None
-    if la is None or lo is None or (abs(la) < 0.01 and abs(lo) < 0.01):
-        c = _geom_center(geom)
+    # grid-fix: columns named LATITUDE / LONGITUDE (or X / Y) sometimes hold
+    # state-plane feet. Out-of-range values are ignored and the feature's own
+    # geometry (asked for in degrees) is used instead.
+    if la is None or lo is None or (abs(la) < 0.01 and abs(lo) < 0.01) or not _in_range(la, lo):
+        la = lo = None
+        c = _geom_center(geom or {})
         if c: la, lo = c
-    if la is None or lo is None: return None
+    if la is None or lo is None or not _in_range(la, lo): return None
     nm = str((det.get("name") and pr.get(det["name"])) or (det.get("type") and pr.get(det["type"]))
              or (cfg.get("city", "Permitted") + " project"))[:140]
     p = {"name": nm, "type": str((det.get("type") and pr.get(det["type"])) or "Building permit")[:80],
@@ -5398,14 +5483,26 @@ def _ods_latlng(rec):
                 if a is not None and b is not None:
                     return (a, b) if abs(a) <= 90 else (b, a)
     # 2) separate latitude / longitude columns
-    la = lo = None
+    # grid-fix: columns that say latitude / longitude come first. "x" / "y" (and
+    # xcoord / ycoord) are often map-grid metres (France's address files carry
+    # x, y in Lambert-93 beside long, lat), so they are used only as a fallback.
+    la = lo = gx = gy = epsg = None
     for k, v in rec.items():
         kl = k.lower()
-        if la is None and kl in ("lat", "latitude", "y_lat", "ycoord", "y",
+        if la is None and kl in ("lat", "latitude", "y_lat",
                                  "latitud", "latitude_dd", "lat_dd", "lintang"): la = _num(v)
-        if lo is None and kl in ("lon", "lng", "longitude", "x_lon", "xcoord", "x",
+        if lo is None and kl in ("lon", "lng", "long", "longitude", "x_lon",
                                  "longitud", "longitude_dd", "lon_dd", "bujur"): lo = _num(v)
-    if la is not None and lo is not None: return (la, lo)
+        if gy is None and kl in ("y", "ycoord"): gy = _num(str(v).replace(",", ".")) if isinstance(v, str) else _num(v)
+        if gx is None and kl in ("x", "xcoord"): gx = _num(str(v).replace(",", ".")) if isinstance(v, str) else _num(v)
+        if epsg is None and kl in ("epsg", "srid", "crs"): epsg = v
+    if _in_range(la, lo): return (la, lo)
+    if gx is not None and gy is not None:
+        if _crs_name(epsg) and _crs_name(epsg) not in ("EPSG:4326", "OGC:CRS84"):
+            got = _to_degrees(gx, gy, epsg)          # the row names its own system
+            if got: return got
+        elif _in_range(gy, gx):
+            return (gy, gx)
     return None
 
 def _ods_pick(rec, keys):
@@ -7607,9 +7704,10 @@ def fetch_ckan_federation(per_portal=None, per_ds=1500):
                 if not feats: continue
                 got += 1
                 n0 = len(out)
+                _gj_crs = gj.get("crs")                   # grid-fix: the file's own coordinate system
                 for f in feats[:per_ds]:
                     try:
-                        ll = _geom_center(f.get("geometry") or {})
+                        ll = _ll_grid(_geom_center(f.get("geometry") or {}), _gj_crs)
                         if not ll: continue
                         props = f.get("properties") or {}
                         nm = _best_name(props, ("NAME", "TITLE", "DESCRIPCION",
@@ -7753,6 +7851,31 @@ def _finish(items):
                 return
         except Exception:
             pass
+    # grid-fix: last gate, after rows kept from earlier runs are back in. A pair
+    # that cannot be a place on Earth (grid metres or feet stored as degrees) is
+    # swapped if it is plainly latitude and longitude the wrong way round, and
+    # left out otherwise. The feeds above now convert at the source, so this
+    # only catches rows saved before that fix and servers that name no system.
+    try:
+        from collections import Counter as _Counter
+        _gone, _swapped, _kept = _Counter(), 0, []
+        for p in items:
+            _ok = _ll_ok(p.get("lat"), p.get("lng"))
+            if not _ok:
+                _gone[str(p.get("source") or "")] += 1
+                continue
+            if (_ok[0], _ok[1]) != (p.get("lat"), p.get("lng")):
+                if _ok[0] == p.get("lng") and _ok[1] == p.get("lat"):
+                    _swapped += 1
+                p["lat"], p["lng"] = _ok[0], _ok[1]
+            _kept.append(p)
+        if _gone or _swapped:
+            print("  [grid-fix] left out %d rows with impossible coordinates (%s); swapped %d"
+                  % (sum(_gone.values()),
+                     ", ".join("%s x%d" % kv for kv in _gone.most_common(12)), _swapped))
+        items = _kept
+    except Exception as e:
+        print("  [grid-fix] skipped: %s" % e)
     items = [_slim(p) for p in items]
     # One honest, verifiable coverage ratio (US new-residential vs Census BPS).
     # Fail-safe: omitted entirely if the Census feed does not resolve.

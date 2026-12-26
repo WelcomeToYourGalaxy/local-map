@@ -2054,31 +2054,72 @@ def fetch_wa_sepa(days=365, cap=5000):
         out.append(p)
     return out
 
+# hub-search (26 Dec 2026): the old catalogue address,
+# opendata.arcgis.com/api/v3/datasets, now answers 410 "no longer supported" and
+# names its replacement, the Hub OGC search. The old one listed every layer as
+# its own dataset; the new one lists items, most of them a whole service with no
+# layer number. _hub_datasets() opens such a service and yields its layers in the
+# shape the rest of fetch_arcgis_hub already reads:
+#   {"id": "<item>_<layer>", "attributes": {"name": ..., "url": <layer url>}}
+_HUB_SEARCH = "https://hub.arcgis.com/api/search/v1/collections/dataset/items?"
+
+def _hub_datasets(items, hub_end):
+    for (iid, title, url, kw) in items:
+        if time.time() > hub_end:
+            return
+        u = str(url or "").rstrip("/")
+        if "/FeatureServer" not in u and "/MapServer" not in u:
+            continue
+        if u.rsplit("/", 1)[-1].isdigit():           # already one layer
+            yield {"id": "%s_%s" % (iid, u.rsplit("/", 1)[-1]),
+                   "attributes": {"name": title, "url": u}}
+            continue
+        try:
+            svc = _get_json(u + "?f=json")
+        except Exception:
+            continue
+        layers = [l for l in ((svc or {}).get("layers") or []) if l.get("id") is not None]
+        if not layers:
+            continue
+        hit = [l for l in layers if kw in str(l.get("name") or "").lower()]
+        # layers named like the search; else the service's first layer (the item's
+        # own title already matched, and most of these services hold one layer)
+        for l in (hit[:5] or layers[:1]):
+            lname = str(l.get("name") or "")
+            yield {"id": "%s_%s" % (iid, l.get("id")),
+                   "attributes": {"name": title if (not lname or lname.lower() in title.lower())
+                                  else "%s \u2013 %s" % (title, lname),
+                                  "url": "%s/%s" % (u, l.get("id"))}}
+        time.sleep(0.2)
+
 def fetch_arcgis_hub(max_datasets=3000, min_value=1000000, per_ds=4000):
     hub_end = time.time() + int(os.environ.get("HUB_BUDGET_MIN", "110")) * 60
     ds = []; seen_ds = set()
     for q, kw in _HUB_QUERIES:
-        for pg in range(1, 6):          # paginate the catalogue, not just page 1
+        for pg in range(0, 5):          # paginate the catalogue, not just page 1
             try:
-                surl = "https://opendata.arcgis.com/api/v3/datasets?" + urllib.parse.urlencode({
-                    "q": q, "page[size]": "100", "page[number]": pg})
+                surl = _HUB_SEARCH + urllib.parse.urlencode({
+                    "q": q, "limit": "100", "startindex": pg * 100 + 1})
                 sdata = _get_json(surl)
             except Exception as e:
-                if pg == 1: print("  arcgis hub search '%s' failed: %s" % (q, e))
+                if pg == 0: print("  arcgis hub search '%s' failed: %s" % (q, e))
                 break
-            rows = sdata.get("data", []) if isinstance(sdata, dict) else []
+            rows = sdata.get("features", []) if isinstance(sdata, dict) else []
             if not rows: break
             for d in rows:
-                nm = str((d.get("attributes") or {}).get("name", "")).lower()
-                did = d.get("id")
-                if did in seen_ds: continue
+                pr = d.get("properties") or {}
+                title = str(pr.get("title") or pr.get("name") or "")
+                nm = (title + " " + str(pr.get("name") or "")).lower()
+                did = d.get("id") or pr.get("id")
+                if not did or did in seen_ds: continue
                 if kw not in nm: continue
-                seen_ds.add(did); ds.append(d)
+                seen_ds.add(did); ds.append((did, title, pr.get("url"), kw))
+            if len(rows) < 100: break
             time.sleep(0.25)
-    print("  arcgis hub: %d permit datasets discovered across %d queries"
+    print("  arcgis hub: %d permit items discovered across %d queries"
           % (len(ds), len(_HUB_QUERIES)))
     out = []; used = 0
-    for d in ds[:max_datasets]:
+    for d in _hub_datasets(ds[:max_datasets], hub_end):
         if time.time() > hub_end:
             _flag("arcgis hub hit %d-min budget -- remaining datasets skipped"
                   % int(os.environ.get("HUB_BUDGET_MIN", "110")))

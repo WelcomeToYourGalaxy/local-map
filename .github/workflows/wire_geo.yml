@@ -49,7 +49,7 @@ jobs:
       - name: Commit
         run: |
           git config user.name  "wire-geo"
-          git config user.email "https://welcometoyourgalaxy.weebly.com"
+          git config user.email "actions@users.noreply.github.com"
           git add wire_geo.json wire_geo_report.json
           git diff --staged --quiet && echo "no change" && exit 0
           git commit -m "wire-geo: refresh [skip ci]"
@@ -67,7 +67,7 @@ jobs:
             echo "push attempt $attempt rejected (main advanced); replaying onto origin/main"
             git rebase --abort 2>/dev/null || true   # clear wreckage from any earlier attempt
             git fetch origin main
-            git reset --soft FETCH_HEAD              # keep our freshly built file
+            git reset --mixed FETCH_HEAD             # take main's list of files; our new file stays on disk, and only it is added below
             git add wire_geo.json wire_geo_report.json
             git commit -m "wire-geo: refresh [skip ci]" || true
             sleep $((attempt * 5))

@@ -27,7 +27,7 @@ import json, sys, ssl, time, gzip, io, os, argparse, urllib.request, urllib.erro
 from concurrent.futures import ThreadPoolExecutor
 
 UA = ("Mozilla/5.0 (compatible; WelcomeToYourGalaxy-linkcheck/1.0; "
-      "+https://welcometoyourgalaxy.weebly.com)")
+      "+https://welcometoyourgalaxy.github.io/local-map/)")
 
 
 def urls_from(td_path):

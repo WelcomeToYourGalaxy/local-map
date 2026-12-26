@@ -6,6 +6,13 @@ on:
 permissions:
   contents: write
 
+# The three jobs that rewrite projects.json.gz (daily, federations, OSM) take turns,
+# so none of them saves over another's work.
+concurrency:
+  group: harvest-projects
+  cancel-in-progress: false
+
+
 jobs:
   # 20 jobs run at the same time, each taking every 20th tile of the world grid
   # (2,088 tiles: the whole globe from 60S to 84N, no hand-drawn regions).
@@ -21,6 +28,8 @@ jobs:
                 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -48,6 +57,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
           # Full history so the pre-push `git merge FETCH_HEAD` retry loop below always
           # has a merge base. The weekly sharded sweep runs for hours; during that window
           # other workflows (projects.yml daily harvest, wire.yml every 6h) advance main,
@@ -93,7 +103,7 @@ jobs:
             echo "push attempt $attempt rejected (main advanced); replaying onto origin/main"
             git rebase --abort 2>/dev/null || true   # clear wreckage from any earlier attempt
             git fetch origin main
-            git reset --soft FETCH_HEAD              # keep our freshly built file
+            git reset --mixed FETCH_HEAD             # take main's list of files; our new file stays on disk, and only it is added below
             git add projects.json.gz
             git commit -m "chore: refresh projects.json (OSM sweep, 8 shards)" || true
             sleep $((attempt * 5))

@@ -46,7 +46,7 @@ jobs:
           python3 harvest_networks.py \
             --registry networks.json \
             --discover-all \
-            --contact https://welcometoyourgalaxy.weebly.com
+            --contact https://welcometoyourgalaxy.github.io/local-map/
 
       - name: Harvest
         if: ${{ inputs.discover != 'true' }}
@@ -55,7 +55,7 @@ jobs:
             --registry networks.json \
             --network "${{ inputs.network }}" \
             --limit "${{ inputs.limit || '0' }}" \
-            --contact https://welcometoyourgalaxy.weebly.com \
+            --contact https://welcometoyourgalaxy.github.io/local-map/ \
             --out network_adds.json
       - name: Summarise
         if: ${{ inputs.discover != 'true' }}
@@ -84,7 +84,7 @@ jobs:
         if: ${{ inputs.discover != 'true' }}
         run: |
           git config user.name  "network-harvester"
-          git config user.email "https://welcometoyourgalaxy.weebly.com"
+          git config user.email "actions@users.noreply.github.com"
           git add network_adds.json
           git diff --staged --quiet && echo "no change" && exit 0
           git commit -m "networks: refresh harvest [skip ci]"
@@ -102,7 +102,7 @@ jobs:
             echo "push attempt $attempt rejected (main advanced); replaying onto origin/main"
             git rebase --abort 2>/dev/null || true   # clear wreckage from any earlier attempt
             git fetch origin main
-            git reset --soft FETCH_HEAD              # keep our freshly built file
+            git reset --mixed FETCH_HEAD             # take main's list of files; our new file stays on disk, and only it is added below
             git add network_adds.json
             git commit -m "networks: refresh harvest [skip ci]" || true
             sleep $((attempt * 5))

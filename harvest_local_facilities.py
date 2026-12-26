@@ -47,7 +47,7 @@ Tunables (env):
 
 import os, sys, time, json, urllib.request, urllib.parse
 
-CONTACT     = os.environ.get("CONTACT", "https://welcometoyourgalaxy.weebly.com")
+CONTACT     = os.environ.get("CONTACT", "https://welcometoyourgalaxy.github.io/local-map/")
 UA          = "local-map-facilities/1.0 (+%s)" % CONTACT
 OSM_MIN_DEG = float(os.environ.get("OSM_MIN_DEG", "0.625"))
 BUDGET_MIN  = int(os.environ.get("OSM_BUDGET_MIN", "150"))

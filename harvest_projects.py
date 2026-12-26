@@ -25,7 +25,7 @@ rate_project() then assigns impact 1-5. Records without lat/lng are skipped
 """
 import json, sys, os, re, time, datetime, urllib.request, urllib.parse, gzip
 
-UA = "activist-projects-harvester (contact: https://welcometoyourgalaxy.weebly.com)"
+UA = "activist-projects-harvester (contact: https://welcometoyourgalaxy.github.io/local-map/)"
 TIMEOUT = 30
 
 # ----------------------------------------------------------------------------
@@ -1146,7 +1146,7 @@ def _geocode_place(q, cc="us"):
         if cc: params["countrycodes"] = cc
         url = "https://nominatim.openstreetmap.org/search?" + urllib.parse.urlencode(params)
         req = urllib.request.Request(url, headers={
-            "User-Agent": "activist-project-map/1.0 (https://welcometoyourgalaxy.weebly.com)"})
+            "User-Agent": "activist-project-map/1.0 (+https://welcometoyourgalaxy.github.io/local-map/)"})
         _GEO_CALLS[0] += 1
         with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
             arr = json.loads(r.read().decode("utf-8", "replace"))
@@ -1233,7 +1233,7 @@ def fetch_blm_arcgis():
                                 "f": "json", "resultRecordCount": "2000"})
     try:
         req = urllib.request.Request(base + "?" + q, headers={
-            "User-Agent": "Mozilla/5.0 (compatible; project-map/1.0; +https://welcometoyourgalaxy.weebly.com)",
+            "User-Agent": "Mozilla/5.0 (compatible; project-map/1.0; +https://welcometoyourgalaxy.github.io/local-map/)",
             "Accept": "application/json"})
         with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
             gj = json.loads(r.read().decode("utf-8", "replace"))
@@ -2246,7 +2246,7 @@ def fetch_ukplanit(days=180, pg_sz=200):
             for attempt in range(3):
                 try:
                     req = urllib.request.Request(url, headers={
-                        "User-Agent": "Mozilla/5.0 (compatible; project-map/1.0; +https://welcometoyourgalaxy.weebly.com)",
+                        "User-Agent": "Mozilla/5.0 (compatible; project-map/1.0; +https://welcometoyourgalaxy.github.io/local-map/)",
                         "Accept": "application/json"})
                     with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
                         gj = json.loads(r.read().decode("utf-8", "replace"))

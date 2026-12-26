@@ -1023,7 +1023,7 @@ _REGION_TIERS = (
 # and needs no key -- so it becomes the primary per-region source, with Google News
 # kept as a fallback.
 _GDELT = "https://api.gdeltproject.org/api/v2/doc/doc"
-_UA = {"User-Agent": "local-map-wire/1.0 (+https://welcometoyourgalaxy.weebly.com)"}
+_UA = {"User-Agent": "local-map-wire/1.0 (+https://welcometoyourgalaxy.github.io/local-map/)"}
 _NET = {"gdelt_ok": 0, "gdelt_fail": 0, "gnews_ok": 0, "gnews_empty": 0}
 
 

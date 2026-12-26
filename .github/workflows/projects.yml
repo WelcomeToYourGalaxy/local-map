@@ -30,6 +30,7 @@ jobs:
           # Full history so the pre-push rebase (below) always has a merge base,
           # even on a repo with a long run of daily projects.json.gz commits.
           fetch-depth: 0
+          ref: main             # a run that waited its turn starts from the newest file
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -96,7 +97,7 @@ jobs:
             echo "push attempt $attempt rejected (main advanced); replaying onto origin/main"
             git rebase --abort 2>/dev/null || true   # clear wreckage from any earlier attempt
             git fetch origin main
-            git reset --soft FETCH_HEAD              # keep our freshly built file
+            git reset --mixed FETCH_HEAD             # take main's list of files; our new file stays on disk, and only it is added below
             git add projects.json.gz
             git commit -m "chore(projects): daily harvest $(date -u +%Y-%m-%d)" || true
             sleep $((attempt * 5))

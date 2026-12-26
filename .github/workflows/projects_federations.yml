@@ -23,7 +23,11 @@ jobs:
         with:
           python-version: '3.11'
       - name: Install deps
-        run: pip install permitstack requests
+        # pyproj converts locations published in map-grid metres (grid-fix).
+        # Optional: without it those rows are left out and the shard still runs.
+        run: |
+          pip install permitstack requests
+          pip install pyproj || echo "pyproj not installed; grid-coordinate rows will be left out"
       - name: Run federation shard
         env:
           PERMITSTACK_API_KEY: ${{ secrets.PERMITSTACK_API_KEY }}

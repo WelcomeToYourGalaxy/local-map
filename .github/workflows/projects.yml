@@ -40,9 +40,13 @@ jobs:
         # harvest_projects.py is almost pure stdlib. Its only third-party imports are:
         #   permitstack -> the US PermitStack source
         #   pdfplumber  -> the US MILCON (DoD C-1) source
+        #   pyproj      -> converts locations a source publishes in map-grid metres or
+        #                  feet (grid-fix). Optional: without it those rows are left
+        #                  out and the harvest still runs.
         run: |
           python -m pip install --upgrade pip
           pip install permitstack pdfplumber
+          pip install pyproj || echo "pyproj not installed; grid-coordinate rows will be left out"
 
       - name: Run harvester
         env:

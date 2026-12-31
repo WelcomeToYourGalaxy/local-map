@@ -1,13 +1,13 @@
 {
- "wire_items": 8726,
+ "wire_items": 8838,
  "mapped": 143,
  "reasons": {
-  "weak_match": 8136,
-  "mapped": 12,
-  "no_project_match": 534,
-  "outside_country": 16,
+  "weak_match": 8231,
+  "no_project_match": 552,
+  "mapped": 13,
+  "outside_country": 15,
   "metaphor": 21,
   "region_mismatch": 1,
-  "sector_or_market": 6
+  "sector_or_market": 5
  }
 }
